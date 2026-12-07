@@ -1,0 +1,42 @@
+{
+  "offline": {
+    "previous_passed": 56,
+    "phase8_passed": 12,
+    "total_passed": 68,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "regional_live": {
+    "initial_static_audit": "passed",
+    "final_static_audit": "passed",
+    "lightweight_gate": "passed",
+    "real_alert_cases": "passed",
+    "runtime_integration": {
+      "runtime_api": "passed",
+      "ac_route_count": 4,
+      "dated_trip_count": 112,
+      "unrelated_default_db_access": "Neo.ClientError.Security.Forbidden"
+    },
+    "current_effective_grants_gate": "passed"
+  },
+  "security_fixture": {
+    "denials": {
+      "create_node": "Neo.ClientError.Security.Forbidden",
+      "delete_node": "Neo.ClientError.Security.Forbidden",
+      "set_node_property": "Neo.ClientError.Security.Forbidden",
+      "add_label": "Neo.ClientError.Security.Forbidden",
+      "remove_label": "Neo.ClientError.Security.Forbidden",
+      "create_relationship": "Neo.ClientError.Security.Forbidden",
+      "delete_relationship": "Neo.ClientError.Security.Forbidden",
+      "set_relationship_property": "Neo.ClientError.Security.Forbidden",
+      "create_index": "Neo.ClientError.Security.Forbidden",
+      "create_constraint": "Neo.ClientError.Security.Forbidden"
+    },
+    "removed": true
+  },
+  "deferred": [
+    "Native backup and isolated restore",
+    "Production mixed graph and dynamic writer"
+  ]
+}

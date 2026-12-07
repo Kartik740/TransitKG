@@ -1,0 +1,429 @@
+{
+  "status": "verified",
+  "checked_at_utc": "2026-12-07T17:49:59.129440+00:00",
+  "database_id": "FEC14225142CED808735D9B68454D6C9ABE2B5CCBD95B8B5074B0331DA905445",
+  "neo4j": [
+    {
+      "name": "Neo4j Kernel",
+      "versions": [
+        "2026.10.2"
+      ],
+      "edition": "enterprise"
+    },
+    {
+      "name": "Cypher",
+      "versions": [
+        "5",
+        "25"
+      ],
+      "edition": ""
+    }
+  ],
+  "users": [
+    {
+      "user": "neo4j",
+      "roles": [
+        "admin",
+        "PUBLIC"
+      ],
+      "suspended": false
+    }
+  ],
+  "public_grants": [
+    {
+      "access": "GRANTED",
+      "action": "load",
+      "resource": "file",
+      "graph": "*",
+      "segment": "ALL DATA",
+      "role": "PUBLIC",
+      "immutable": false
+    },
+    {
+      "access": "GRANTED",
+      "action": "execute",
+      "resource": "database",
+      "graph": "*",
+      "segment": "FUNCTION(*)",
+      "role": "PUBLIC",
+      "immutable": false
+    },
+    {
+      "access": "GRANTED",
+      "action": "execute",
+      "resource": "database",
+      "graph": "*",
+      "segment": "PROCEDURE(*)",
+      "role": "PUBLIC",
+      "immutable": false
+    },
+    {
+      "access": "GRANTED",
+      "action": "access",
+      "resource": "database",
+      "graph": "HOME",
+      "segment": "database",
+      "role": "PUBLIC",
+      "immutable": false
+    }
+  ],
+  "administrator_effective_grants": [
+    {
+      "access": "GRANTED",
+      "action": "load",
+      "resource": "file",
+      "graph": "*",
+      "segment": "ALL DATA",
+      "role": "PUBLIC",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "execute",
+      "resource": "database",
+      "graph": "*",
+      "segment": "FUNCTION(*)",
+      "role": "PUBLIC",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "execute",
+      "resource": "database",
+      "graph": "*",
+      "segment": "PROCEDURE(*)",
+      "role": "PUBLIC",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "access",
+      "resource": "database",
+      "graph": "HOME",
+      "segment": "database",
+      "role": "PUBLIC",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "load",
+      "resource": "file",
+      "graph": "*",
+      "segment": "ALL DATA",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "match",
+      "resource": "all_properties",
+      "graph": "*",
+      "segment": "NODE(*)",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "write",
+      "resource": "graph",
+      "graph": "*",
+      "segment": "NODE(*)",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "match",
+      "resource": "all_properties",
+      "graph": "*",
+      "segment": "RELATIONSHIP(*)",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "write",
+      "resource": "graph",
+      "graph": "*",
+      "segment": "RELATIONSHIP(*)",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "transaction_management",
+      "resource": "database",
+      "graph": "*",
+      "segment": "USER(*)",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "access",
+      "resource": "database",
+      "graph": "*",
+      "segment": "database",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "constraint",
+      "resource": "database",
+      "graph": "*",
+      "segment": "database",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "dbms_actions",
+      "resource": "database",
+      "graph": "*",
+      "segment": "database",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "index",
+      "resource": "database",
+      "graph": "*",
+      "segment": "database",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "show_constraint",
+      "resource": "database",
+      "graph": "*",
+      "segment": "database",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "show_index",
+      "resource": "database",
+      "graph": "*",
+      "segment": "database",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "start_database",
+      "resource": "database",
+      "graph": "*",
+      "segment": "database",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "stop_database",
+      "resource": "database",
+      "graph": "*",
+      "segment": "database",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    },
+    {
+      "access": "GRANTED",
+      "action": "token",
+      "resource": "database",
+      "graph": "*",
+      "segment": "database",
+      "role": "admin",
+      "immutable": false,
+      "user": "neo4j"
+    }
+  ],
+  "principal_created": true,
+  "regional_reads_passed": true,
+  "fixture": {
+    "name": "transitkg-phase8-security-fixture",
+    "id": "C9279FDA8278FF7DF53B8AFB1EDC28052A8B14EBEB9398725621BAF1C02E6D9D",
+    "removed": true,
+    "denial_codes": {
+      "create_node": "Neo.ClientError.Security.Forbidden",
+      "delete_node": "Neo.ClientError.Security.Forbidden",
+      "set_node_property": "Neo.ClientError.Security.Forbidden",
+      "add_label": "Neo.ClientError.Security.Forbidden",
+      "remove_label": "Neo.ClientError.Security.Forbidden",
+      "create_relationship": "Neo.ClientError.Security.Forbidden",
+      "delete_relationship": "Neo.ClientError.Security.Forbidden",
+      "set_relationship_property": "Neo.ClientError.Security.Forbidden",
+      "create_index": "Neo.ClientError.Security.Forbidden",
+      "create_constraint": "Neo.ClientError.Security.Forbidden"
+    }
+  },
+  "reader_effective_grants": [
+    {
+      "access": "GRANTED",
+      "action": "load",
+      "resource": "file",
+      "graph": "*",
+      "segment": "ALL DATA",
+      "role": "PUBLIC",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "GRANTED",
+      "action": "execute",
+      "resource": "database",
+      "graph": "*",
+      "segment": "FUNCTION(*)",
+      "role": "PUBLIC",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "GRANTED",
+      "action": "execute",
+      "resource": "database",
+      "graph": "*",
+      "segment": "PROCEDURE(*)",
+      "role": "PUBLIC",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "GRANTED",
+      "action": "access",
+      "resource": "database",
+      "graph": "HOME",
+      "segment": "database",
+      "role": "PUBLIC",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "DENIED",
+      "action": "load",
+      "resource": "file",
+      "graph": "*",
+      "segment": "ALL DATA",
+      "role": "transitkg_static_reader",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "DENIED",
+      "action": "execute_boosted",
+      "resource": "database",
+      "graph": "*",
+      "segment": "FUNCTION(*)",
+      "role": "transitkg_static_reader",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "DENIED",
+      "action": "write",
+      "resource": "graph",
+      "graph": "*",
+      "segment": "NODE(*)",
+      "role": "transitkg_static_reader",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "DENIED",
+      "action": "execute_boosted",
+      "resource": "database",
+      "graph": "*",
+      "segment": "PROCEDURE(*)",
+      "role": "transitkg_static_reader",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "DENIED",
+      "action": "write",
+      "resource": "graph",
+      "graph": "*",
+      "segment": "RELATIONSHIP(*)",
+      "role": "transitkg_static_reader",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "GRANTED",
+      "action": "match",
+      "resource": "all_properties",
+      "graph": "transitkg-static",
+      "segment": "NODE(*)",
+      "role": "transitkg_static_reader",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "GRANTED",
+      "action": "match",
+      "resource": "all_properties",
+      "graph": "transitkg-static",
+      "segment": "RELATIONSHIP(*)",
+      "role": "transitkg_static_reader",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "GRANTED",
+      "action": "access",
+      "resource": "database",
+      "graph": "transitkg-static",
+      "segment": "database",
+      "role": "transitkg_static_reader",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "GRANTED",
+      "action": "show_constraint",
+      "resource": "database",
+      "graph": "transitkg-static",
+      "segment": "database",
+      "role": "transitkg_static_reader",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    },
+    {
+      "access": "GRANTED",
+      "action": "show_index",
+      "resource": "database",
+      "graph": "transitkg-static",
+      "segment": "database",
+      "role": "transitkg_static_reader",
+      "immutable": false,
+      "user": "transitkg-grounding"
+    }
+  ],
+  "username": "transitkg-grounding",
+  "role": "transitkg_static_reader",
+  "existing_users_unchanged": true,
+  "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+  "effective_grants_verified": true,
+  "isolated_matching_write_denials": true
+}

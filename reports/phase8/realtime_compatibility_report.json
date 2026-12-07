@@ -1,0 +1,102 @@
+{
+  "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+  "status": "passed",
+  "neo4j_executed": true,
+  "payload_evidence": {
+    "source": "original supplied workspace JSON",
+    "path": "service alerts\\alert_27_11.json",
+    "sha256": "669f14c1814221c4d9ae02adeaf9743f471b20738bedaa010bf5b15ce54d51a4",
+    "brief_header": {
+      "GtfsRealtimeVersion": "1.0",
+      "Incrementality": 0,
+      "Timestamp": 1795543209
+    },
+    "file_header": {
+      "GtfsRealtimeVersion": "1.0",
+      "Incrementality": 0,
+      "Timestamp": 1795803115
+    },
+    "file_feed_generated_utc": "2026-11-27T18:11:55+00:00",
+    "brief_feed_generated_utc": "2026-11-24T18:00:09+00:00",
+    "header_timestamp_differs": true,
+    "active_period_present": {
+      "AC_San Pablo Ave. at West Grand Ave. Stop Closed": false,
+      "AC_ San Pablo Ave. at 32nd St.": false,
+      "AC_13th St. at Dunn Ave. Stop Move": false
+    }
+  },
+  "alerts": [
+    {
+      "alert_id": "AC_San Pablo Ave. at West Grand Ave. Stop Closed",
+      "selector": {
+        "AgencyId": "AC",
+        "StopId": "55660"
+      },
+      "stop_name": "San Pablo Av & W Grand Av",
+      "canonical_stop_id": "511-sf-bay-regional:stop:55660",
+      "cause": 9,
+      "effect": 1,
+      "routes": [
+        "AC:72",
+        "AC:72L",
+        "AC:72M",
+        "AC:802"
+      ],
+      "scope_status": "EXACT_MATCH"
+    },
+    {
+      "alert_id": "AC_ San Pablo Ave. at 32nd St.",
+      "selector": {
+        "AgencyId": "AC",
+        "StopId": "50632"
+      },
+      "stop_name": "San Pablo Av & 32nd St",
+      "canonical_stop_id": "511-sf-bay-regional:stop:50632",
+      "cause": 10,
+      "effect": 9,
+      "routes": [
+        "AC:72",
+        "AC:72M",
+        "AC:802"
+      ],
+      "scope_status": "EXACT_MATCH"
+    },
+    {
+      "alert_id": "AC_13th St. at Dunn Ave. Stop Move",
+      "selector": {
+        "AgencyId": "AC",
+        "StopId": "53368"
+      },
+      "stop_name": "13th St & Dunn Av",
+      "canonical_stop_id": "511-sf-bay-regional:stop:53368",
+      "cause": 2,
+      "effect": 9,
+      "routes": [
+        "AC:70",
+        "AC:71"
+      ],
+      "scope_status": "EXACT_MATCH"
+    }
+  ],
+  "combined": {
+    "agencies": 1,
+    "routes": 6,
+    "stops": 3,
+    "nodes": 10,
+    "operates": 6,
+    "route_serves_stop": 9,
+    "relationships": 15,
+    "paths": 9
+  },
+  "timetable": {
+    "55660": 345,
+    "service_date": "2026-11-25",
+    "on_service_date": 112,
+    "52227": 339,
+    "contradictory_direction": 0,
+    "shared_341028_agencies": [
+      "CM",
+      "SM"
+    ]
+  }
+}

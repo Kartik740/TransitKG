@@ -1,0 +1,412 @@
+{
+  "manifest_version": 1,
+  "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+  "identity": {
+    "source_snapshot_id": "gtfs-sha256-d6279860e2fe203541a574ee04db5752ecad9e5e1a38b1759cc397b1b596dfa2",
+    "normalized_build_id": "normalized-sha256-5608c0d7d93b9c6200431b5c227da598d52cd0108e9e2f410e5b012b00d28052",
+    "schema_version": "1.0.0",
+    "schema_sha256": "66c3e2d5524fcafb1608c9eb8c99125f55760781c789b2b4e1188d9360cb43db",
+    "canonical_contract_version": "1.0.0",
+    "canonical_contract_sha256": "50cdc801edd1d4518a9345f7717ef8cc82e9588778ae2e23210f13be5b97193f",
+    "graph_ready_build_id": "graph-ready-sha256-f85cdfafe998da9e7eecb6697443ebd02e45f4d43e41462db7a8a5acb82dadae",
+    "static_fingerprint": "675d71bd4e8bd82ffc1ec0d8951ca527928ca4376c681e40193d14f451892e66"
+  },
+  "deployment": {
+    "database": "transitkg-static",
+    "database_id": "FEC14225142CED808735D9B68454D6C9ABE2B5CCBD95B8B5074B0331DA905445",
+    "reference_neo4j_version": "2026.10.2",
+    "reference_edition": "enterprise"
+  },
+  "counts": {
+    "nodes": {
+      "Agency": 41,
+      "Route": 665,
+      "Trip": 92827,
+      "Stop": 21664,
+      "Service": 485,
+      "FeedSnapshot": 1
+    },
+    "relationships": {
+      "OPERATES": 665,
+      "HAS_TRIP": 92827,
+      "RUNS_ON": 92827,
+      "ROUTE_SERVES_STOP": 33985,
+      "AGENCY_SERVES_STOP": 19904,
+      "PART_OF": 2222,
+      "TRANSFER_RULE": 61
+    }
+  },
+  "partition_digests": {
+    "Agency": "31c717d3f58a4b6f735bc078385197aca3232a85c9de7da4d027556f843da28d",
+    "Route": "b2876cd64dc940bd4ca1d4d993c76193b1e74744dc1f3d1112d2faa84ca2dd9b",
+    "Trip": "5d59dadc1d1494cb1773fd8856ce710cae68ede741783be4a79ab122f9c3de8c",
+    "Stop": "69542d9d68f052a86d00054cfe148fa86c775222b386b9d4e748262d4da3ff73",
+    "Service": "c076c8801db60f47c2a20fd846450d411f47b4488ca34855fb218526fa985bb5",
+    "FeedSnapshot": "74f6357fd1ab355a47cc1c843fdc174cd2fab062f3692d9b9780ed516f3ad517",
+    "OPERATES": "a38f323470af36ac7c855a5eee5473e3c439b539728b46779d5c0cc12c0e2bd8",
+    "HAS_TRIP": "c559ba93a5b717cc78a44741e1ff270ef0ba4e0223b8d3d4b24bb0c8cb25ea33",
+    "RUNS_ON": "41e6cbb0e262377d443cf0fac349775155468a3d72a64f0696d7ee61353f203c",
+    "ROUTE_SERVES_STOP": "88c6e325b228244c64a47853c22aa634360496eabbfae56911a28db15b8dd72d",
+    "AGENCY_SERVES_STOP": "59ad9e384d9246fa8175da2cf8973bc1a2a25bde9956fe0dac033ab848374177",
+    "PART_OF": "00fecec464884ed029b708009695db224d4bb160a2c8aed5aaf9829fbfd89b68",
+    "TRANSFER_RULE": "750b6fd75ae04c795f86d9746cdc41aad72eba1715a517b3b09f0cac0e0c418f"
+  },
+  "schema_objects": {
+    "constraints": [
+      {
+        "name": "uq_Agency",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Agency"
+        ],
+        "properties": [
+          "canonical_id"
+        ]
+      },
+      {
+        "name": "uq_FeedSnapshot",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "FeedSnapshot"
+        ],
+        "properties": [
+          "normalized_build_id"
+        ]
+      },
+      {
+        "name": "uq_Route",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "canonical_id"
+        ]
+      },
+      {
+        "name": "uq_Service",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Service"
+        ],
+        "properties": [
+          "canonical_id"
+        ]
+      },
+      {
+        "name": "uq_Stop",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "canonical_id"
+        ]
+      },
+      {
+        "name": "uq_Trip",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Trip"
+        ],
+        "properties": [
+          "canonical_id"
+        ]
+      }
+    ],
+    "indexes": [
+      {
+        "name": "ix_Agency_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Agency"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Route_route_short_name",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "route_short_name"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Route_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Service_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Service"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Stop_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Stop_stop_name",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "stop_name"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Trip_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Trip"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Agency",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Agency"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Agency",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_FeedSnapshot",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "FeedSnapshot"
+        ],
+        "properties": [
+          "normalized_build_id"
+        ],
+        "owningConstraint": "uq_FeedSnapshot",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Route",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Route",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Service",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Service"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Service",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Stop",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Stop",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Trip",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Trip"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Trip",
+        "state": "ONLINE"
+      }
+    ]
+  },
+  "artifacts": {
+    "evidence_sha256": {
+      "schema/static_graph_schema.json": "66c3e2d5524fcafb1608c9eb8c99125f55760781c789b2b4e1188d9360cb43db",
+      "schema/neo4j_schema.cypher": "51b89fd1c72c6767e09de5173e680fd19b88a7f935c6979d7fad4db91734443e",
+      "schema/timetable.sql": "26a8eba623220932081582ae0eb6cdfb4f8eb517a196497fcab98b0d6b462dee",
+      "reports/phase3/canonical_identifier_contract.md": "50cdc801edd1d4518a9345f7717ef8cc82e9588778ae2e23210f13be5b97193f",
+      "data/normalized/build-5608c0d7d93b9c6200431b5c/manifest.json": "11969d832ae858f3e169c528bf3b1d7f3b6c351c5b6bdcf91e4e296b90300922",
+      "data/graph_ready/build-f85cdfafe998da9e7eecb669/manifest.json": "8e7d1ad525abe21ab2ceff93061013f704835a23988cf02615efaa4def85d7df",
+      "reports/phase6/static_graph_manifest.json": "182297fd307ded0d6f92887fb3d7f9ac9e325f77e70d21a343ad64adf22df5cf",
+      "reports/phase7/static_invariance_report.json": "49ee40b2cc874073425ea0fa0c2aa5b70ba95d3e5786ad20db32886e88a6c567",
+      "reports/phase7/benchmark_environment.json": "51256f3168d7c8d9c4579596f6094b14cb81af1384e0f62a0c6a360c6ab2d250",
+      "reports/phase7/query_benchmark_results.json": "3b8fd53bb02a1bde00f3cba7e98d9fc62f281e6bda1382aa583040a282784b51",
+      "reports/phase7/query_benchmark_samples.parquet": "bf0a8fdfe9edceb4c351be7e24b4da2b1892e7f7305a2590287be340651bf1d2",
+      "reports/phase7/storage_measurement.json": "cdc2fafee760953071af9f43b29b1b40b391487f534ce432eb85171792c8c332"
+    },
+    "raw_sha256": {
+      "agency.txt": "81392459f4983d7081f385082de51f77d29639e211e0d8196ef30278f21bd1db",
+      "areas.txt": "24cf483a71c1d8b52327e630f5058a69616ae9a20a8838873b690755c0f3995b",
+      "attributions.txt": "ba97a6fc69e3171d43a28393ac7d4e485e171bf4b17b18c99740faf18b90ebc3",
+      "calendar.txt": "1799d971d6f0ce1d54c6b8825596eb4bde0ddd3d74cc238d5997983d4bc2f635",
+      "calendar_attributes.txt": "c9d058df3a0f6f851a6c34f00379250a678c6c98b9936978ee7c6171706ff0b5",
+      "calendar_dates.txt": "e9bad5ae2a24fdd67f8331bc9088c8922d8a6198ff256ba308bcf42a57b898b1",
+      "changes-toc.md": "316feb135c13c71c10a72f8812fd3ee920c78affa545fcaa2a9119c0e41ba365",
+      "directions.txt": "0586795c99185a397e173bbb0fb6d76e2dffa1619a44dfe3c2ca2332e35599b8",
+      "fare_leg_join_rules.txt": "3c824c9b678cb7ddd3f1772195b855900692df47661c18f45a991d32b5f49fa7",
+      "fare_leg_rules.txt": "2cb2895dd3bfcd6e71424273aa93cfcf88784295ab368f4ab519cf129830d53e",
+      "fare_media.txt": "80050903a5928cb93e77aec9b5d2eff85dfafa71c858ac381a701bc76796753b",
+      "fare_products.txt": "1b44964c082a069b31b1bbd72ada12e41d041e8e57c6bc793e884e09b308490f",
+      "fare_transfer_rules.txt": "c3bd1b9f535948ce311ee6177c5905a2e39afa6ec3ac9081214be43afac0138f",
+      "feed_info.txt": "7df8579e0310c46ddbe1efa5b52fefd1a6931ba70a71a92c9f7001ed2673ca5f",
+      "levels.txt": "30e36e625f8fb6c8e99f11f6e36de1c342b3301b70899aa3aa03eac8c187f5af",
+      "mtc_feed_versions.txt": "d5e4604b9514f7548cd89e34e981378261012ff650c216f484c6db98a3e135b5",
+      "pathways.txt": "37c442e43d187b1810e3bb6c12069969735175d08e730e7d810475fe77b047af",
+      "rider_categories.txt": "e5e6e5c4e051d48c9e428ab39cfa249e7e13be883c0c426792924b81846788fe",
+      "route_attributes.txt": "ee3c45e7186cb3e59ae320161324269a6390b5a968aaf048249d1d482104da97",
+      "routes.txt": "26ca4f1f66d7373881a2f82626848641ad7ba19b16eae47c417def5042fbfdaf",
+      "shapes.txt": "3f3c5d903cd4e38e071e7f521055fbc21a808158d98bb62b59c2d721c526e055",
+      "stop_areas.txt": "e5de7e667aec156e52c7c430cd19abe04fb82d5a465f20dc73cece5f21909bbf",
+      "stop_times.txt": "48c043dfc1883efcaed8073687b3d8413947536eaa9ca142440373964eceab2e",
+      "stops.txt": "9f8340e83a5cdf0c02a3489089ebc20f4280da8caafaab093c1f60b41f2e42bf",
+      "timeframes.txt": "891323454bee574c140b1120bc19a57c230f1b82c306a44b82316854d2fd35ee",
+      "transfers.txt": "9d6d1d49d9f93047047f02c852ddf82454acadf2b6a487fab166cecfa1e6a476",
+      "trips.txt": "6f2adf6afaeec80eadefc192a28b4a737eca02144f04e6e434ee2295dfe78f7e"
+    },
+    "normalized_sha256": {
+      "agency.parquet": "be69e766b0bc8dc9db0921fc539e1914af1aa37818cc0ea97cfe27b7bde96df0",
+      "areas.parquet": "3bd44d05fc8ae8727bf3c04fa31b68db467b1b3efcca0fde051eeb7e42d5a3ef",
+      "attributions.parquet": "339f7b9a956b09b74b4a9b88c717245d0fdf472fa028e6c99fea5696afca207b",
+      "calendar.parquet": "24650cb782e4668cc176d7b2f6f67580204975886503369837805c9377ef817a",
+      "calendar_attributes.parquet": "3332ca0a597edf6def088b4bd8ca9a1d40b03722d0f8d2c461dc560d5033a1c5",
+      "calendar_dates.parquet": "1718072216f95619e94405c6c0b5f173b49651398998663c1eada81e27d19249",
+      "directions.parquet": "c3f6232be6346c0a423b018ef002a1dccd786ade84a3ad7e282571784e19ebb2",
+      "fare_leg_join_rules.parquet": "c9403267e9a6280348040228e57e7b18614c12671cad06996b7dcd22188ea113",
+      "fare_leg_rules.parquet": "54f525169566425891090d1835bb5af3083fae269246d1418b06567412235082",
+      "fare_media.parquet": "3a7e4a52a4a569592bc348d145eac6790be9e41ba3a09b212d1a3fa1473169c5",
+      "fare_products.parquet": "9acf7f6ba9a0891e83270ffd02e7ccb26cac2cf70c6a80357fff4c6deff2522c",
+      "fare_transfer_rules.parquet": "6a14331cf5b111c5953b027235ea8766931e5a22a4277e21b6d2ff8ef57a2f14",
+      "feed_info.parquet": "54641f8a5b25d6bdbd8f3beaee6ffd6fd51906c9305a3d952abe91cb7b81c677",
+      "levels.parquet": "44b33227841322952e2419ccc4620637d1cc54268a030dccc06f5ee0bbf93100",
+      "mtc_feed_versions.parquet": "2c56cda8e437472cc8996c4b21e539e28df5ab980963a7a1b0fe81a15aa9f4ca",
+      "pathways.parquet": "70f7eab85b276d3d1c5eb50a1dbca15002ed07a73aff6d698f3949b9cc8a6fc5",
+      "rider_categories.parquet": "b117fd8e1ebfe614c5b1a0fa9dd84b76c6f61ac7967ee76eb43c675e5161db75",
+      "route_attributes.parquet": "56e1f15caf7865066c76e92635da8095acbad85c43e98b55a25bdf33a5ab7c1f",
+      "routes.parquet": "85b112ea2588997d18700d7bf65a1a3de50a5c366425d7640909b9095f5e502b",
+      "shapes.parquet": "26ada359335d3bcf9f8185644f29d1d40b68b569515b8acb4f2c622f650f92a0",
+      "stop_areas.parquet": "6327f901ed295e5e148281f907ade326348c33fe4030b0c35f5f251decff89f9",
+      "stop_times.parquet": "548a318e1fe9be630f7bc9e45d736008d7eb4fabea37f84d7170cc3f39f2dafc",
+      "stops.parquet": "6c2d307c0e1f83ad8f28e743e8dcb0e1b939bb5e5143b254a36b6dc676dd7432",
+      "timeframes.parquet": "d8565ef1a8b48c3859cb97ed549dbd7be3a56534a4dc82507f403bfb4523c787",
+      "transfers.parquet": "09b251047e131335c17e6a6b00b4fc22e8948e3c52277551cd981a97d0292ab8",
+      "trips.parquet": "8b8c8ae12445717479733b70e9daaa960e8401b17a3a365f282cea4ca5a924ef",
+      "row_exception_ledger.parquet": "712a740a0b851cba4b9bd8c7388b0b46653937bd022e64432f88585bce208cf0",
+      "canonical_ids.parquet": "97f31281206baabdbb064664d6d55b2f66c956e66faad438d727e7e5c804ef59",
+      "route_stops.parquet": "ea8266aa5530f8adab69badf0fa389bfcade37f44626051bfbe247c646328941",
+      "agency_stops.parquet": "2cf4bae86c175790c6a62176ad4a15b7c111b6101bb846f226c3c95ab43ec33d",
+      "trip_selector_context.parquet": "ad53643bebe61c6cf422dfcbc7d5f39212bb767472ff1f5ddd33991d45cdb4fe",
+      "stop_alias_candidates.parquet": "3c550a6569f71156f3ea8ae2a8a23348f852f7cdee9bad5b358c5f6ef0fb0135"
+    },
+    "graph_ready_sha256": {
+      "nodes/Agency.parquet": "c18302ce9b902f6b2f8dd9f67be2dfbf7b96d920be96605d91a2fbd300b6e74d",
+      "nodes/Route.parquet": "499ec22958527371eef19ed5d2099ffd5cf018c9178a0d90ec0d05365358b07b",
+      "nodes/Trip.parquet": "1ec3401b6615ce862c7c0bfa74471e755c8898b47558179447860ba8e7117fe9",
+      "nodes/Stop.parquet": "107c2e0fb080d7910665654117fff9c882a64a99b3f2e85bdb776624e4b2d8aa",
+      "nodes/Service.parquet": "4a7de1aa2fa76f74db3dfc26a8e380a4f8b7e9d56b4eb0c8d855204daf2f0807",
+      "nodes/FeedSnapshot.parquet": "cca865800fcc962d42d359470eae79461eae62aea5735ec0b2b6cde74a1dee30",
+      "relationships/OPERATES.parquet": "3d5fc3b0a450292bf7429b4a2ab30354ffae6b5fb595d72831618ba37b7d78b1",
+      "relationships/HAS_TRIP.parquet": "813899676c34b29c9bccb6a0bd1a09901deb25f6ea38c34f914269e90d1325e8",
+      "relationships/RUNS_ON.parquet": "fe7ed81bc03fe8d9969299d10fc15fdcc4b446043dc8be641fa2cf2b02e219bd",
+      "relationships/ROUTE_SERVES_STOP.parquet": "b445bf9ffa4d7236b628d6d01e10abaae0edbe98cd047f647e467e2b53c2a7fc",
+      "relationships/AGENCY_SERVES_STOP.parquet": "bc38ffdcaef4d8641c5b59dde63b491c0fe8380240c649c9965872a0ccd6dfd5",
+      "relationships/PART_OF.parquet": "afd4141cdd78d665c41aef154735405bc7f4ad49956be05ad2ae26b760d73e8e",
+      "relationships/TRANSFER_RULE.parquet": "a45846b87b19afa51cfb4bcf7b0e2b2c996da0753a7a6bb346475964f40e09d3"
+    }
+  },
+  "external": {
+    "normalized_path": "data/normalized/build-5608c0d7d93b9c6200431b5c",
+    "timetable": "stop_times.parquet",
+    "calendar": [
+      "calendar.parquet",
+      "calendar_dates.parquet"
+    ],
+    "canonical_mapping": "canonical_ids.parquet",
+    "shapes": "shapes.parquet"
+  },
+  "known_limits": [
+    "One pinned regional deployment and schedule snapshot",
+    "External operator aliases are unverified",
+    "Lightweight checks cannot detect arbitrary graph content drift",
+    "Dynamic schema is undecided"
+  ],
+  "validation": {
+    "status": "READY",
+    "offline_artifacts": "verified",
+    "frozen_at_utc": "2026-12-07T17:43:38.113701+00:00",
+    "live_acceptance": "verified",
+    "verified_at_utc": "2026-12-07T17:56:55.826874+00:00"
+  }
+}

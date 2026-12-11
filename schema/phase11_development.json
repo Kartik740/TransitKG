@@ -1,0 +1,71 @@
+{
+  "build_id": "f1359a457fcec2039a01c8e92ba88403d7b1f88e9f05eea8e9727cdade8a0fc6",
+  "paired_samples": [
+    {
+      "text_id": "3fa4f635a65b0d317ece27aee4a553bd48c05ea9d2e3c13fba7af65ebfbe61e9",
+      "representative_alert": "AC_San Pablo Ave. at West Grand Ave. Stop Closed",
+      "rationale": "stop closure and indefinite timing",
+      "leakage_groups": [
+        "14f7804cb717c18c5a0f4df3342939aae983e2cce40034a9a28d710aafeb5e7a"
+      ]
+    },
+    {
+      "text_id": "4f6de2448c145dc4c49da0e4e2f85bdba106138c7865b21eaa73aad8a2320deb",
+      "representative_alert": "AC_ San Pablo Ave. at 32nd St.",
+      "rationale": "relocation with no named replacement",
+      "leakage_groups": [
+        "7f2f3cbf2e2c63a70f01ec3b31ccd67856e4b5927ee3a56782a0ebe2406b34a2"
+      ]
+    },
+    {
+      "text_id": "7223f871704f9717639055b5cd9889bf82fdf98a8e6d5171df9adeefcea263ed",
+      "representative_alert": "AC_13th St. at Dunn Ave. Stop Move",
+      "rationale": "conflicting multilingual dates",
+      "leakage_groups": [
+        "51a430b190f3ab1fc384aa217a40a8a5e1fe867a07318ec48790946e540d8a32"
+      ]
+    },
+    {
+      "text_id": "e165d59fde95ba80b95cd1d017c8c390b9ae389005c670676aa76924a18b9f2d",
+      "representative_alert": "SC_RTA:15371678",
+      "rationale": "affected and alternative boarding roles",
+      "leakage_groups": [
+        "848ccdf7f5b9562cb88492aa07308db71c879ed6d8cf83fe78b5facd69fffdf2"
+      ]
+    },
+    {
+      "text_id": "54700a39dd0d8767b3ec4af331efa5243405cbc5a6dcff22ee2ce1f83838f0a1",
+      "representative_alert": "CT_850e9a71-1096-461f-9b0f-20d71eda224d",
+      "rationale": "header-only platform change",
+      "leakage_groups": [
+        "4ff6a547868399a21a05b50b6e3fbc508859161e69db13ecde576b72ff0c89b1"
+      ]
+    },
+    {
+      "text_id": "ac8c8e2f2d0c4ee3692f5a779c5c8e285cc1def3f672380fbc0c8473799c9d32",
+      "representative_alert": "AC_Otis Dr. Stops Closed",
+      "rationale": "weekday recurrence and open-ended wording",
+      "leakage_groups": [
+        "c9abf19bb5f9530b58ed2b57d399e6c3041de90f595f1c410f6916e4e74728a6"
+      ]
+    },
+    {
+      "text_id": "00a20b8783c9d48f2ffe3d7eafcf3062b410b41a36c65903e34cf467d6a9d7b5",
+      "representative_alert": "SC_RTA:15894026",
+      "rationale": "direction-specific detour variants",
+      "leakage_groups": [
+        "bf58b2ab21d777dc66ff084e3a244b5019569bbb3f783e8fc1f1256729acdfc1"
+      ]
+    },
+    {
+      "text_id": "fdf6abca9f6b171e53e7f932412eda1ee4cb590e79181c3052fea66fab21edb0",
+      "representative_alert": "SF_16957",
+      "rationale": "general weather information and missing structured labels",
+      "leakage_groups": [
+        "410059e4283e0c01471ef2fd099fee3069fd232aed5fd7bf80e412c0c9896cc5"
+      ]
+    }
+  ],
+  "evaluation_status": "development_only",
+  "phase10_corpus_previously_inspected": true
+}

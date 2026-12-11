@@ -1,0 +1,82 @@
+{
+  "documentation_checked_local_day": "2026-12-11",
+  "model_probe": {
+    "outcome": "MODEL_METADATA",
+    "metadata": {
+      "name": "models/gemini-4-hydrogen",
+      "version": "3.0",
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536,
+      "supported_actions": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ],
+      "sdk_version": "2.34.0"
+    },
+    "generation_attempts": 0,
+    "credential_loaded": true,
+    "sent_alert_text": false
+  },
+  "method": "v1beta models.generateContent",
+  "stateless": true,
+  "native_options": {
+    "thinking_levels": [
+      "LOW",
+      "MEDIUM",
+      "HIGH",
+      "XHIGH"
+    ],
+    "thinking_level_default_locally": "LOW",
+    "tools": [],
+    "sdk_retries": 0,
+    "sdk_automatic_continuation": false,
+    "model_unified_context": 1048576,
+    "foreground_output_limit": 65536
+  },
+  "prompt_version": "transitkg-extraction-prompt-v1",
+  "common_prompt_sha256": "56ea4448bcb493797e63972aabbf37e0259f86b0a9d16410da9021094e7ef8cd",
+  "semantic_guidance_sha256": "6ce1af79babff9955f4e551da75b706d279a465541846614e80e000c71769547",
+  "local_output_schema_sha256": "346adb8bcdf036bc124a3d9a0b0d479a6fa2eab3b0b3eee47b6de33780683d2c",
+  "standard_stated_costs_usd_per_million": {
+    "free": {
+      "ordinary_input": 0,
+      "output_and_thinking": 0
+    },
+    "paid": {
+      "ordinary_input": 1.5,
+      "output_and_thinking": 7.5,
+      "implicitly_cached_input": 0.075
+    }
+  },
+  "reported_public_free_project_limits": {
+    "rpm": 5,
+    "input_tpm": 250000,
+    "rpd": 20,
+    "project_quota_verified_by_provider_dashboard": false
+  },
+  "actual_synthetic_operation": {
+    "rpm_ceiling": 1,
+    "tpm_local_reservation": 250000,
+    "rolling_rpd_ceiling": 20,
+    "primary_tier_basis": "user confirmed Free tier"
+  },
+  "credential_names": [
+    "LLM_API_KEY",
+    "LLM_API_KEY_2",
+    "LLM_API_KEY_3"
+  ],
+  "credential_status": "All three parsed locally. Live model metadata and generation used slot 1.",
+  "failover": "Opt-in on explicit credential rejection only. All attempts share the same local quota and stored cooldown.",
+  "source_policy": "511 sublicense and Google Free-tier training/review terms were checked. Archived alert transfer not authorized by available evidence.",
+  "official_sources": [
+    "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
+    "https://aistudio.google.com/docs/structured-output",
+    "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen",
+    "https://aistudio.google.com/docs/rate-limits",
+    "https://aistudio.google.com/docs/terms",
+    "https://developers.google.com/terms",
+    "https://511.org/sites/default/files/pdfs/511_Data_Agreement_Final.pdf"
+  ],
+  "public_quota_example": "https://discuss.ai.google.dev/t/interactions-api-polling-get-interactions-id-counts-against-model-generation-rpm-rpd-limits/212080"
+}

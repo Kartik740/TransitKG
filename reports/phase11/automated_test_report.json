@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-11T14:15:09.058494+00:00",
+  "phases_2_to_10_offline": {
+    "total": 104,
+    "passed": 104,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "phase_11_offline": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  }
+}

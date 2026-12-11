@@ -85,9 +85,10 @@ class ReleaseTests(unittest.TestCase):
         d,_,_=self.driver_fixture()
         content={"imported_fingerprint":self.release["identity"]["static_fingerprint"],
                  "partition_digests":self.release["partition_digests"],"counts":self.release["counts"]}
-        pre=({"artifacts":{}},{"input_files":[],"artifacts":{}},{})
+        schema=release.d.read(release.ROOT/"schema/static_graph_schema.json")
+        pre=({"artifacts":{}},{"input_files":[],"artifacts":{}},schema)
         with (patch.object(gate.importer,"preflight",return_value=pre),
-              patch.object(gate.verifier,"catalog"),
+              patch.object(gate.verifier,"catalog",return_value=self.release["schema_objects"]),
               patch.object(gate.verifier,"verify_content",return_value=content) as live):
             self.assertEqual(gate.check_driver(d,self.release,audit=True,full=True)["status"],"AUDIT_PASSED")
             live.assert_called_once()

@@ -1,0 +1,34 @@
+{
+  "review_date": "2026-12-11",
+  "source": "Researcher's statement in the project brief and follow-up conversation",
+  "purpose": "TransitKG academic research",
+  "local_research": "Confirmed by researcher",
+  "written_511_clarification": {
+    "provided": false,
+    "date": null,
+    "sha256": null
+  },
+  "archived_alerts_to_gemini_free": "Scope unverified",
+  "live_alerts_to_gemini_free": "Scope unverified",
+  "static_gtfs_context_to_gemini_free": "Scope unverified",
+  "paid_processing": "No expenditure approved",
+  "authority_to_use_five_credentials": "Confirmed by researcher",
+  "tier": "Free for all five, reported by researcher",
+  "project_specific_quotas": "Not supplied",
+  "terms_review": {
+    "public_agreement": "https://511.org/sites/default/files/2026-04/511_Data_Agreement_Final_2026.pdf",
+    "public_agreement_file_hash": null,
+    "public_agreement_hash_limitation": "Official PDF read through the web tool. A separate direct download failed TLS validation.",
+    "agreement_sections": [
+      "1 and 2(c) address use, sublicensing and written acceptance",
+      "2(g) addresses launch documentation",
+      "5(b) requires attribution with a link near access to the data"
+    ],
+    "attribution": "Data provided by 511.org.",
+    "attribution_url": "https://511.org",
+    "unpaid_data_terms": "https://aistudio.google.com/docs/terms",
+    "application": "Google describes product improvement and possible human review under its standard unpaid terms, with regional exceptions. No project-specific processing exception was supplied."
+  },
+  "runner_gate": "Supply the written clarification with --511-authorization. Confirm the applicable processing scope, including the separate static transfer option for grounded requests.",
+  "sent_511_data_to_gemini": 0
+}

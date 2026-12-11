@@ -1,0 +1,378 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:transitkg:candidate-extraction:v1",
+  "type": "object",
+  "properties": {
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      },
+      "maxItems": 12
+    },
+    "no_event_reason": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        null,
+        "GENERAL_INFORMATION",
+        "INSUFFICIENT_EVIDENCE",
+        "NO_OPERATIONAL_CLAIM"
+      ]
+    }
+  },
+  "required": [
+    "events",
+    "no_event_reason"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "section": {
+          "type": "string",
+          "enum": [
+            "header",
+            "description",
+            "tts_header",
+            "tts_description"
+          ]
+        },
+        "entry_index": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 1
+        },
+        "match_index": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "section",
+        "entry_index",
+        "quote"
+      ],
+      "additionalProperties": false
+    },
+    "mention": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "entity_type": {
+          "type": "string",
+          "enum": [
+            "AGENCY",
+            "ROUTE",
+            "STOP",
+            "STATION",
+            "TRIP_OR_TRAIN",
+            "PLATFORM",
+            "STREET",
+            "LOCATION",
+            "OTHER"
+          ]
+        },
+        "role": {
+          "type": "string",
+          "enum": [
+            "OPERATOR",
+            "AFFECTED",
+            "ALTERNATIVE_BOARDING",
+            "TEMPORARY_REPLACEMENT",
+            "ORIGINAL_PLATFORM",
+            "REPLACEMENT_PLATFORM",
+            "DETOUR_WAYPOINT",
+            "CONTEXT"
+          ]
+        },
+        "surface": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reported_identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identifier_type": {
+          "type": "string",
+          "enum": [
+            "PUBLIC_STOP_CODE",
+            "ROUTE_LABEL",
+            "TRAIN_NUMBER",
+            "PLATFORM_LABEL",
+            "OTHER"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "maxItems": 8,
+          "minItems": 1
+        },
+        "identifier_evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "maxItems": 8,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "id",
+        "entity_type",
+        "role",
+        "surface",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "claim": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "CAUSE",
+            "SERVICE_EFFECT",
+            "DIRECTION",
+            "DELAY_DURATION",
+            "PLATFORM_CHANGE",
+            "DETOUR_INSTRUCTION",
+            "ACCESSIBILITY_IMPACT",
+            "PASSENGER_INSTRUCTION",
+            "PERMANENCE",
+            "OTHER"
+          ]
+        },
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "maxItems": 8,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "kind",
+        "value",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "period": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": [
+            "START",
+            "END",
+            "RANGE",
+            "DAILY_WINDOW",
+            "WEEKDAY_RESTRICTION",
+            "SELECTED_DATES",
+            "RELATIVE",
+            "IMMEDIATELY",
+            "OPEN_ENDED",
+            "PERMANENT",
+            "CONDITIONAL",
+            "OTHER"
+          ]
+        },
+        "expression": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "maxItems": 8,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "kind",
+        "expression",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "impact": {
+      "type": "object",
+      "properties": {
+        "mentions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 24
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          },
+          "maxItems": 24
+        },
+        "temporal": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/period"
+          },
+          "maxItems": 24
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "maxItems": 8,
+          "minItems": 1
+        }
+      },
+      "required": [
+        "mentions",
+        "claims",
+        "temporal",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "uncertainty": {
+      "type": "object",
+      "properties": {
+        "topic": {
+          "type": "string",
+          "minLength": 1
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "NOT_STATED",
+            "EXPLICITLY_UNKNOWN",
+            "AMBIGUOUS",
+            "CONFLICTING",
+            "INAPPLICABLE"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "maxItems": 8
+        }
+      },
+      "required": [
+        "topic",
+        "state",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "event": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "STOP_CLOSURE",
+            "STOP_RELOCATION",
+            "ROUTE_DETOUR",
+            "SERVICE_CANCELLATION",
+            "SERVICE_SUSPENSION",
+            "SERVICE_DELAY",
+            "SCHEDULE_CHANGE",
+            "PLATFORM_CHANGE",
+            "ELEVATOR_OUTAGE",
+            "ESCALATOR_OUTAGE",
+            "REDUCED_SERVICE",
+            "ACCESSIBILITY_DISRUPTION",
+            "SERVICE_INFORMATION",
+            "OTHER",
+            "UNKNOWN"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "maxItems": 8,
+          "minItems": 1
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim"
+          },
+          "maxItems": 24
+        },
+        "mentions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/mention"
+          },
+          "maxItems": 32
+        },
+        "impacts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/impact"
+          },
+          "maxItems": 24
+        },
+        "temporal": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/period"
+          },
+          "maxItems": 24
+        },
+        "uncertainty": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/uncertainty"
+          },
+          "maxItems": 16
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "evidence",
+        "claims",
+        "mentions",
+        "impacts",
+        "temporal",
+        "uncertainty"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

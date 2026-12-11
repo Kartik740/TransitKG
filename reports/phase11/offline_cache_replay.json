@@ -1,0 +1,211 @@
+{
+  "provider": "deterministic_mock",
+  "live_attempts": 0,
+  "first": {
+    "attempts": 2,
+    "cache_hits": 0,
+    "cache_misses": 2,
+    "candidates": 2,
+    "charged_token_reservation": 18001,
+    "elapsed_seconds": 0.099688199989032,
+    "planned": 2,
+    "requested": 2,
+    "run_id": "f86cbcf3f9b846d5ab1c4393fdf6746a",
+    "status": "FINISHED"
+  },
+  "replay": {
+    "attempts": 0,
+    "cache_hit_seconds": [
+      0.0030531000084010884,
+      0.0018502000020816922
+    ],
+    "cache_hits": 2,
+    "cache_misses": 0,
+    "candidates": 0,
+    "charged_token_reservation": 0,
+    "elapsed_seconds": 0.010927399998763576,
+    "planned": 2,
+    "requested": 0,
+    "run_id": "3e95b2a52ff74d37ba77541285cd9c9a",
+    "status": "FINISHED"
+  },
+  "cases": [
+    {
+      "text_id": "63d709b5e38942848763591ff2f92091ef8dc36e07dd7a18fc861aa5aa8b2f37",
+      "cache_key": "627abe6d13dc741efaad0ecbba53bfa3c959e192fbd80882e9fb5e5722d83fe1",
+      "observations": [
+        "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db",
+        "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec",
+        "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e",
+        "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3"
+      ],
+      "source_alerts": [
+        "AC_ Tilden Way & Blanding Ave. Detour"
+      ],
+      "structural_versions": [
+        "5cd8019dbd13f9501d0c689a20d992e7837141256e99624564871409995c3d2b",
+        "895696d90d70df79736c1c788a1053f5fc543f2ef68133f7a83445562fe84597"
+      ],
+      "normalized_versions": [
+        "f7b78d67c26d835c86aafb3019fbaef0033df375a83aad78c2d938d2d6efa275"
+      ],
+      "verified_raw_spans": 8
+    },
+    {
+      "text_id": "1840e3259b823009331692b52463f72341accf3cb72a9857cce03bf032054d5d",
+      "cache_key": "9b6ec1ba5e54f554c0c5ba39f9a8bf194e0de509221731b218ce206d3d2d73ee",
+      "observations": [
+        "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db",
+        "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec",
+        "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e",
+        "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e",
+        "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3"
+      ],
+      "source_alerts": [
+        "SC_RTA:15929907",
+        "SC_RTA:15931405"
+      ],
+      "structural_versions": [
+        "55b7f2e0320c810fd6c1033c65d41eea13956877b314a190f638e17221a78a7d",
+        "623f137d7e4119f7b792b742dde5fee4e79a2cf80485c2fcb6eafd311ab3f888"
+      ],
+      "normalized_versions": [
+        "0a3b7e5e2257e2c7fc7a08bb63b0cacac9b5d72a92f55a03a292b1b5ccf1c08e",
+        "17e19a352f6013e24eb0f30c9e6d05c8fdb2a3dfc2db2711d46c0cc7a1003a33"
+      ],
+      "verified_raw_spans": 5
+    }
+  ],
+  "all_live_order_only_rows_verified": [
+    {
+      "alert_id": "AC_ Tilden Way & Blanding Ave. Detour",
+      "old_structural": "895696d90d70df79736c1c788a1053f5fc543f2ef68133f7a83445562fe84597",
+      "new_structural": "5cd8019dbd13f9501d0c689a20d992e7837141256e99624564871409995c3d2b",
+      "text_id": "63d709b5e38942848763591ff2f92091ef8dc36e07dd7a18fc861aa5aa8b2f37",
+      "same_effective_request_per_condition": {
+        "text_only": "d6ecc171c3f25064296096d1f28f42f359fa7ed29c8e72934a2bc0abb0a12425",
+        "schema_aware": "cf809e2c1fce0074e13263e353574b4e03d133c9301135df5d1a02238652fd3e"
+      }
+    },
+    {
+      "alert_id": "AC_14th St. & Broadway Detou",
+      "old_structural": "4f67cc39efdd5a6d8da73c32cf783f42f3f274d7619aac52bed7804b395cc8d6",
+      "new_structural": "2595ee163627bcd7c466acce7d61b77a3e80da134bbb11d5351b9b4cab033bdb",
+      "text_id": "8a96a3b1746a942f6e6421960f7355338a26d5e24f1c03ebf85339880cad75c3",
+      "same_effective_request_per_condition": {
+        "text_only": "788e488009234c72cfc9761a39352aa29cf3f0452832a6975b73b44bfc1629f3",
+        "schema_aware": "f4a8e1a115fd9a6806fae70e034daba5a4465c87df3863ff891e10c05b3fdc5f"
+      }
+    },
+    {
+      "alert_id": "AC_Blanding Ave. & Broadway Stops Closed (Ext)",
+      "old_structural": "ff00c3f4c05b981fb21678dfa42e369d9fcbb32a46bf0e73d48b895062d00f4f",
+      "new_structural": "94f96cd7bf41e8ab968cf1371b5a12891b5040beb87611e76ffee8a2e8b21705",
+      "text_id": "f5735cfacfcddc42fb1024c19e6a38856e463e7ca7a233099eff74400318be75",
+      "same_effective_request_per_condition": {
+        "text_only": "cb26edbe83da88114482798b0954837c59acad6ecbc9da95ba677e925522a9cb",
+        "schema_aware": "5cbf62a44b001f05b5baa24ca7c2045c54a73b2cba90cf25dad7fefde345cd42"
+      }
+    },
+    {
+      "alert_id": "AC_Fremont Blvd. Stops Closed Aug 31 - Jan 10",
+      "old_structural": "42534353f1e0f9423362586695d5e63bbafa721d040f392bd731d0a27909be2d",
+      "new_structural": "a8fa0d3d3740cab663de5548b709046bc7ef61fcb3a09a066be8f39b65c9d83a",
+      "text_id": "f0f4c124484ede60c2871c7759b8571d799cc2c36396589af358b76f4a143d91",
+      "same_effective_request_per_condition": {
+        "text_only": "bd170f100dd5f9381fa0d6b71c674cd5695b5b1c1c520a60d626a59b8549ab2e",
+        "schema_aware": "abdaf1bf03ba461b0091975abd6085c2588d1719cb4725f9d93281f169689a9a"
+      }
+    },
+    {
+      "alert_id": "AC_Meekland Ave. Detours",
+      "old_structural": "9e9eec560dd310cdbb72097578c0b6b5ee49fb4717406abf8bfe77b6a6e2c7b5",
+      "new_structural": "ae70e332f5bfdb06bc7f19a7465248853e69a97c17af8af4301f898693582771",
+      "text_id": "aa35c321e665b8268a1585df13f39d9369ba3511ecfc25f4af1ef2fb5a5e9edf",
+      "same_effective_request_per_condition": {
+        "text_only": "025f78ca348d6e4e795e7eafa252d901269019fc6f434691dd4533d67c50cde3",
+        "schema_aware": "cd3413016e0ecf0cb0e90555f38f5f0c9d21f3bec9151389da03a0e4f5324a0f"
+      }
+    },
+    {
+      "alert_id": "AC_Otis Dr. Stops Closed",
+      "old_structural": "c9312c44c7a1e7580a7484e43c040e33144aa4d85ddd5b5bbeffe830f2f546b9",
+      "new_structural": "40a8439c82db6ad00db076c5d743e0a9d9ca77a30530cb987bd5eab6d12be9ac",
+      "text_id": "ac8c8e2f2d0c4ee3692f5a779c5c8e285cc1def3f672380fbc0c8473799c9d32",
+      "same_effective_request_per_condition": {
+        "text_only": "fc0f3aedb4a061a3eb86ee099b5a5030461cf6ee882beb242552313da9385c11",
+        "schema_aware": "abfdd787fcb27bd55239b14adad0a403f91efa2c82ffa7ab678514a1a4e33805"
+      }
+    },
+    {
+      "alert_id": "SC_RTA:15934210",
+      "old_structural": "9a01402c95b654483555e68efdb70c209ef03c236712c85847b7e29989a301cf",
+      "new_structural": "44e6bf2686ec143d199b5893317259d5dcc91885b9cb88cbbbb499a8c01a38f1",
+      "text_id": "b4d06ac8828a72b4f218474c123d71f3c65b270d33d12247e5cb5d41048ef163",
+      "same_effective_request_per_condition": {
+        "text_only": "0fcf7d64058c057ff6ea8baa156e3bb59aa3ede0c3701ec915d9533a09cf7e2e",
+        "schema_aware": "7f37ab9c87ec9faa65dec03942002494ffd6c16c421675bbd1c054f3857bbc25"
+      }
+    },
+    {
+      "alert_id": "AC_ Tilden Way & Blanding Ave. Detour",
+      "old_structural": "5cd8019dbd13f9501d0c689a20d992e7837141256e99624564871409995c3d2b",
+      "new_structural": "895696d90d70df79736c1c788a1053f5fc543f2ef68133f7a83445562fe84597",
+      "text_id": "63d709b5e38942848763591ff2f92091ef8dc36e07dd7a18fc861aa5aa8b2f37",
+      "same_effective_request_per_condition": {
+        "text_only": "d6ecc171c3f25064296096d1f28f42f359fa7ed29c8e72934a2bc0abb0a12425",
+        "schema_aware": "cf809e2c1fce0074e13263e353574b4e03d133c9301135df5d1a02238652fd3e"
+      }
+    },
+    {
+      "alert_id": "AC_14th St. & Broadway Detou",
+      "old_structural": "2595ee163627bcd7c466acce7d61b77a3e80da134bbb11d5351b9b4cab033bdb",
+      "new_structural": "4f67cc39efdd5a6d8da73c32cf783f42f3f274d7619aac52bed7804b395cc8d6",
+      "text_id": "8a96a3b1746a942f6e6421960f7355338a26d5e24f1c03ebf85339880cad75c3",
+      "same_effective_request_per_condition": {
+        "text_only": "788e488009234c72cfc9761a39352aa29cf3f0452832a6975b73b44bfc1629f3",
+        "schema_aware": "f4a8e1a115fd9a6806fae70e034daba5a4465c87df3863ff891e10c05b3fdc5f"
+      }
+    },
+    {
+      "alert_id": "AC_Blanding Ave. & Broadway Stops Closed (Ext)",
+      "old_structural": "94f96cd7bf41e8ab968cf1371b5a12891b5040beb87611e76ffee8a2e8b21705",
+      "new_structural": "ff00c3f4c05b981fb21678dfa42e369d9fcbb32a46bf0e73d48b895062d00f4f",
+      "text_id": "f5735cfacfcddc42fb1024c19e6a38856e463e7ca7a233099eff74400318be75",
+      "same_effective_request_per_condition": {
+        "text_only": "cb26edbe83da88114482798b0954837c59acad6ecbc9da95ba677e925522a9cb",
+        "schema_aware": "5cbf62a44b001f05b5baa24ca7c2045c54a73b2cba90cf25dad7fefde345cd42"
+      }
+    },
+    {
+      "alert_id": "AC_Fremont Blvd. Stops Closed Aug 31 - Jan 10",
+      "old_structural": "a8fa0d3d3740cab663de5548b709046bc7ef61fcb3a09a066be8f39b65c9d83a",
+      "new_structural": "42534353f1e0f9423362586695d5e63bbafa721d040f392bd731d0a27909be2d",
+      "text_id": "f0f4c124484ede60c2871c7759b8571d799cc2c36396589af358b76f4a143d91",
+      "same_effective_request_per_condition": {
+        "text_only": "bd170f100dd5f9381fa0d6b71c674cd5695b5b1c1c520a60d626a59b8549ab2e",
+        "schema_aware": "abdaf1bf03ba461b0091975abd6085c2588d1719cb4725f9d93281f169689a9a"
+      }
+    },
+    {
+      "alert_id": "AC_Meekland Ave. Detours",
+      "old_structural": "ae70e332f5bfdb06bc7f19a7465248853e69a97c17af8af4301f898693582771",
+      "new_structural": "9e9eec560dd310cdbb72097578c0b6b5ee49fb4717406abf8bfe77b6a6e2c7b5",
+      "text_id": "aa35c321e665b8268a1585df13f39d9369ba3511ecfc25f4af1ef2fb5a5e9edf",
+      "same_effective_request_per_condition": {
+        "text_only": "025f78ca348d6e4e795e7eafa252d901269019fc6f434691dd4533d67c50cde3",
+        "schema_aware": "cd3413016e0ecf0cb0e90555f38f5f0c9d21f3bec9151389da03a0e4f5324a0f"
+      }
+    },
+    {
+      "alert_id": "AC_Otis Dr. Stops Closed",
+      "old_structural": "40a8439c82db6ad00db076c5d743e0a9d9ca77a30530cb987bd5eab6d12be9ac",
+      "new_structural": "c9312c44c7a1e7580a7484e43c040e33144aa4d85ddd5b5bbeffe830f2f546b9",
+      "text_id": "ac8c8e2f2d0c4ee3692f5a779c5c8e285cc1def3f672380fbc0c8473799c9d32",
+      "same_effective_request_per_condition": {
+        "text_only": "fc0f3aedb4a061a3eb86ee099b5a5030461cf6ee882beb242552313da9385c11",
+        "schema_aware": "abfdd787fcb27bd55239b14adad0a403f91efa2c82ffa7ab678514a1a4e33805"
+      }
+    }
+  ]
+}

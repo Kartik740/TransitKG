@@ -1,0 +1,44 @@
+{
+  "contract": "transitkg-phase9-baseline-v1",
+  "source_report": "reports/phase9/collection_statistics.json",
+  "observations": [
+    {
+      "id": "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e",
+      "kind": "historical",
+      "payload_sha": "669f14c1814221c4d9ae02adeaf9743f471b20738bedaa010bf5b15ce54d51a4",
+      "bytes": 172807
+    },
+    {
+      "id": "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3",
+      "kind": "historical",
+      "payload_sha": "ff9c604957858e58630ac4ea7abbb08ced525d56d483791bd824232d580bd744",
+      "bytes": 306575
+    },
+    {
+      "id": "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e",
+      "kind": "live",
+      "payload_sha": "d20ba500c6defdcbc976f38710ed1e879f6b91bc7462a65fbbf3f8ab7934e939",
+      "bytes": 134388
+    },
+    {
+      "id": "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec",
+      "kind": "live",
+      "payload_sha": "d4978eb3d4082256a97b6768afc4abdeb2b58fba3b0f236bdd2c5178d62c8a5c",
+      "bytes": 134388
+    },
+    {
+      "id": "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db",
+      "kind": "live",
+      "payload_sha": "59e39a9ee38121eef29b98d3c98c03cd4234834a89b81a970d411cc8ecb3f440",
+      "bytes": 134388
+    }
+  ],
+  "schedule_context": {
+    "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+    "agency_timezones": [
+      "America/Los_Angeles"
+    ],
+    "source": "normalized agency.parquet agency_timezone",
+    "role": "candidate transit locale context, not a text-time resolution"
+  }
+}

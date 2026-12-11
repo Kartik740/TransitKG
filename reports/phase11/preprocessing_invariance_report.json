@@ -1,0 +1,112 @@
+{
+  "archive_byte_identical": true,
+  "verified_original_receipts": 5,
+  "archive_sha256": "93d71feeb3198b3f06114360bda2e1557d758aa1ff521b3b8189a6102ee4ae35",
+  "archive_verification": {
+    "status": "verified",
+    "contract": "transitkg-realtime-v1",
+    "payloads": 5,
+    "payload_bytes": 882546,
+    "observations": 5,
+    "archive_file_bytes": 937984
+  },
+  "build_id": "f1359a457fcec2039a01c8e92ba88403d7b1f88e9f05eea8e9727cdade8a0fc6",
+  "all_seven_table_checksums": {
+    "comparisons": {
+      "bytes": 763090,
+      "file": "comparisons.jsonl",
+      "rows": 5,
+      "sha256": "4656947012e4ca701c8fdeb714ea58e52dd83d672f959ea11c7c5690d731dd1e"
+    },
+    "leakage_groups": {
+      "bytes": 29098,
+      "file": "leakage_groups.jsonl",
+      "rows": 148,
+      "sha256": "686a9f5155385d952199116f7a5a99531fbbf279f2249cc8f3b33165a0a58115"
+    },
+    "observations": {
+      "bytes": 6758,
+      "file": "observations.jsonl",
+      "rows": 5,
+      "sha256": "938131cf69ba25ced2c138621052960573899c1241dd16a62523356874f69238"
+    },
+    "occurrences": {
+      "bytes": 111390,
+      "file": "occurrences.jsonl",
+      "rows": 580,
+      "sha256": "84c2818185b7e01dd081d3c9b4aed6d567002057ca5c7711504ec1aa600fd3bb"
+    },
+    "records": {
+      "bytes": 1144145,
+      "file": "records.jsonl",
+      "rows": 159,
+      "sha256": "8d775fae691eded010adbf45bcc6285857a6ae7d4af9b003a030b51bad39b0ca"
+    },
+    "statistics": {
+      "bytes": 27126,
+      "file": "statistics.jsonl",
+      "rows": 1,
+      "sha256": "244676ae3b207772c232f051234d72e6841cf59692c026d8cd5bc184f98a817f"
+    },
+    "versions": {
+      "bytes": 148835,
+      "file": "versions.jsonl",
+      "rows": 167,
+      "sha256": "097720c940253792c030474121bd75a238fab5bcf2f31732d9fdf13c7be4fb1d"
+    }
+  },
+  "lineage_checked_against_archive": true,
+  "phase10_normalized_fingerprints_and_leakage_bytes_unchanged": true,
+  "statistics": {
+    "counts": {
+      "comparisons": 5,
+      "leakage_groups": 148,
+      "observations": 5,
+      "occurrences": 580,
+      "records": 159,
+      "versions": 167
+    },
+    "streams": {
+      "combined": {
+        "body": 166,
+        "identity": 152,
+        "nonblank_text": 154,
+        "normalized_content": 159,
+        "normalized_version": 160,
+        "occurrences": 580,
+        "structural_version": 167,
+        "text": 154
+      },
+      "historical": {
+        "body": 154,
+        "identity": 147,
+        "nonblank_text": 149,
+        "normalized_content": 154,
+        "normalized_version": 155,
+        "occurrences": 220,
+        "structural_version": 155,
+        "text": 149
+      },
+      "live": {
+        "body": 127,
+        "identity": 120,
+        "nonblank_text": 120,
+        "normalized_content": 120,
+        "normalized_version": 120,
+        "occurrences": 360,
+        "structural_version": 127,
+        "text": 120
+      }
+    },
+    "cross_stream_overlap": {
+      "body": 115,
+      "identity": 115,
+      "nonblank_text": 115,
+      "normalized_content": 115,
+      "normalized_version": 115,
+      "structural_version": 115,
+      "text": 115
+    }
+  },
+  "additional_observations": 0
+}

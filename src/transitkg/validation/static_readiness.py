@@ -49,6 +49,24 @@ def check_snapshot(metadata, release):
     demand(list(metadata) == [expected],"SNAPSHOT_MISMATCH","FEEDSNAPSHOT_MISMATCH")
 
 
+def index_counts(indexes, schema):
+    """Count contract application indexes separately from ownership and token lookup."""
+    counts = dict(total=len(indexes), constraint_backed=0, explicit_lookup=0, token_lookup=0, other=0)
+    expected = {f"ix_{label}_{field}": (label, field) for label, field in schema["indexes"]}
+    for index in indexes:
+        definition = expected.get(index["name"])
+        if index["owningConstraint"] is not None:
+            counts["constraint_backed"] += 1
+        elif index["type"] == "LOOKUP":
+            counts["token_lookup"] += 1
+        elif (definition and index["type"] == "RANGE" and index["entityType"] == "NODE"
+              and index["labelsOrTypes"] == [definition[0]] and index["properties"] == [definition[1]]):
+            counts["explicit_lookup"] += 1
+        else:
+            counts["other"] += 1
+    return counts
+
+
 def check_driver(driver, release, *, full=False, audit=False, receipt=None, publishing=False):
     """Use an explicit read session. Audit mode serves maintenance, separate from runtime READY."""
     required_files(release)
@@ -77,7 +95,7 @@ def check_driver(driver, release, *, full=False, audit=False, receipt=None, publ
             if full:
                 with duckdb.connect(config={"threads":2}) as db:
                     ready,normalized,schema=importer.preflight(db,importer.READY,importer.BUILD,ROOT/"GTFSTransitData_RG")
-                    verifier.catalog(tx,schema)
+                    catalog = verifier.catalog(tx,schema)
                     found=verifier.verify_content(tx,db,schema,ready)
                     demand(found["imported_fingerprint"]==release["identity"]["static_fingerprint"]
                            and found["partition_digests"]==release["partition_digests"]
@@ -85,6 +103,7 @@ def check_driver(driver, release, *, full=False, audit=False, receipt=None, publ
                     evidence.update(found,artifact_checksums={
                        "raw":len(normalized["input_files"]),"normalized":len(normalized["artifacts"]),
                        "graph_ready":len(ready["artifacts"])})
+                    evidence["schema_index_counts"] = index_counts(catalog["indexes"], schema)
                 parts=tx.run("CALL dbms.components() YIELD name,versions,edition RETURN name,versions,edition").data()
                 evidence["neo4j"] = next(x for x in parts if x["name"]=="Neo4j Kernel")
     mode="full" if full else "lightweight"

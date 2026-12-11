@@ -1,0 +1,1510 @@
+{
+  "contract": "transitkg-realtime-v1",
+  "verification": {
+    "status": "verified",
+    "contract": "transitkg-realtime-v1",
+    "payloads": 5,
+    "payload_bytes": 882546,
+    "observations": 5,
+    "archive_file_bytes": 937984
+  },
+  "historical": {
+    "kind": "historical",
+    "scheduled_requests": 0,
+    "network_attempt_receipts": 0,
+    "interrupted_or_unconfirmed_attempts": 0,
+    "successful_http_responses": 0,
+    "failed_requests": 0,
+    "archived_observations": 2,
+    "accepted_observations": 2,
+    "excluded_or_quarantined_observations": 0,
+    "observation_statuses": {
+      "ACCEPTED": 2
+    },
+    "timestamp_conflicts": [],
+    "distinct_raw_payloads": 2,
+    "raw_storage_bytes": 479382,
+    "alert_occurrences": 220,
+    "distinct_alert_counts": {
+      "identity": 147,
+      "version": 155,
+      "body": 154,
+      "text": 149,
+      "selectors": 140,
+      "active_period": 103
+    },
+    "successive_comparisons": 1,
+    "successive_change_counts": {
+      "NEWLY_OBSERVED": 46,
+      "REAPPEARED": 0,
+      "UNCHANGED": 65,
+      "MODIFIED": 8,
+      "MISSING_FROM_LATER_SNAPSHOT": 28
+    },
+    "field_modification_frequencies": {
+      "ActivePeriod": 4,
+      "DescriptionText": 5,
+      "Cause": 1,
+      "InformedEntity": 1
+    },
+    "possible_reissues": 4,
+    "feed_gaps_seconds": [
+      864370
+    ],
+    "coverage": [
+      {
+        "semantics": [
+          "1.0",
+          null,
+          "FULL_DATASET"
+        ],
+        "first_feed_generated_at": "2026-11-27T18:11:55+00:00",
+        "last_feed_generated_at": "2026-12-07T18:18:05+00:00",
+        "observations": 2
+      }
+    ],
+    "http_receipt_gaps_seconds": [],
+    "inventory": [
+      {
+        "id": "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e",
+        "source": "511-sf-bay:servicealerts:RG:json",
+        "kind": "historical",
+        "payload_sha": "669f14c1814221c4d9ae02adeaf9743f471b20738bedaa010bf5b15ce54d51a4",
+        "request_id": null,
+        "stamp": 1795803115,
+        "semantics": [
+          "1.0",
+          null,
+          "FULL_DATASET"
+        ],
+        "feed_digest": "8ff1de197ebe72b986a5faa00a26f0c9ff21f8ff1ec4f1635ea891c69c276faf",
+        "raw_header": {
+          "GtfsRealtimeVersion": "1.0",
+          "Incrementality": 0,
+          "Timestamp": 1795803115
+        },
+        "alerts": 101,
+        "status": "ACCEPTED",
+        "archived_at": "2026-12-07T19:34:25.782242+00:00",
+        "acquisition": {
+          "filename": "alert_27_11.json",
+          "declared_download_date": "2026-11-27",
+          "download_date_provenance": "operator supplied",
+          "captured_at": null,
+          "imported_at": "2026-12-07T19:34:25.752453+00:00",
+          "static_release_context": {
+            "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+            "manifest_sha256": "723882ac71524769fc1e18f4c035637a30dee8bf9120d03a8e2c07272869dc61",
+            "relationship": "local compatibility context"
+          },
+          "arrived_out_of_feed_order": false
+        },
+        "feed_timestamp_raw": 1795803115,
+        "feed_generated_at": "2026-11-27T18:11:55+00:00",
+        "bytes": 172807
+      },
+      {
+        "id": "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3",
+        "source": "511-sf-bay:servicealerts:RG:json",
+        "kind": "historical",
+        "payload_sha": "ff9c604957858e58630ac4ea7abbb08ced525d56d483791bd824232d580bd744",
+        "request_id": null,
+        "stamp": 1796667485,
+        "semantics": [
+          "1.0",
+          null,
+          "FULL_DATASET"
+        ],
+        "feed_digest": "1896989f1da6a18e3263f5455eb359ff7a8e67756bf95ca80b2617136d6f9ddf",
+        "raw_header": {
+          "GtfsRealtimeVersion": "1.0",
+          "Incrementality": 0,
+          "Timestamp": 1796667485
+        },
+        "alerts": 119,
+        "status": "ACCEPTED",
+        "archived_at": "2026-12-07T19:34:25.802454+00:00",
+        "acquisition": {
+          "filename": "alert_07_12.json",
+          "declared_download_date": "2026-12-07",
+          "download_date_provenance": "operator supplied",
+          "captured_at": null,
+          "imported_at": "2026-12-07T19:34:25.790730+00:00",
+          "static_release_context": {
+            "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+            "manifest_sha256": "723882ac71524769fc1e18f4c035637a30dee8bf9120d03a8e2c07272869dc61",
+            "relationship": "local compatibility context"
+          },
+          "arrived_out_of_feed_order": false
+        },
+        "feed_timestamp_raw": 1796667485,
+        "feed_generated_at": "2026-12-07T18:18:05+00:00",
+        "bytes": 306575
+      }
+    ],
+    "profiles": [
+      {
+        "field_presence": {
+          "InformedEntity": 101,
+          "Cause": 75,
+          "Effect": 73,
+          "Url": 27,
+          "HeaderText": 101,
+          "DescriptionText": 101,
+          "ActivePeriod": 78,
+          "SeverityLevel": 43,
+          "TtsHeaderText": 2,
+          "TtsDescriptionText": 2
+        },
+        "field_types": {
+          "InformedEntity:list": 101,
+          "Cause:int": 75,
+          "Effect:int": 73,
+          "Url:dict": 27,
+          "HeaderText:dict": 101,
+          "DescriptionText:dict": 101,
+          "ActivePeriod:list": 78,
+          "SeverityLevel:int": 43,
+          "TtsHeaderText:dict": 2,
+          "TtsDescriptionText:dict": 2
+        },
+        "unprofiled_alert_fields": {},
+        "agency_alerts": {
+          "AC": 23,
+          "AM": 1,
+          "CT": 2,
+          "MA": 1,
+          "MC": 1,
+          "PE": 1,
+          "SA": 1,
+          "SB": 4,
+          "SC": 41,
+          "SF": 22,
+          "SO": 2,
+          "WH": 2
+        },
+        "missing_metadata": {
+          "SeverityLevel": 58,
+          "ActivePeriod": 23,
+          "Cause and Effect": 24,
+          "Cause": 26,
+          "Effect": 28
+        },
+        "enum_Cause": {
+          "9": 1,
+          "10": 50,
+          "2": 13,
+          "3": 5,
+          "8": 1,
+          "7": 3,
+          "6": 1,
+          "5": 1
+        },
+        "enum_Effect": {
+          "1": 12,
+          "9": 32,
+          "4": 12,
+          "2": 6,
+          "6": 8,
+          "7": 2,
+          "8": 1
+        },
+        "selectors_per_alert": {
+          "1": 41,
+          "12": 1,
+          "2": 33,
+          "4": 8,
+          "6": 4,
+          "3": 9,
+          "5": 3,
+          "152": 1,
+          "10": 1
+        },
+        "selector_structures": {
+          "AgencyId+StopId": 87,
+          "AgencyId+RouteId+StopId": 214,
+          "AgencyId+RouteId": 71,
+          "AgencyId+StopId+Trip": 1,
+          "AgencyId": 6
+        },
+        "unprofiled_selector_fields": {},
+        "identifier_types": {
+          "AgencyId:str": 379,
+          "StopId:str": 302,
+          "RouteId:str": 285,
+          "Trip.TripId:str": 1
+        },
+        "missing_identifiers": {
+          "RouteId": 94,
+          "StopId": 77,
+          "Trip.RouteId": 1
+        },
+        "agency_selectors": {
+          "AC": 58,
+          "AM": 1,
+          "CT": 3,
+          "MA": 1,
+          "MC": 1,
+          "PE": 1,
+          "SA": 1,
+          "SB": 8,
+          "SC": 101,
+          "SF": 185,
+          "SO": 11,
+          "WH": 8
+        },
+        "periods_per_alert": {
+          "0": 23,
+          "1": 78
+        },
+        "unprofiled_translated_string_fields": {},
+        "translation_count_HeaderText": {
+          "2": 23,
+          "1": 76,
+          "4": 2
+        },
+        "unprofiled_translation_fields": {},
+        "languages": {
+          "\"en\"": 233,
+          "\"es\"": 72,
+          "\"zh-CN\"": 3,
+          "\"vi\"": 3
+        },
+        "duplicate_text_entries_within_field": {
+          "HeaderText": 23,
+          "DescriptionText": 23,
+          "Url": 23,
+          "TtsHeaderText": 0,
+          "TtsDescriptionText": 0
+        },
+        "fields_with_nonblank_translation_text": {
+          "HeaderText": 101,
+          "DescriptionText": 100,
+          "Url": 27,
+          "TtsHeaderText": 2,
+          "TtsDescriptionText": 2
+        },
+        "translation_count_DescriptionText": {
+          "2": 23,
+          "1": 77,
+          "4": 1
+        },
+        "translation_count_Url": {
+          "2": 23,
+          "1": 4
+        },
+        "empty_identifiers": {
+          "RouteId": 1
+        },
+        "period_structures": {
+          "End+Start": 51,
+          "Start": 27
+        },
+        "enum_SeverityLevel": {
+          "3": 42,
+          "2": 1
+        },
+        "unprofiled_trip_fields": {},
+        "enum_Trip.ScheduleRelationship": {
+          "0": 1
+        },
+        "empty_text_entries": {
+          "DescriptionText": 1
+        },
+        "translation_count_TtsHeaderText": {
+          "1": 2
+        },
+        "translation_count_TtsDescriptionText": {
+          "1": 2
+        },
+        "alerts": 101,
+        "max_selectors": 152,
+        "selector_occurrences": 379,
+        "redundant_selectors": {},
+        "nested_trip_selectors": [
+          {
+            "alert_id": "CT_7158a0ad-a47d-4326-904a-6e90c6ad87ac",
+            "selector": {
+              "AgencyId": "CT",
+              "Trip": {
+                "TripId": "CT:123",
+                "ScheduleRelationship": 0
+              },
+              "StopId": "70261"
+            }
+          }
+        ],
+        "entirely_blank_description_alert_ids": [
+          "CT_7158a0ad-a47d-4326-904a-6e90c6ad87ac"
+        ],
+        "unknown_or_invalid_enumerations": {},
+        "missing_cause_and_effect_by_agency": {
+          "AM": 1,
+          "MC": 1,
+          "SF": 22
+        },
+        "observation": "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e",
+        "root_fields": [
+          "Entity",
+          "Header"
+        ],
+        "header_fields": [
+          "GtfsRealtimeVersion",
+          "Incrementality",
+          "Timestamp"
+        ],
+        "entity_fields": {
+          "Id": 101,
+          "Alert": 101
+        }
+      },
+      {
+        "field_presence": {
+          "InformedEntity": 119,
+          "Cause": 70,
+          "Effect": 67,
+          "Url": 30,
+          "HeaderText": 119,
+          "DescriptionText": 119,
+          "ActivePeriod": 91,
+          "SeverityLevel": 41,
+          "TtsHeaderText": 2,
+          "TtsDescriptionText": 2
+        },
+        "field_types": {
+          "InformedEntity:list": 119,
+          "Cause:int": 70,
+          "Effect:int": 67,
+          "Url:dict": 30,
+          "HeaderText:dict": 119,
+          "DescriptionText:dict": 119,
+          "ActivePeriod:list": 91,
+          "SeverityLevel:int": 41,
+          "TtsHeaderText:dict": 2,
+          "TtsDescriptionText:dict": 2
+        },
+        "unprofiled_alert_fields": {},
+        "agency_alerts": {
+          "AC": 26,
+          "AM": 2,
+          "BA": 1,
+          "CC": 1,
+          "CT": 3,
+          "FS": 1,
+          "MA": 1,
+          "MC": 2,
+          "SC": 38,
+          "SF": 41,
+          "ST": 1,
+          "WH": 2
+        },
+        "missing_metadata": {
+          "SeverityLevel": 78,
+          "ActivePeriod": 28,
+          "Cause and Effect": 47,
+          "Cause": 49,
+          "Effect": 52
+        },
+        "enum_Cause": {
+          "9": 1,
+          "10": 49,
+          "2": 13,
+          "3": 6,
+          "6": 1
+        },
+        "enum_Effect": {
+          "1": 14,
+          "4": 12,
+          "9": 29,
+          "2": 5,
+          "6": 6,
+          "7": 1
+        },
+        "selectors_per_alert": {
+          "1": 56,
+          "4": 12,
+          "2": 36,
+          "3": 9,
+          "6": 3,
+          "5": 1,
+          "152": 1,
+          "303": 1
+        },
+        "selector_structures": {
+          "AgencyId+StopId": 62,
+          "AgencyId+RouteId": 65,
+          "AgencyId+RouteId+StopId": 548,
+          "AgencyId": 4,
+          "AgencyId+StopId+Trip": 2
+        },
+        "unprofiled_selector_fields": {},
+        "identifier_types": {
+          "AgencyId:str": 681,
+          "StopId:str": 612,
+          "RouteId:str": 613,
+          "Trip.TripId:str": 2
+        },
+        "missing_identifiers": {
+          "RouteId": 68,
+          "StopId": 69,
+          "Trip.RouteId": 2
+        },
+        "agency_selectors": {
+          "AC": 48,
+          "AM": 3,
+          "BA": 1,
+          "CC": 1,
+          "CT": 4,
+          "FS": 2,
+          "MA": 1,
+          "MC": 2,
+          "SC": 94,
+          "SF": 516,
+          "ST": 1,
+          "WH": 8
+        },
+        "periods_per_alert": {
+          "0": 28,
+          "1": 90,
+          "14": 1
+        },
+        "unprofiled_translated_string_fields": {},
+        "translation_count_HeaderText": {
+          "2": 27,
+          "1": 89,
+          "4": 3
+        },
+        "unprofiled_translation_fields": {},
+        "languages": {
+          "\"en\"": 272,
+          "\"es\"": 84,
+          "\"zh-CN\"": 4,
+          "\"vi\"": 4
+        },
+        "duplicate_text_entries_within_field": {
+          "HeaderText": 27,
+          "DescriptionText": 27,
+          "Url": 26,
+          "TtsHeaderText": 0,
+          "TtsDescriptionText": 0
+        },
+        "fields_with_nonblank_translation_text": {
+          "HeaderText": 119,
+          "DescriptionText": 117,
+          "Url": 30,
+          "TtsHeaderText": 2,
+          "TtsDescriptionText": 2
+        },
+        "translation_count_DescriptionText": {
+          "2": 27,
+          "1": 91,
+          "4": 1
+        },
+        "translation_count_Url": {
+          "2": 26,
+          "1": 4
+        },
+        "empty_identifiers": {
+          "RouteId": 2
+        },
+        "period_structures": {
+          "End+Start": 78,
+          "Start": 26
+        },
+        "enum_SeverityLevel": {
+          "3": 40,
+          "2": 1
+        },
+        "unprofiled_trip_fields": {},
+        "enum_Trip.ScheduleRelationship": {
+          "0": 2
+        },
+        "empty_text_entries": {
+          "DescriptionText": 2
+        },
+        "translation_count_TtsHeaderText": {
+          "1": 2
+        },
+        "translation_count_TtsDescriptionText": {
+          "1": 2
+        },
+        "alerts": 119,
+        "max_selectors": 303,
+        "selector_occurrences": 681,
+        "redundant_selectors": {
+          "SF_16943": 1,
+          "SF_16976": 2
+        },
+        "nested_trip_selectors": [
+          {
+            "alert_id": "CT_850e9a71-1096-461f-9b0f-20d71eda224d",
+            "selector": {
+              "AgencyId": "CT",
+              "Trip": {
+                "TripId": "CT:143",
+                "ScheduleRelationship": 0
+              },
+              "StopId": "70261"
+            }
+          },
+          {
+            "alert_id": "CT_5403a32e-f1c1-4fef-9b82-714e5b896076",
+            "selector": {
+              "AgencyId": "CT",
+              "Trip": {
+                "TripId": "CT:127",
+                "ScheduleRelationship": 0
+              },
+              "StopId": "70261"
+            }
+          }
+        ],
+        "entirely_blank_description_alert_ids": [
+          "CT_5403a32e-f1c1-4fef-9b82-714e5b896076",
+          "CT_850e9a71-1096-461f-9b0f-20d71eda224d"
+        ],
+        "unknown_or_invalid_enumerations": {},
+        "missing_cause_and_effect_by_agency": {
+          "AM": 2,
+          "BA": 1,
+          "MC": 2,
+          "SF": 41,
+          "ST": 1
+        },
+        "observation": "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3",
+        "root_fields": [
+          "Entity",
+          "Header"
+        ],
+        "header_fields": [
+          "GtfsRealtimeVersion",
+          "Incrementality",
+          "Timestamp"
+        ],
+        "entity_fields": {
+          "Id": 119,
+          "Alert": 119
+        }
+      }
+    ],
+    "requests": [],
+    "runs": []
+  },
+  "live": {
+    "kind": "live",
+    "scheduled_requests": 3,
+    "network_attempt_receipts": 3,
+    "interrupted_or_unconfirmed_attempts": 0,
+    "successful_http_responses": 3,
+    "failed_requests": 0,
+    "archived_observations": 3,
+    "accepted_observations": 3,
+    "excluded_or_quarantined_observations": 0,
+    "observation_statuses": {
+      "ACCEPTED": 3
+    },
+    "timestamp_conflicts": [],
+    "distinct_raw_payloads": 3,
+    "raw_storage_bytes": 403164,
+    "alert_occurrences": 360,
+    "distinct_alert_counts": {
+      "identity": 120,
+      "version": 127,
+      "body": 127,
+      "text": 120,
+      "selectors": 125,
+      "active_period": 81
+    },
+    "successive_comparisons": 2,
+    "successive_change_counts": {
+      "NEWLY_OBSERVED": 0,
+      "REAPPEARED": 0,
+      "UNCHANGED": 227,
+      "MODIFIED": 13,
+      "MISSING_FROM_LATER_SNAPSHOT": 0
+    },
+    "field_modification_frequencies": {
+      "InformedEntity": 12,
+      "ActivePeriod": 1
+    },
+    "possible_reissues": 0,
+    "feed_gaps_seconds": [
+      300,
+      301
+    ],
+    "coverage": [
+      {
+        "semantics": [
+          "1.0",
+          null,
+          "FULL_DATASET"
+        ],
+        "first_feed_generated_at": "2026-12-07T19:37:15+00:00",
+        "last_feed_generated_at": "2026-12-07T19:47:16+00:00",
+        "observations": 3
+      }
+    ],
+    "http_receipt_gaps_seconds": [
+      299.118785,
+      299.195386
+    ],
+    "inventory": [
+      {
+        "id": "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e",
+        "source": "511-sf-bay:servicealerts:RG:json",
+        "kind": "live",
+        "payload_sha": "d20ba500c6defdcbc976f38710ed1e879f6b91bc7462a65fbbf3f8ab7934e939",
+        "request_id": "a6f44d46cec449b0882fade3f24b1a97",
+        "stamp": 1796672235,
+        "semantics": [
+          "1.0",
+          null,
+          "FULL_DATASET"
+        ],
+        "feed_digest": "3017b1d70a4c797784ff7148ab8a63535ead7ef090b14ac592ca53ffaf2e17a6",
+        "raw_header": {
+          "GtfsRealtimeVersion": "1.0",
+          "Incrementality": 0,
+          "Timestamp": 1796672235
+        },
+        "alerts": 120,
+        "status": "ACCEPTED",
+        "archived_at": "2026-12-07T19:37:25.535600+00:00",
+        "acquisition": {
+          "response_received_at": "2026-12-07T19:37:25.524870+00:00",
+          "static_release_context": {
+            "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+            "manifest_sha256": "723882ac71524769fc1e18f4c035637a30dee8bf9120d03a8e2c07272869dc61",
+            "relationship": "local compatibility context"
+          }
+        },
+        "feed_timestamp_raw": 1796672235,
+        "feed_generated_at": "2026-12-07T19:37:15+00:00",
+        "bytes": 134388
+      },
+      {
+        "id": "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec",
+        "source": "511-sf-bay:servicealerts:RG:json",
+        "kind": "live",
+        "payload_sha": "d4978eb3d4082256a97b6768afc4abdeb2b58fba3b0f236bdd2c5178d62c8a5c",
+        "request_id": "d41a1c45f98b417498c53b4f6cf908ba",
+        "stamp": 1796672535,
+        "semantics": [
+          "1.0",
+          null,
+          "FULL_DATASET"
+        ],
+        "feed_digest": "25c8c3a3488d38d365597f208645ae4474562286375c36dd7d4c9704a6c3a4a2",
+        "raw_header": {
+          "GtfsRealtimeVersion": "1.0",
+          "Incrementality": 0,
+          "Timestamp": 1796672535
+        },
+        "alerts": 120,
+        "status": "ACCEPTED",
+        "archived_at": "2026-12-07T19:42:24.687222+00:00",
+        "acquisition": {
+          "response_received_at": "2026-12-07T19:42:24.643655+00:00",
+          "static_release_context": {
+            "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+            "manifest_sha256": "723882ac71524769fc1e18f4c035637a30dee8bf9120d03a8e2c07272869dc61",
+            "relationship": "local compatibility context"
+          }
+        },
+        "feed_timestamp_raw": 1796672535,
+        "feed_generated_at": "2026-12-07T19:42:15+00:00",
+        "bytes": 134388
+      },
+      {
+        "id": "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db",
+        "source": "511-sf-bay:servicealerts:RG:json",
+        "kind": "live",
+        "payload_sha": "59e39a9ee38121eef29b98d3c98c03cd4234834a89b81a970d411cc8ecb3f440",
+        "request_id": "f483b2677d0144a9a8350f11490a7791",
+        "stamp": 1796672836,
+        "semantics": [
+          "1.0",
+          null,
+          "FULL_DATASET"
+        ],
+        "feed_digest": "63bb8aaeef41d87f615b7b863ffa89518f6a814c387f4ba731cd362a11c3473a",
+        "raw_header": {
+          "GtfsRealtimeVersion": "1.0",
+          "Incrementality": 0,
+          "Timestamp": 1796672836
+        },
+        "alerts": 120,
+        "status": "ACCEPTED",
+        "archived_at": "2026-12-07T19:47:23.891887+00:00",
+        "acquisition": {
+          "response_received_at": "2026-12-07T19:47:23.839041+00:00",
+          "static_release_context": {
+            "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+            "manifest_sha256": "723882ac71524769fc1e18f4c035637a30dee8bf9120d03a8e2c07272869dc61",
+            "relationship": "local compatibility context"
+          }
+        },
+        "feed_timestamp_raw": 1796672836,
+        "feed_generated_at": "2026-12-07T19:47:16+00:00",
+        "bytes": 134388
+      }
+    ],
+    "profiles": [
+      {
+        "field_presence": {
+          "InformedEntity": 120,
+          "Cause": 72,
+          "Effect": 71,
+          "Url": 27,
+          "HeaderText": 120,
+          "DescriptionText": 120,
+          "ActivePeriod": 93,
+          "SeverityLevel": 43,
+          "TtsHeaderText": 4,
+          "TtsDescriptionText": 4
+        },
+        "field_types": {
+          "InformedEntity:list": 120,
+          "Cause:int": 72,
+          "Effect:int": 71,
+          "Url:dict": 27,
+          "HeaderText:dict": 120,
+          "DescriptionText:dict": 120,
+          "ActivePeriod:list": 93,
+          "SeverityLevel:int": 43,
+          "TtsHeaderText:dict": 4,
+          "TtsDescriptionText:dict": 4
+        },
+        "unprofiled_alert_fields": {},
+        "agency_alerts": {
+          "AC": 26,
+          "AM": 1,
+          "CC": 1,
+          "CT": 3,
+          "FS": 1,
+          "MA": 3,
+          "MC": 2,
+          "SC": 38,
+          "SF": 41,
+          "WH": 4
+        },
+        "missing_metadata": {
+          "SeverityLevel": 77,
+          "ActivePeriod": 27,
+          "Cause and Effect": 44,
+          "Cause": 48,
+          "Effect": 49
+        },
+        "enum_Cause": {
+          "9": 1,
+          "10": 49,
+          "2": 13,
+          "3": 6,
+          "8": 2,
+          "6": 1
+        },
+        "enum_Effect": {
+          "1": 14,
+          "4": 14,
+          "9": 29,
+          "2": 7,
+          "6": 6,
+          "7": 1
+        },
+        "selectors_per_alert": {
+          "1": 58,
+          "4": 12,
+          "2": 35,
+          "3": 9,
+          "6": 3,
+          "5": 1,
+          "152": 1,
+          "303": 1
+        },
+        "selector_structures": {
+          "AgencyId+StopId": 63,
+          "AgencyId+RouteId": 64,
+          "AgencyId+RouteId+StopId": 549,
+          "AgencyId+StopId+Trip": 2,
+          "AgencyId": 3
+        },
+        "unprofiled_selector_fields": {},
+        "identifier_types": {
+          "AgencyId:str": 681,
+          "StopId:str": 614,
+          "RouteId:str": 613,
+          "Trip.TripId:str": 2
+        },
+        "missing_identifiers": {
+          "RouteId": 68,
+          "StopId": 67,
+          "Trip.RouteId": 2
+        },
+        "agency_selectors": {
+          "AC": 48,
+          "AM": 1,
+          "CC": 1,
+          "CT": 4,
+          "FS": 2,
+          "MA": 3,
+          "MC": 2,
+          "SC": 94,
+          "SF": 516,
+          "WH": 10
+        },
+        "periods_per_alert": {
+          "0": 27,
+          "1": 92,
+          "14": 1
+        },
+        "unprofiled_translated_string_fields": {},
+        "translation_count_HeaderText": {
+          "2": 27,
+          "1": 90,
+          "4": 3
+        },
+        "unprofiled_translation_fields": {},
+        "languages": {
+          "\"en\"": 275,
+          "\"es\"": 84,
+          "\"zh-CN\"": 4,
+          "\"vi\"": 4
+        },
+        "duplicate_text_entries_within_field": {
+          "HeaderText": 27,
+          "DescriptionText": 27,
+          "Url": 26,
+          "TtsHeaderText": 0,
+          "TtsDescriptionText": 0
+        },
+        "fields_with_nonblank_translation_text": {
+          "HeaderText": 120,
+          "DescriptionText": 118,
+          "Url": 27,
+          "TtsHeaderText": 4,
+          "TtsDescriptionText": 4
+        },
+        "translation_count_DescriptionText": {
+          "2": 27,
+          "1": 92,
+          "4": 1
+        },
+        "translation_count_Url": {
+          "2": 26,
+          "1": 1
+        },
+        "empty_identifiers": {
+          "RouteId": 1
+        },
+        "period_structures": {
+          "End+Start": 80,
+          "Start": 26
+        },
+        "enum_SeverityLevel": {
+          "3": 40,
+          "2": 3
+        },
+        "unprofiled_trip_fields": {},
+        "enum_Trip.ScheduleRelationship": {
+          "0": 2
+        },
+        "empty_text_entries": {
+          "DescriptionText": 2
+        },
+        "translation_count_TtsHeaderText": {
+          "1": 4
+        },
+        "translation_count_TtsDescriptionText": {
+          "1": 4
+        },
+        "alerts": 120,
+        "max_selectors": 303,
+        "selector_occurrences": 681,
+        "redundant_selectors": {
+          "SF_16943": 1,
+          "SF_16976": 2
+        },
+        "nested_trip_selectors": [
+          {
+            "alert_id": "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+            "selector": {
+              "AgencyId": "CT",
+              "Trip": {
+                "TripId": "CT:124",
+                "ScheduleRelationship": 0
+              },
+              "StopId": "70262"
+            }
+          },
+          {
+            "alert_id": "CT_850e9a71-1096-461f-9b0f-20d71eda224d",
+            "selector": {
+              "AgencyId": "CT",
+              "Trip": {
+                "TripId": "CT:143",
+                "ScheduleRelationship": 0
+              },
+              "StopId": "70261"
+            }
+          }
+        ],
+        "entirely_blank_description_alert_ids": [
+          "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+          "CT_850e9a71-1096-461f-9b0f-20d71eda224d"
+        ],
+        "unknown_or_invalid_enumerations": {},
+        "missing_cause_and_effect_by_agency": {
+          "AM": 1,
+          "MC": 2,
+          "SF": 41
+        },
+        "observation": "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e",
+        "root_fields": [
+          "Entity",
+          "Header"
+        ],
+        "header_fields": [
+          "GtfsRealtimeVersion",
+          "Incrementality",
+          "Timestamp"
+        ],
+        "entity_fields": {
+          "Id": 120,
+          "Alert": 120
+        }
+      },
+      {
+        "field_presence": {
+          "InformedEntity": 120,
+          "Cause": 72,
+          "Effect": 71,
+          "Url": 27,
+          "HeaderText": 120,
+          "DescriptionText": 120,
+          "ActivePeriod": 93,
+          "SeverityLevel": 43,
+          "TtsHeaderText": 4,
+          "TtsDescriptionText": 4
+        },
+        "field_types": {
+          "InformedEntity:list": 120,
+          "Cause:int": 72,
+          "Effect:int": 71,
+          "Url:dict": 27,
+          "HeaderText:dict": 120,
+          "DescriptionText:dict": 120,
+          "ActivePeriod:list": 93,
+          "SeverityLevel:int": 43,
+          "TtsHeaderText:dict": 4,
+          "TtsDescriptionText:dict": 4
+        },
+        "unprofiled_alert_fields": {},
+        "agency_alerts": {
+          "AC": 26,
+          "AM": 1,
+          "CC": 1,
+          "CT": 3,
+          "FS": 1,
+          "MA": 3,
+          "MC": 2,
+          "SC": 38,
+          "SF": 41,
+          "WH": 4
+        },
+        "missing_metadata": {
+          "SeverityLevel": 77,
+          "ActivePeriod": 27,
+          "Cause and Effect": 44,
+          "Cause": 48,
+          "Effect": 49
+        },
+        "enum_Cause": {
+          "9": 1,
+          "10": 49,
+          "2": 13,
+          "3": 6,
+          "8": 2,
+          "6": 1
+        },
+        "enum_Effect": {
+          "1": 14,
+          "4": 14,
+          "9": 29,
+          "2": 7,
+          "6": 6,
+          "7": 1
+        },
+        "selectors_per_alert": {
+          "1": 58,
+          "4": 12,
+          "2": 35,
+          "3": 9,
+          "6": 3,
+          "5": 1,
+          "152": 1,
+          "303": 1
+        },
+        "selector_structures": {
+          "AgencyId+StopId": 63,
+          "AgencyId+RouteId": 64,
+          "AgencyId+RouteId+StopId": 549,
+          "AgencyId+StopId+Trip": 2,
+          "AgencyId": 3
+        },
+        "unprofiled_selector_fields": {},
+        "identifier_types": {
+          "AgencyId:str": 681,
+          "StopId:str": 614,
+          "RouteId:str": 613,
+          "Trip.TripId:str": 2
+        },
+        "missing_identifiers": {
+          "RouteId": 68,
+          "StopId": 67,
+          "Trip.RouteId": 2
+        },
+        "agency_selectors": {
+          "AC": 48,
+          "AM": 1,
+          "CC": 1,
+          "CT": 4,
+          "FS": 2,
+          "MA": 3,
+          "MC": 2,
+          "SC": 94,
+          "SF": 516,
+          "WH": 10
+        },
+        "periods_per_alert": {
+          "0": 27,
+          "1": 92,
+          "14": 1
+        },
+        "unprofiled_translated_string_fields": {},
+        "translation_count_HeaderText": {
+          "2": 27,
+          "1": 90,
+          "4": 3
+        },
+        "unprofiled_translation_fields": {},
+        "languages": {
+          "\"en\"": 275,
+          "\"es\"": 84,
+          "\"zh-CN\"": 4,
+          "\"vi\"": 4
+        },
+        "duplicate_text_entries_within_field": {
+          "HeaderText": 27,
+          "DescriptionText": 27,
+          "Url": 26,
+          "TtsHeaderText": 0,
+          "TtsDescriptionText": 0
+        },
+        "fields_with_nonblank_translation_text": {
+          "HeaderText": 120,
+          "DescriptionText": 118,
+          "Url": 27,
+          "TtsHeaderText": 4,
+          "TtsDescriptionText": 4
+        },
+        "translation_count_DescriptionText": {
+          "2": 27,
+          "1": 92,
+          "4": 1
+        },
+        "translation_count_Url": {
+          "2": 26,
+          "1": 1
+        },
+        "empty_identifiers": {
+          "RouteId": 1
+        },
+        "period_structures": {
+          "End+Start": 80,
+          "Start": 26
+        },
+        "enum_SeverityLevel": {
+          "3": 40,
+          "2": 3
+        },
+        "unprofiled_trip_fields": {},
+        "enum_Trip.ScheduleRelationship": {
+          "0": 2
+        },
+        "empty_text_entries": {
+          "DescriptionText": 2
+        },
+        "translation_count_TtsHeaderText": {
+          "1": 4
+        },
+        "translation_count_TtsDescriptionText": {
+          "1": 4
+        },
+        "alerts": 120,
+        "max_selectors": 303,
+        "selector_occurrences": 681,
+        "redundant_selectors": {
+          "SF_16943": 1,
+          "SF_16976": 2
+        },
+        "nested_trip_selectors": [
+          {
+            "alert_id": "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+            "selector": {
+              "AgencyId": "CT",
+              "Trip": {
+                "TripId": "CT:124",
+                "ScheduleRelationship": 0
+              },
+              "StopId": "70262"
+            }
+          },
+          {
+            "alert_id": "CT_850e9a71-1096-461f-9b0f-20d71eda224d",
+            "selector": {
+              "AgencyId": "CT",
+              "Trip": {
+                "TripId": "CT:143",
+                "ScheduleRelationship": 0
+              },
+              "StopId": "70261"
+            }
+          }
+        ],
+        "entirely_blank_description_alert_ids": [
+          "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+          "CT_850e9a71-1096-461f-9b0f-20d71eda224d"
+        ],
+        "unknown_or_invalid_enumerations": {},
+        "missing_cause_and_effect_by_agency": {
+          "AM": 1,
+          "MC": 2,
+          "SF": 41
+        },
+        "observation": "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec",
+        "root_fields": [
+          "Entity",
+          "Header"
+        ],
+        "header_fields": [
+          "GtfsRealtimeVersion",
+          "Incrementality",
+          "Timestamp"
+        ],
+        "entity_fields": {
+          "Id": 120,
+          "Alert": 120
+        }
+      },
+      {
+        "field_presence": {
+          "InformedEntity": 120,
+          "Cause": 72,
+          "Effect": 71,
+          "Url": 27,
+          "HeaderText": 120,
+          "DescriptionText": 120,
+          "ActivePeriod": 93,
+          "SeverityLevel": 43,
+          "TtsHeaderText": 4,
+          "TtsDescriptionText": 4
+        },
+        "field_types": {
+          "InformedEntity:list": 120,
+          "Cause:int": 72,
+          "Effect:int": 71,
+          "Url:dict": 27,
+          "HeaderText:dict": 120,
+          "DescriptionText:dict": 120,
+          "ActivePeriod:list": 93,
+          "SeverityLevel:int": 43,
+          "TtsHeaderText:dict": 4,
+          "TtsDescriptionText:dict": 4
+        },
+        "unprofiled_alert_fields": {},
+        "agency_alerts": {
+          "AC": 26,
+          "AM": 1,
+          "CC": 1,
+          "CT": 3,
+          "FS": 1,
+          "MA": 3,
+          "MC": 2,
+          "SC": 38,
+          "SF": 41,
+          "WH": 4
+        },
+        "missing_metadata": {
+          "SeverityLevel": 77,
+          "ActivePeriod": 27,
+          "Cause and Effect": 44,
+          "Cause": 48,
+          "Effect": 49
+        },
+        "enum_Cause": {
+          "9": 1,
+          "10": 49,
+          "2": 13,
+          "3": 6,
+          "8": 2,
+          "6": 1
+        },
+        "enum_Effect": {
+          "1": 14,
+          "4": 14,
+          "9": 29,
+          "2": 7,
+          "6": 6,
+          "7": 1
+        },
+        "selectors_per_alert": {
+          "1": 58,
+          "4": 12,
+          "2": 35,
+          "3": 9,
+          "6": 3,
+          "5": 1,
+          "152": 1,
+          "303": 1
+        },
+        "selector_structures": {
+          "AgencyId+StopId": 63,
+          "AgencyId+RouteId": 64,
+          "AgencyId+RouteId+StopId": 549,
+          "AgencyId+StopId+Trip": 2,
+          "AgencyId": 3
+        },
+        "unprofiled_selector_fields": {},
+        "identifier_types": {
+          "AgencyId:str": 681,
+          "StopId:str": 614,
+          "RouteId:str": 613,
+          "Trip.TripId:str": 2
+        },
+        "missing_identifiers": {
+          "RouteId": 68,
+          "StopId": 67,
+          "Trip.RouteId": 2
+        },
+        "agency_selectors": {
+          "AC": 48,
+          "AM": 1,
+          "CC": 1,
+          "CT": 4,
+          "FS": 2,
+          "MA": 3,
+          "MC": 2,
+          "SC": 94,
+          "SF": 516,
+          "WH": 10
+        },
+        "periods_per_alert": {
+          "0": 27,
+          "1": 92,
+          "14": 1
+        },
+        "unprofiled_translated_string_fields": {},
+        "translation_count_HeaderText": {
+          "2": 27,
+          "1": 90,
+          "4": 3
+        },
+        "unprofiled_translation_fields": {},
+        "languages": {
+          "\"en\"": 275,
+          "\"es\"": 84,
+          "\"zh-CN\"": 4,
+          "\"vi\"": 4
+        },
+        "duplicate_text_entries_within_field": {
+          "HeaderText": 27,
+          "DescriptionText": 27,
+          "Url": 26,
+          "TtsHeaderText": 0,
+          "TtsDescriptionText": 0
+        },
+        "fields_with_nonblank_translation_text": {
+          "HeaderText": 120,
+          "DescriptionText": 118,
+          "Url": 27,
+          "TtsHeaderText": 4,
+          "TtsDescriptionText": 4
+        },
+        "translation_count_DescriptionText": {
+          "2": 27,
+          "1": 92,
+          "4": 1
+        },
+        "translation_count_Url": {
+          "2": 26,
+          "1": 1
+        },
+        "empty_identifiers": {
+          "RouteId": 1
+        },
+        "period_structures": {
+          "End+Start": 80,
+          "Start": 26
+        },
+        "enum_SeverityLevel": {
+          "3": 40,
+          "2": 3
+        },
+        "unprofiled_trip_fields": {},
+        "enum_Trip.ScheduleRelationship": {
+          "0": 2
+        },
+        "empty_text_entries": {
+          "DescriptionText": 2
+        },
+        "translation_count_TtsHeaderText": {
+          "1": 4
+        },
+        "translation_count_TtsDescriptionText": {
+          "1": 4
+        },
+        "alerts": 120,
+        "max_selectors": 303,
+        "selector_occurrences": 681,
+        "redundant_selectors": {
+          "SF_16943": 1,
+          "SF_16976": 2
+        },
+        "nested_trip_selectors": [
+          {
+            "alert_id": "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+            "selector": {
+              "AgencyId": "CT",
+              "Trip": {
+                "TripId": "CT:124",
+                "ScheduleRelationship": 0
+              },
+              "StopId": "70262"
+            }
+          },
+          {
+            "alert_id": "CT_850e9a71-1096-461f-9b0f-20d71eda224d",
+            "selector": {
+              "AgencyId": "CT",
+              "Trip": {
+                "TripId": "CT:143",
+                "ScheduleRelationship": 0
+              },
+              "StopId": "70261"
+            }
+          }
+        ],
+        "entirely_blank_description_alert_ids": [
+          "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+          "CT_850e9a71-1096-461f-9b0f-20d71eda224d"
+        ],
+        "unknown_or_invalid_enumerations": {},
+        "missing_cause_and_effect_by_agency": {
+          "AM": 1,
+          "MC": 2,
+          "SF": 41
+        },
+        "observation": "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db",
+        "root_fields": [
+          "Entity",
+          "Header"
+        ],
+        "header_fields": [
+          "GtfsRealtimeVersion",
+          "Incrementality",
+          "Timestamp"
+        ],
+        "entity_fields": {
+          "Id": 120,
+          "Alert": 120
+        }
+      }
+    ],
+    "requests": [
+      {
+        "id": "a6f44d46cec449b0882fade3f24b1a97",
+        "run_id": "41e276bd1469423ba7d8c4c9f21ba1ed",
+        "slot": 1,
+        "retry": 0,
+        "started_at": "2026-12-07T19:37:21.744289+00:00",
+        "received_at": "2026-12-07T19:37:25.524870+00:00",
+        "latency": 3.77559520000068,
+        "http_status": 200,
+        "outcome": "ACCEPTED",
+        "received_bytes": 134388,
+        "media": "application/json",
+        "encoding": "identity",
+        "retry_after": null,
+        "url": "https://api.511.org/transit/servicealerts?agency=RG&format=json"
+      },
+      {
+        "id": "d41a1c45f98b417498c53b4f6cf908ba",
+        "run_id": "f72de46fe598471899785fe51cdb02b1",
+        "slot": 1,
+        "retry": 0,
+        "started_at": "2026-12-07T19:42:21.747607+00:00",
+        "received_at": "2026-12-07T19:42:24.643655+00:00",
+        "latency": 2.877051700001175,
+        "http_status": 200,
+        "outcome": "ACCEPTED",
+        "received_bytes": 134388,
+        "media": "application/json",
+        "encoding": "identity",
+        "retry_after": null,
+        "url": "https://api.511.org/transit/servicealerts?agency=RG&format=json"
+      },
+      {
+        "id": "f483b2677d0144a9a8350f11490a7791",
+        "run_id": "f72de46fe598471899785fe51cdb02b1",
+        "slot": 2,
+        "retry": 0,
+        "started_at": "2026-12-07T19:47:21.762250+00:00",
+        "received_at": "2026-12-07T19:47:23.839041+00:00",
+        "latency": 2.047598100005416,
+        "http_status": 200,
+        "outcome": "ACCEPTED",
+        "received_bytes": 134388,
+        "media": "application/json",
+        "encoding": "identity",
+        "retry_after": null,
+        "url": "https://api.511.org/transit/servicealerts?agency=RG&format=json"
+      }
+    ],
+    "runs": [
+      {
+        "id": "41e276bd1469423ba7d8c4c9f21ba1ed",
+        "started_at": "2026-12-07T19:37:21.742552+00:00",
+        "ended_at": "2026-12-07T19:37:25.538443+00:00",
+        "status": "ATTEMPT_LIMIT",
+        "settings": {
+          "interval": 300,
+          "max_requests": 1,
+          "max_duration_seconds": 60,
+          "connect_timeout": 10,
+          "response_timeout": 20,
+          "retries": 0,
+          "max_response_bytes": 16777216,
+          "storage_budget": null
+        },
+        "scheduled": 1
+      },
+      {
+        "id": "f72de46fe598471899785fe51cdb02b1",
+        "started_at": "2026-12-07T19:37:54.544276+00:00",
+        "ended_at": "2026-12-07T19:47:23.895169+00:00",
+        "status": "ATTEMPT_LIMIT",
+        "settings": {
+          "interval": 300,
+          "max_requests": 2,
+          "max_duration_seconds": 865,
+          "connect_timeout": 10,
+          "response_timeout": 20,
+          "retries": 0,
+          "max_response_bytes": 16777216,
+          "storage_budget": null
+        },
+        "scheduled": 2
+      }
+    ]
+  }
+}

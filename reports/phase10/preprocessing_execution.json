@@ -1,0 +1,175 @@
+{
+  "build_path": "data/realtime/preprocessed/f1359a457fcec2039a01c8e92ba88403d7b1f88e9f05eea8e9727cdade8a0fc6",
+  "manifest": {
+    "build_id": "f1359a457fcec2039a01c8e92ba88403d7b1f88e9f05eea8e9727cdade8a0fc6",
+    "implementation_version": "transitkg-alert-preprocessing-v1",
+    "inputs": [
+      {
+        "bytes": 134388,
+        "id": "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec",
+        "kind": "live",
+        "payload_sha": "d4978eb3d4082256a97b6768afc4abdeb2b58fba3b0f236bdd2c5178d62c8a5c"
+      },
+      {
+        "bytes": 134388,
+        "id": "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db",
+        "kind": "live",
+        "payload_sha": "59e39a9ee38121eef29b98d3c98c03cd4234834a89b81a970d411cc8ecb3f440"
+      },
+      {
+        "bytes": 306575,
+        "id": "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3",
+        "kind": "historical",
+        "payload_sha": "ff9c604957858e58630ac4ea7abbb08ced525d56d483791bd824232d580bd744"
+      },
+      {
+        "bytes": 172807,
+        "id": "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e",
+        "kind": "historical",
+        "payload_sha": "669f14c1814221c4d9ae02adeaf9743f471b20738bedaa010bf5b15ce54d51a4"
+      },
+      {
+        "bytes": 134388,
+        "id": "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e",
+        "kind": "live",
+        "payload_sha": "d20ba500c6defdcbc976f38710ed1e879f6b91bc7462a65fbbf3f8ab7934e939"
+      }
+    ],
+    "output_schema": {
+      "canonical_sha256": "08103a6408449d55dfe658cc0adb3cc9ca00caa25e03fecf19cd3b398ea08b69",
+      "id": "urn:transitkg:normalized-alert:v1"
+    },
+    "preprocessing_version": "transitkg-alert-preprocessing-v1",
+    "schedule_context": {
+      "agency_timezones": [
+        "America/Los_Angeles"
+      ],
+      "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+      "role": "candidate transit locale context, not a text-time resolution",
+      "source": "normalized agency.parquet agency_timezone"
+    },
+    "tables": {
+      "comparisons": {
+        "bytes": 763090,
+        "file": "comparisons.jsonl",
+        "rows": 5,
+        "sha256": "4656947012e4ca701c8fdeb714ea58e52dd83d672f959ea11c7c5690d731dd1e"
+      },
+      "leakage_groups": {
+        "bytes": 29098,
+        "file": "leakage_groups.jsonl",
+        "rows": 148,
+        "sha256": "686a9f5155385d952199116f7a5a99531fbbf279f2249cc8f3b33165a0a58115"
+      },
+      "observations": {
+        "bytes": 6758,
+        "file": "observations.jsonl",
+        "rows": 5,
+        "sha256": "938131cf69ba25ced2c138621052960573899c1241dd16a62523356874f69238"
+      },
+      "occurrences": {
+        "bytes": 111390,
+        "file": "occurrences.jsonl",
+        "rows": 580,
+        "sha256": "84c2818185b7e01dd081d3c9b4aed6d567002057ca5c7711504ec1aa600fd3bb"
+      },
+      "records": {
+        "bytes": 1144145,
+        "file": "records.jsonl",
+        "rows": 159,
+        "sha256": "8d775fae691eded010adbf45bcc6285857a6ae7d4af9b003a030b51bad39b0ca"
+      },
+      "statistics": {
+        "bytes": 27126,
+        "file": "statistics.jsonl",
+        "rows": 1,
+        "sha256": "244676ae3b207772c232f051234d72e6841cf59692c026d8cd5bc184f98a817f"
+      },
+      "versions": {
+        "bytes": 148835,
+        "file": "versions.jsonl",
+        "rows": 167,
+        "sha256": "097720c940253792c030474121bd75a238fab5bcf2f31732d9fdf13c7be4fb1d"
+      }
+    }
+  },
+  "independent_physical_artifact_equality": true,
+  "verified_in_memory_against_archive": true,
+  "full": {
+    "build_id": "f1359a457fcec2039a01c8e92ba88403d7b1f88e9f05eea8e9727cdade8a0fc6",
+    "work": {
+      "reused_structural_versions": 0,
+      "new_structural_versions": 167,
+      "reused_normalized_records": 0,
+      "new_normalized_records": 159
+    },
+    "archive_observations": 5,
+    "selected_observations": 5,
+    "output_bytes": 2233027,
+    "wall_seconds": 1.572897499994724,
+    "cpu_seconds": 1.34375,
+    "peak_python_allocation_bytes": null
+  },
+  "repeated_full": {
+    "build_id": "f1359a457fcec2039a01c8e92ba88403d7b1f88e9f05eea8e9727cdade8a0fc6",
+    "work": {
+      "reused_structural_versions": 0,
+      "new_structural_versions": 167,
+      "reused_normalized_records": 0,
+      "new_normalized_records": 159
+    },
+    "archive_observations": 5,
+    "selected_observations": 5,
+    "output_bytes": 2233027,
+    "wall_seconds": 1.58854959999735,
+    "cpu_seconds": 1.4375,
+    "peak_python_allocation_bytes": null
+  },
+  "incremental_seed": {
+    "build_id": "d6e4758ac2bb2dc04e7eec1375e057c8538c55ca2a26718aad3a70d8cffa4692",
+    "work": {
+      "reused_structural_versions": 0,
+      "new_structural_versions": 161,
+      "reused_normalized_records": 0,
+      "new_normalized_records": 159
+    },
+    "archive_observations": 5,
+    "selected_observations": 3,
+    "output_bytes": 1803278,
+    "wall_seconds": 1.1008408999987296,
+    "cpu_seconds": 0.984375,
+    "peak_python_allocation_bytes": null
+  },
+  "incremental": {
+    "build_id": "f1359a457fcec2039a01c8e92ba88403d7b1f88e9f05eea8e9727cdade8a0fc6",
+    "work": {
+      "reused_structural_versions": 161,
+      "new_structural_versions": 6,
+      "reused_normalized_records": 159,
+      "new_normalized_records": 0
+    },
+    "archive_observations": 5,
+    "selected_observations": 5,
+    "output_bytes": 2233027,
+    "wall_seconds": 1.1567935999992187,
+    "cpu_seconds": 1.015625,
+    "peak_python_allocation_bytes": null
+  },
+  "memory_sample": {
+    "build_id": "f1359a457fcec2039a01c8e92ba88403d7b1f88e9f05eea8e9727cdade8a0fc6",
+    "work": {
+      "reused_structural_versions": 0,
+      "new_structural_versions": 167,
+      "reused_normalized_records": 0,
+      "new_normalized_records": 159
+    },
+    "archive_observations": 5,
+    "selected_observations": 5,
+    "output_bytes": 2233027,
+    "wall_seconds": 5.7108672999966075,
+    "cpu_seconds": 5.609375,
+    "peak_python_allocation_bytes": 11895572
+  },
+  "memory_method": "Python tracemalloc only, measured in a separate run, excludes native memory/RSS",
+  "input_raw_bytes": 882546
+}

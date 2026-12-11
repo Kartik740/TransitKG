@@ -1,0 +1,1743 @@
+{
+  "data_provider": "Data provided by 511.org",
+  "build_id": "f1359a457fcec2039a01c8e92ba88403d7b1f88e9f05eea8e9727cdade8a0fc6",
+  "counts": {
+    "comparisons": 5,
+    "leakage_groups": 148,
+    "observations": 5,
+    "occurrences": 580,
+    "records": 159,
+    "versions": 167
+  },
+  "cross_stream_overlap": {
+    "body": 115,
+    "identity": 115,
+    "nonblank_text": 115,
+    "normalized_content": 115,
+    "normalized_version": 115,
+    "structural_version": 115,
+    "text": 115
+  },
+  "eligibility": {
+    "ELIGIBLE": 5
+  },
+  "possible_reissues": 4,
+  "profiles": {
+    "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec": {
+      "agency_field_coverage": {
+        "AC": {
+          "ActivePeriod_present": 0,
+          "Cause_present": 26,
+          "DescriptionText_present": 26,
+          "Effect_present": 26,
+          "SeverityLevel_present": 0,
+          "alerts": 26,
+          "cause_and_effect_missing": 0
+        },
+        "AM": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 0,
+          "DescriptionText_present": 1,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 1
+        },
+        "CC": {
+          "ActivePeriod_present": 0,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "CT": {
+          "ActivePeriod_present": 3,
+          "Cause_present": 3,
+          "DescriptionText_present": 3,
+          "Effect_present": 2,
+          "SeverityLevel_present": 3,
+          "alerts": 3,
+          "cause_and_effect_missing": 0
+        },
+        "FS": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "MA": {
+          "ActivePeriod_present": 3,
+          "Cause_present": 3,
+          "DescriptionText_present": 3,
+          "Effect_present": 3,
+          "SeverityLevel_present": 2,
+          "alerts": 3,
+          "cause_and_effect_missing": 0
+        },
+        "MC": {
+          "ActivePeriod_present": 2,
+          "Cause_present": 0,
+          "DescriptionText_present": 2,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 2,
+          "cause_and_effect_missing": 2
+        },
+        "SC": {
+          "ActivePeriod_present": 38,
+          "Cause_present": 38,
+          "DescriptionText_present": 38,
+          "Effect_present": 34,
+          "SeverityLevel_present": 38,
+          "alerts": 38,
+          "cause_and_effect_missing": 0
+        },
+        "SF": {
+          "ActivePeriod_present": 41,
+          "Cause_present": 0,
+          "DescriptionText_present": 41,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 41,
+          "cause_and_effect_missing": 41
+        },
+        "WH": {
+          "ActivePeriod_present": 4,
+          "Cause_present": 0,
+          "DescriptionText_present": 4,
+          "Effect_present": 4,
+          "SeverityLevel_present": 0,
+          "alerts": 4,
+          "cause_and_effect_missing": 0
+        }
+      },
+      "phase9_structure": {
+        "agency_alerts": {
+          "AC": 26,
+          "AM": 1,
+          "CC": 1,
+          "CT": 3,
+          "FS": 1,
+          "MA": 3,
+          "MC": 2,
+          "SC": 38,
+          "SF": 41,
+          "WH": 4
+        },
+        "agency_selectors": {
+          "AC": 48,
+          "AM": 1,
+          "CC": 1,
+          "CT": 4,
+          "FS": 2,
+          "MA": 3,
+          "MC": 2,
+          "SC": 94,
+          "SF": 516,
+          "WH": 10
+        },
+        "alerts": 120,
+        "duplicate_text_entries_within_field": {
+          "DescriptionText": 27,
+          "HeaderText": 27,
+          "TtsDescriptionText": 0,
+          "TtsHeaderText": 0,
+          "Url": 26
+        },
+        "empty_identifiers": {
+          "RouteId": 1
+        },
+        "empty_text_entries": {
+          "DescriptionText": 2
+        },
+        "entirely_blank_description_alert_ids": [
+          "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+          "CT_850e9a71-1096-461f-9b0f-20d71eda224d"
+        ],
+        "enum_Cause": {
+          "10": 49,
+          "2": 13,
+          "3": 6,
+          "6": 1,
+          "8": 2,
+          "9": 1
+        },
+        "enum_Effect": {
+          "1": 14,
+          "2": 7,
+          "4": 14,
+          "6": 6,
+          "7": 1,
+          "9": 29
+        },
+        "enum_SeverityLevel": {
+          "2": 3,
+          "3": 40
+        },
+        "enum_Trip.ScheduleRelationship": {
+          "0": 2
+        },
+        "field_presence": {
+          "ActivePeriod": 93,
+          "Cause": 72,
+          "DescriptionText": 120,
+          "Effect": 71,
+          "HeaderText": 120,
+          "InformedEntity": 120,
+          "SeverityLevel": 43,
+          "TtsDescriptionText": 4,
+          "TtsHeaderText": 4,
+          "Url": 27
+        },
+        "field_types": {
+          "ActivePeriod:list": 93,
+          "Cause:int": 72,
+          "DescriptionText:dict": 120,
+          "Effect:int": 71,
+          "HeaderText:dict": 120,
+          "InformedEntity:list": 120,
+          "SeverityLevel:int": 43,
+          "TtsDescriptionText:dict": 4,
+          "TtsHeaderText:dict": 4,
+          "Url:dict": 27
+        },
+        "fields_with_nonblank_translation_text": {
+          "DescriptionText": 118,
+          "HeaderText": 120,
+          "TtsDescriptionText": 4,
+          "TtsHeaderText": 4,
+          "Url": 27
+        },
+        "identifier_types": {
+          "AgencyId:str": 681,
+          "RouteId:str": 613,
+          "StopId:str": 614,
+          "Trip.TripId:str": 2
+        },
+        "languages": {
+          "\"en\"": 275,
+          "\"es\"": 84,
+          "\"vi\"": 4,
+          "\"zh-CN\"": 4
+        },
+        "max_selectors": 303,
+        "missing_cause_and_effect_by_agency": {
+          "AM": 1,
+          "MC": 2,
+          "SF": 41
+        },
+        "missing_identifiers": {
+          "RouteId": 68,
+          "StopId": 67,
+          "Trip.RouteId": 2
+        },
+        "missing_metadata": {
+          "ActivePeriod": 27,
+          "Cause": 48,
+          "Cause and Effect": 44,
+          "Effect": 49,
+          "SeverityLevel": 77
+        },
+        "nested_trip_selectors": [
+          {
+            "alert_id": "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+            "selector": {
+              "AgencyId": "CT",
+              "StopId": "70262",
+              "Trip": {
+                "ScheduleRelationship": 0,
+                "TripId": "CT:124"
+              }
+            }
+          },
+          {
+            "alert_id": "CT_850e9a71-1096-461f-9b0f-20d71eda224d",
+            "selector": {
+              "AgencyId": "CT",
+              "StopId": "70261",
+              "Trip": {
+                "ScheduleRelationship": 0,
+                "TripId": "CT:143"
+              }
+            }
+          }
+        ],
+        "period_structures": {
+          "End+Start": 80,
+          "Start": 26
+        },
+        "periods_per_alert": {
+          "0": 27,
+          "1": 92,
+          "14": 1
+        },
+        "redundant_selectors": {
+          "SF_16943": 1,
+          "SF_16976": 2
+        },
+        "selector_occurrences": 681,
+        "selector_structures": {
+          "AgencyId": 3,
+          "AgencyId+RouteId": 64,
+          "AgencyId+RouteId+StopId": 549,
+          "AgencyId+StopId": 63,
+          "AgencyId+StopId+Trip": 2
+        },
+        "selectors_per_alert": {
+          "1": 58,
+          "152": 1,
+          "2": 35,
+          "3": 9,
+          "303": 1,
+          "4": 12,
+          "5": 1,
+          "6": 3
+        },
+        "translation_count_DescriptionText": {
+          "1": 92,
+          "2": 27,
+          "4": 1
+        },
+        "translation_count_HeaderText": {
+          "1": 90,
+          "2": 27,
+          "4": 3
+        },
+        "translation_count_TtsDescriptionText": {
+          "1": 4
+        },
+        "translation_count_TtsHeaderText": {
+          "1": 4
+        },
+        "translation_count_Url": {
+          "1": 1,
+          "2": 26
+        },
+        "unknown_or_invalid_enumerations": {},
+        "unprofiled_alert_fields": {},
+        "unprofiled_selector_fields": {},
+        "unprofiled_translated_string_fields": {},
+        "unprofiled_translation_fields": {},
+        "unprofiled_trip_fields": {}
+      },
+      "quality_findings": {
+        "BLANK_TRANSLATION_TEXT": 2,
+        "DUPLICATE_SELECTOR": 2,
+        "DUPLICATE_TRANSLATION_TEXT": 80,
+        "EMPTY_DESCRIPTION": 2,
+        "EMPTY_IDENTIFIER": 1,
+        "ENUM_ABSENT": 174,
+        "MISSING_ACTIVEPERIOD": 27,
+        "MULTIPLE_PERIODS": 1,
+        "POTENTIALLY_EMBEDDED_MULTILINGUAL": 56,
+        "UNSUPPORTED_SELECTOR": 1
+      },
+      "statuses": {
+        "PREPROCESSED": 35,
+        "PREPROCESSED_WITH_WARNINGS": 84,
+        "UNSUPPORTED_STRUCTURE": 1
+      },
+      "text_counts": {
+        "blank_translations": 2,
+        "duplicate_translation_texts": 80,
+        "translations": 367
+      }
+    },
+    "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db": {
+      "agency_field_coverage": {
+        "AC": {
+          "ActivePeriod_present": 0,
+          "Cause_present": 26,
+          "DescriptionText_present": 26,
+          "Effect_present": 26,
+          "SeverityLevel_present": 0,
+          "alerts": 26,
+          "cause_and_effect_missing": 0
+        },
+        "AM": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 0,
+          "DescriptionText_present": 1,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 1
+        },
+        "CC": {
+          "ActivePeriod_present": 0,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "CT": {
+          "ActivePeriod_present": 3,
+          "Cause_present": 3,
+          "DescriptionText_present": 3,
+          "Effect_present": 2,
+          "SeverityLevel_present": 3,
+          "alerts": 3,
+          "cause_and_effect_missing": 0
+        },
+        "FS": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "MA": {
+          "ActivePeriod_present": 3,
+          "Cause_present": 3,
+          "DescriptionText_present": 3,
+          "Effect_present": 3,
+          "SeverityLevel_present": 2,
+          "alerts": 3,
+          "cause_and_effect_missing": 0
+        },
+        "MC": {
+          "ActivePeriod_present": 2,
+          "Cause_present": 0,
+          "DescriptionText_present": 2,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 2,
+          "cause_and_effect_missing": 2
+        },
+        "SC": {
+          "ActivePeriod_present": 38,
+          "Cause_present": 38,
+          "DescriptionText_present": 38,
+          "Effect_present": 34,
+          "SeverityLevel_present": 38,
+          "alerts": 38,
+          "cause_and_effect_missing": 0
+        },
+        "SF": {
+          "ActivePeriod_present": 41,
+          "Cause_present": 0,
+          "DescriptionText_present": 41,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 41,
+          "cause_and_effect_missing": 41
+        },
+        "WH": {
+          "ActivePeriod_present": 4,
+          "Cause_present": 0,
+          "DescriptionText_present": 4,
+          "Effect_present": 4,
+          "SeverityLevel_present": 0,
+          "alerts": 4,
+          "cause_and_effect_missing": 0
+        }
+      },
+      "phase9_structure": {
+        "agency_alerts": {
+          "AC": 26,
+          "AM": 1,
+          "CC": 1,
+          "CT": 3,
+          "FS": 1,
+          "MA": 3,
+          "MC": 2,
+          "SC": 38,
+          "SF": 41,
+          "WH": 4
+        },
+        "agency_selectors": {
+          "AC": 48,
+          "AM": 1,
+          "CC": 1,
+          "CT": 4,
+          "FS": 2,
+          "MA": 3,
+          "MC": 2,
+          "SC": 94,
+          "SF": 516,
+          "WH": 10
+        },
+        "alerts": 120,
+        "duplicate_text_entries_within_field": {
+          "DescriptionText": 27,
+          "HeaderText": 27,
+          "TtsDescriptionText": 0,
+          "TtsHeaderText": 0,
+          "Url": 26
+        },
+        "empty_identifiers": {
+          "RouteId": 1
+        },
+        "empty_text_entries": {
+          "DescriptionText": 2
+        },
+        "entirely_blank_description_alert_ids": [
+          "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+          "CT_850e9a71-1096-461f-9b0f-20d71eda224d"
+        ],
+        "enum_Cause": {
+          "10": 49,
+          "2": 13,
+          "3": 6,
+          "6": 1,
+          "8": 2,
+          "9": 1
+        },
+        "enum_Effect": {
+          "1": 14,
+          "2": 7,
+          "4": 14,
+          "6": 6,
+          "7": 1,
+          "9": 29
+        },
+        "enum_SeverityLevel": {
+          "2": 3,
+          "3": 40
+        },
+        "enum_Trip.ScheduleRelationship": {
+          "0": 2
+        },
+        "field_presence": {
+          "ActivePeriod": 93,
+          "Cause": 72,
+          "DescriptionText": 120,
+          "Effect": 71,
+          "HeaderText": 120,
+          "InformedEntity": 120,
+          "SeverityLevel": 43,
+          "TtsDescriptionText": 4,
+          "TtsHeaderText": 4,
+          "Url": 27
+        },
+        "field_types": {
+          "ActivePeriod:list": 93,
+          "Cause:int": 72,
+          "DescriptionText:dict": 120,
+          "Effect:int": 71,
+          "HeaderText:dict": 120,
+          "InformedEntity:list": 120,
+          "SeverityLevel:int": 43,
+          "TtsDescriptionText:dict": 4,
+          "TtsHeaderText:dict": 4,
+          "Url:dict": 27
+        },
+        "fields_with_nonblank_translation_text": {
+          "DescriptionText": 118,
+          "HeaderText": 120,
+          "TtsDescriptionText": 4,
+          "TtsHeaderText": 4,
+          "Url": 27
+        },
+        "identifier_types": {
+          "AgencyId:str": 681,
+          "RouteId:str": 613,
+          "StopId:str": 614,
+          "Trip.TripId:str": 2
+        },
+        "languages": {
+          "\"en\"": 275,
+          "\"es\"": 84,
+          "\"vi\"": 4,
+          "\"zh-CN\"": 4
+        },
+        "max_selectors": 303,
+        "missing_cause_and_effect_by_agency": {
+          "AM": 1,
+          "MC": 2,
+          "SF": 41
+        },
+        "missing_identifiers": {
+          "RouteId": 68,
+          "StopId": 67,
+          "Trip.RouteId": 2
+        },
+        "missing_metadata": {
+          "ActivePeriod": 27,
+          "Cause": 48,
+          "Cause and Effect": 44,
+          "Effect": 49,
+          "SeverityLevel": 77
+        },
+        "nested_trip_selectors": [
+          {
+            "alert_id": "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+            "selector": {
+              "AgencyId": "CT",
+              "StopId": "70262",
+              "Trip": {
+                "ScheduleRelationship": 0,
+                "TripId": "CT:124"
+              }
+            }
+          },
+          {
+            "alert_id": "CT_850e9a71-1096-461f-9b0f-20d71eda224d",
+            "selector": {
+              "AgencyId": "CT",
+              "StopId": "70261",
+              "Trip": {
+                "ScheduleRelationship": 0,
+                "TripId": "CT:143"
+              }
+            }
+          }
+        ],
+        "period_structures": {
+          "End+Start": 80,
+          "Start": 26
+        },
+        "periods_per_alert": {
+          "0": 27,
+          "1": 92,
+          "14": 1
+        },
+        "redundant_selectors": {
+          "SF_16943": 1,
+          "SF_16976": 2
+        },
+        "selector_occurrences": 681,
+        "selector_structures": {
+          "AgencyId": 3,
+          "AgencyId+RouteId": 64,
+          "AgencyId+RouteId+StopId": 549,
+          "AgencyId+StopId": 63,
+          "AgencyId+StopId+Trip": 2
+        },
+        "selectors_per_alert": {
+          "1": 58,
+          "152": 1,
+          "2": 35,
+          "3": 9,
+          "303": 1,
+          "4": 12,
+          "5": 1,
+          "6": 3
+        },
+        "translation_count_DescriptionText": {
+          "1": 92,
+          "2": 27,
+          "4": 1
+        },
+        "translation_count_HeaderText": {
+          "1": 90,
+          "2": 27,
+          "4": 3
+        },
+        "translation_count_TtsDescriptionText": {
+          "1": 4
+        },
+        "translation_count_TtsHeaderText": {
+          "1": 4
+        },
+        "translation_count_Url": {
+          "1": 1,
+          "2": 26
+        },
+        "unknown_or_invalid_enumerations": {},
+        "unprofiled_alert_fields": {},
+        "unprofiled_selector_fields": {},
+        "unprofiled_translated_string_fields": {},
+        "unprofiled_translation_fields": {},
+        "unprofiled_trip_fields": {}
+      },
+      "quality_findings": {
+        "BLANK_TRANSLATION_TEXT": 2,
+        "DUPLICATE_SELECTOR": 2,
+        "DUPLICATE_TRANSLATION_TEXT": 80,
+        "EMPTY_DESCRIPTION": 2,
+        "EMPTY_IDENTIFIER": 1,
+        "ENUM_ABSENT": 174,
+        "MISSING_ACTIVEPERIOD": 27,
+        "MULTIPLE_PERIODS": 1,
+        "POTENTIALLY_EMBEDDED_MULTILINGUAL": 56,
+        "UNSUPPORTED_SELECTOR": 1
+      },
+      "statuses": {
+        "PREPROCESSED": 35,
+        "PREPROCESSED_WITH_WARNINGS": 84,
+        "UNSUPPORTED_STRUCTURE": 1
+      },
+      "text_counts": {
+        "blank_translations": 2,
+        "duplicate_translation_texts": 80,
+        "translations": 367
+      }
+    },
+    "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3": {
+      "agency_field_coverage": {
+        "AC": {
+          "ActivePeriod_present": 0,
+          "Cause_present": 26,
+          "DescriptionText_present": 26,
+          "Effect_present": 26,
+          "SeverityLevel_present": 0,
+          "alerts": 26,
+          "cause_and_effect_missing": 0
+        },
+        "AM": {
+          "ActivePeriod_present": 2,
+          "Cause_present": 0,
+          "DescriptionText_present": 2,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 2,
+          "cause_and_effect_missing": 2
+        },
+        "BA": {
+          "ActivePeriod_present": 0,
+          "Cause_present": 0,
+          "DescriptionText_present": 1,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 1
+        },
+        "CC": {
+          "ActivePeriod_present": 0,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "CT": {
+          "ActivePeriod_present": 3,
+          "Cause_present": 3,
+          "DescriptionText_present": 3,
+          "Effect_present": 2,
+          "SeverityLevel_present": 3,
+          "alerts": 3,
+          "cause_and_effect_missing": 0
+        },
+        "FS": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "MA": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "MC": {
+          "ActivePeriod_present": 2,
+          "Cause_present": 0,
+          "DescriptionText_present": 2,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 2,
+          "cause_and_effect_missing": 2
+        },
+        "SC": {
+          "ActivePeriod_present": 38,
+          "Cause_present": 38,
+          "DescriptionText_present": 38,
+          "Effect_present": 34,
+          "SeverityLevel_present": 38,
+          "alerts": 38,
+          "cause_and_effect_missing": 0
+        },
+        "SF": {
+          "ActivePeriod_present": 41,
+          "Cause_present": 0,
+          "DescriptionText_present": 41,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 41,
+          "cause_and_effect_missing": 41
+        },
+        "ST": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 0,
+          "DescriptionText_present": 1,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 1
+        },
+        "WH": {
+          "ActivePeriod_present": 2,
+          "Cause_present": 0,
+          "DescriptionText_present": 2,
+          "Effect_present": 2,
+          "SeverityLevel_present": 0,
+          "alerts": 2,
+          "cause_and_effect_missing": 0
+        }
+      },
+      "phase9_structure": {
+        "agency_alerts": {
+          "AC": 26,
+          "AM": 2,
+          "BA": 1,
+          "CC": 1,
+          "CT": 3,
+          "FS": 1,
+          "MA": 1,
+          "MC": 2,
+          "SC": 38,
+          "SF": 41,
+          "ST": 1,
+          "WH": 2
+        },
+        "agency_selectors": {
+          "AC": 48,
+          "AM": 3,
+          "BA": 1,
+          "CC": 1,
+          "CT": 4,
+          "FS": 2,
+          "MA": 1,
+          "MC": 2,
+          "SC": 94,
+          "SF": 516,
+          "ST": 1,
+          "WH": 8
+        },
+        "alerts": 119,
+        "duplicate_text_entries_within_field": {
+          "DescriptionText": 27,
+          "HeaderText": 27,
+          "TtsDescriptionText": 0,
+          "TtsHeaderText": 0,
+          "Url": 26
+        },
+        "empty_identifiers": {
+          "RouteId": 2
+        },
+        "empty_text_entries": {
+          "DescriptionText": 2
+        },
+        "entirely_blank_description_alert_ids": [
+          "CT_5403a32e-f1c1-4fef-9b82-714e5b896076",
+          "CT_850e9a71-1096-461f-9b0f-20d71eda224d"
+        ],
+        "enum_Cause": {
+          "10": 49,
+          "2": 13,
+          "3": 6,
+          "6": 1,
+          "9": 1
+        },
+        "enum_Effect": {
+          "1": 14,
+          "2": 5,
+          "4": 12,
+          "6": 6,
+          "7": 1,
+          "9": 29
+        },
+        "enum_SeverityLevel": {
+          "2": 1,
+          "3": 40
+        },
+        "enum_Trip.ScheduleRelationship": {
+          "0": 2
+        },
+        "field_presence": {
+          "ActivePeriod": 91,
+          "Cause": 70,
+          "DescriptionText": 119,
+          "Effect": 67,
+          "HeaderText": 119,
+          "InformedEntity": 119,
+          "SeverityLevel": 41,
+          "TtsDescriptionText": 2,
+          "TtsHeaderText": 2,
+          "Url": 30
+        },
+        "field_types": {
+          "ActivePeriod:list": 91,
+          "Cause:int": 70,
+          "DescriptionText:dict": 119,
+          "Effect:int": 67,
+          "HeaderText:dict": 119,
+          "InformedEntity:list": 119,
+          "SeverityLevel:int": 41,
+          "TtsDescriptionText:dict": 2,
+          "TtsHeaderText:dict": 2,
+          "Url:dict": 30
+        },
+        "fields_with_nonblank_translation_text": {
+          "DescriptionText": 117,
+          "HeaderText": 119,
+          "TtsDescriptionText": 2,
+          "TtsHeaderText": 2,
+          "Url": 30
+        },
+        "identifier_types": {
+          "AgencyId:str": 681,
+          "RouteId:str": 613,
+          "StopId:str": 612,
+          "Trip.TripId:str": 2
+        },
+        "languages": {
+          "\"en\"": 272,
+          "\"es\"": 84,
+          "\"vi\"": 4,
+          "\"zh-CN\"": 4
+        },
+        "max_selectors": 303,
+        "missing_cause_and_effect_by_agency": {
+          "AM": 2,
+          "BA": 1,
+          "MC": 2,
+          "SF": 41,
+          "ST": 1
+        },
+        "missing_identifiers": {
+          "RouteId": 68,
+          "StopId": 69,
+          "Trip.RouteId": 2
+        },
+        "missing_metadata": {
+          "ActivePeriod": 28,
+          "Cause": 49,
+          "Cause and Effect": 47,
+          "Effect": 52,
+          "SeverityLevel": 78
+        },
+        "nested_trip_selectors": [
+          {
+            "alert_id": "CT_850e9a71-1096-461f-9b0f-20d71eda224d",
+            "selector": {
+              "AgencyId": "CT",
+              "StopId": "70261",
+              "Trip": {
+                "ScheduleRelationship": 0,
+                "TripId": "CT:143"
+              }
+            }
+          },
+          {
+            "alert_id": "CT_5403a32e-f1c1-4fef-9b82-714e5b896076",
+            "selector": {
+              "AgencyId": "CT",
+              "StopId": "70261",
+              "Trip": {
+                "ScheduleRelationship": 0,
+                "TripId": "CT:127"
+              }
+            }
+          }
+        ],
+        "period_structures": {
+          "End+Start": 78,
+          "Start": 26
+        },
+        "periods_per_alert": {
+          "0": 28,
+          "1": 90,
+          "14": 1
+        },
+        "redundant_selectors": {
+          "SF_16943": 1,
+          "SF_16976": 2
+        },
+        "selector_occurrences": 681,
+        "selector_structures": {
+          "AgencyId": 4,
+          "AgencyId+RouteId": 65,
+          "AgencyId+RouteId+StopId": 548,
+          "AgencyId+StopId": 62,
+          "AgencyId+StopId+Trip": 2
+        },
+        "selectors_per_alert": {
+          "1": 56,
+          "152": 1,
+          "2": 36,
+          "3": 9,
+          "303": 1,
+          "4": 12,
+          "5": 1,
+          "6": 3
+        },
+        "translation_count_DescriptionText": {
+          "1": 91,
+          "2": 27,
+          "4": 1
+        },
+        "translation_count_HeaderText": {
+          "1": 89,
+          "2": 27,
+          "4": 3
+        },
+        "translation_count_TtsDescriptionText": {
+          "1": 2
+        },
+        "translation_count_TtsHeaderText": {
+          "1": 2
+        },
+        "translation_count_Url": {
+          "1": 4,
+          "2": 26
+        },
+        "unknown_or_invalid_enumerations": {},
+        "unprofiled_alert_fields": {},
+        "unprofiled_selector_fields": {},
+        "unprofiled_translated_string_fields": {},
+        "unprofiled_translation_fields": {},
+        "unprofiled_trip_fields": {}
+      },
+      "quality_findings": {
+        "BLANK_TRANSLATION_TEXT": 2,
+        "DUPLICATE_SELECTOR": 2,
+        "DUPLICATE_TRANSLATION_TEXT": 80,
+        "EMPTY_DESCRIPTION": 2,
+        "EMPTY_IDENTIFIER": 2,
+        "ENUM_ABSENT": 179,
+        "MISSING_ACTIVEPERIOD": 28,
+        "MULTIPLE_PERIODS": 1,
+        "POTENTIALLY_EMBEDDED_MULTILINGUAL": 56,
+        "UNSUPPORTED_SELECTOR": 2
+      },
+      "statuses": {
+        "PREPROCESSED": 33,
+        "PREPROCESSED_WITH_WARNINGS": 84,
+        "UNSUPPORTED_STRUCTURE": 2
+      },
+      "text_counts": {
+        "blank_translations": 2,
+        "duplicate_translation_texts": 80,
+        "translations": 364
+      }
+    },
+    "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e": {
+      "agency_field_coverage": {
+        "AC": {
+          "ActivePeriod_present": 0,
+          "Cause_present": 23,
+          "DescriptionText_present": 23,
+          "Effect_present": 23,
+          "SeverityLevel_present": 0,
+          "alerts": 23,
+          "cause_and_effect_missing": 0
+        },
+        "AM": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 0,
+          "DescriptionText_present": 1,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 1
+        },
+        "CT": {
+          "ActivePeriod_present": 2,
+          "Cause_present": 2,
+          "DescriptionText_present": 2,
+          "Effect_present": 1,
+          "SeverityLevel_present": 2,
+          "alerts": 2,
+          "cause_and_effect_missing": 0
+        },
+        "MA": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "MC": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 0,
+          "DescriptionText_present": 1,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 1
+        },
+        "PE": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "SA": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "SB": {
+          "ActivePeriod_present": 4,
+          "Cause_present": 4,
+          "DescriptionText_present": 4,
+          "Effect_present": 4,
+          "SeverityLevel_present": 0,
+          "alerts": 4,
+          "cause_and_effect_missing": 0
+        },
+        "SC": {
+          "ActivePeriod_present": 41,
+          "Cause_present": 41,
+          "DescriptionText_present": 41,
+          "Effect_present": 38,
+          "SeverityLevel_present": 41,
+          "alerts": 41,
+          "cause_and_effect_missing": 0
+        },
+        "SF": {
+          "ActivePeriod_present": 22,
+          "Cause_present": 0,
+          "DescriptionText_present": 22,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 22,
+          "cause_and_effect_missing": 22
+        },
+        "SO": {
+          "ActivePeriod_present": 2,
+          "Cause_present": 2,
+          "DescriptionText_present": 2,
+          "Effect_present": 2,
+          "SeverityLevel_present": 0,
+          "alerts": 2,
+          "cause_and_effect_missing": 0
+        },
+        "WH": {
+          "ActivePeriod_present": 2,
+          "Cause_present": 0,
+          "DescriptionText_present": 2,
+          "Effect_present": 2,
+          "SeverityLevel_present": 0,
+          "alerts": 2,
+          "cause_and_effect_missing": 0
+        }
+      },
+      "phase9_structure": {
+        "agency_alerts": {
+          "AC": 23,
+          "AM": 1,
+          "CT": 2,
+          "MA": 1,
+          "MC": 1,
+          "PE": 1,
+          "SA": 1,
+          "SB": 4,
+          "SC": 41,
+          "SF": 22,
+          "SO": 2,
+          "WH": 2
+        },
+        "agency_selectors": {
+          "AC": 58,
+          "AM": 1,
+          "CT": 3,
+          "MA": 1,
+          "MC": 1,
+          "PE": 1,
+          "SA": 1,
+          "SB": 8,
+          "SC": 101,
+          "SF": 185,
+          "SO": 11,
+          "WH": 8
+        },
+        "alerts": 101,
+        "duplicate_text_entries_within_field": {
+          "DescriptionText": 23,
+          "HeaderText": 23,
+          "TtsDescriptionText": 0,
+          "TtsHeaderText": 0,
+          "Url": 23
+        },
+        "empty_identifiers": {
+          "RouteId": 1
+        },
+        "empty_text_entries": {
+          "DescriptionText": 1
+        },
+        "entirely_blank_description_alert_ids": [
+          "CT_7158a0ad-a47d-4326-904a-6e90c6ad87ac"
+        ],
+        "enum_Cause": {
+          "10": 50,
+          "2": 13,
+          "3": 5,
+          "5": 1,
+          "6": 1,
+          "7": 3,
+          "8": 1,
+          "9": 1
+        },
+        "enum_Effect": {
+          "1": 12,
+          "2": 6,
+          "4": 12,
+          "6": 8,
+          "7": 2,
+          "8": 1,
+          "9": 32
+        },
+        "enum_SeverityLevel": {
+          "2": 1,
+          "3": 42
+        },
+        "enum_Trip.ScheduleRelationship": {
+          "0": 1
+        },
+        "field_presence": {
+          "ActivePeriod": 78,
+          "Cause": 75,
+          "DescriptionText": 101,
+          "Effect": 73,
+          "HeaderText": 101,
+          "InformedEntity": 101,
+          "SeverityLevel": 43,
+          "TtsDescriptionText": 2,
+          "TtsHeaderText": 2,
+          "Url": 27
+        },
+        "field_types": {
+          "ActivePeriod:list": 78,
+          "Cause:int": 75,
+          "DescriptionText:dict": 101,
+          "Effect:int": 73,
+          "HeaderText:dict": 101,
+          "InformedEntity:list": 101,
+          "SeverityLevel:int": 43,
+          "TtsDescriptionText:dict": 2,
+          "TtsHeaderText:dict": 2,
+          "Url:dict": 27
+        },
+        "fields_with_nonblank_translation_text": {
+          "DescriptionText": 100,
+          "HeaderText": 101,
+          "TtsDescriptionText": 2,
+          "TtsHeaderText": 2,
+          "Url": 27
+        },
+        "identifier_types": {
+          "AgencyId:str": 379,
+          "RouteId:str": 285,
+          "StopId:str": 302,
+          "Trip.TripId:str": 1
+        },
+        "languages": {
+          "\"en\"": 233,
+          "\"es\"": 72,
+          "\"vi\"": 3,
+          "\"zh-CN\"": 3
+        },
+        "max_selectors": 152,
+        "missing_cause_and_effect_by_agency": {
+          "AM": 1,
+          "MC": 1,
+          "SF": 22
+        },
+        "missing_identifiers": {
+          "RouteId": 94,
+          "StopId": 77,
+          "Trip.RouteId": 1
+        },
+        "missing_metadata": {
+          "ActivePeriod": 23,
+          "Cause": 26,
+          "Cause and Effect": 24,
+          "Effect": 28,
+          "SeverityLevel": 58
+        },
+        "nested_trip_selectors": [
+          {
+            "alert_id": "CT_7158a0ad-a47d-4326-904a-6e90c6ad87ac",
+            "selector": {
+              "AgencyId": "CT",
+              "StopId": "70261",
+              "Trip": {
+                "ScheduleRelationship": 0,
+                "TripId": "CT:123"
+              }
+            }
+          }
+        ],
+        "period_structures": {
+          "End+Start": 51,
+          "Start": 27
+        },
+        "periods_per_alert": {
+          "0": 23,
+          "1": 78
+        },
+        "redundant_selectors": {},
+        "selector_occurrences": 379,
+        "selector_structures": {
+          "AgencyId": 6,
+          "AgencyId+RouteId": 71,
+          "AgencyId+RouteId+StopId": 214,
+          "AgencyId+StopId": 87,
+          "AgencyId+StopId+Trip": 1
+        },
+        "selectors_per_alert": {
+          "1": 41,
+          "10": 1,
+          "12": 1,
+          "152": 1,
+          "2": 33,
+          "3": 9,
+          "4": 8,
+          "5": 3,
+          "6": 4
+        },
+        "translation_count_DescriptionText": {
+          "1": 77,
+          "2": 23,
+          "4": 1
+        },
+        "translation_count_HeaderText": {
+          "1": 76,
+          "2": 23,
+          "4": 2
+        },
+        "translation_count_TtsDescriptionText": {
+          "1": 2
+        },
+        "translation_count_TtsHeaderText": {
+          "1": 2
+        },
+        "translation_count_Url": {
+          "1": 4,
+          "2": 23
+        },
+        "unknown_or_invalid_enumerations": {},
+        "unprofiled_alert_fields": {},
+        "unprofiled_selector_fields": {},
+        "unprofiled_translated_string_fields": {},
+        "unprofiled_translation_fields": {},
+        "unprofiled_trip_fields": {}
+      },
+      "quality_findings": {
+        "BLANK_TRANSLATION_TEXT": 1,
+        "DUPLICATE_TRANSLATION_TEXT": 69,
+        "EMPTY_DESCRIPTION": 1,
+        "EMPTY_IDENTIFIER": 1,
+        "ENUM_ABSENT": 112,
+        "MISSING_ACTIVEPERIOD": 23,
+        "POTENTIALLY_EMBEDDED_MULTILINGUAL": 47,
+        "UNSUPPORTED_SELECTOR": 1
+      },
+      "statuses": {
+        "PREPROCESSED": 38,
+        "PREPROCESSED_WITH_WARNINGS": 62,
+        "UNSUPPORTED_STRUCTURE": 1
+      },
+      "text_counts": {
+        "blank_translations": 1,
+        "duplicate_translation_texts": 69,
+        "translations": 311
+      }
+    },
+    "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e": {
+      "agency_field_coverage": {
+        "AC": {
+          "ActivePeriod_present": 0,
+          "Cause_present": 26,
+          "DescriptionText_present": 26,
+          "Effect_present": 26,
+          "SeverityLevel_present": 0,
+          "alerts": 26,
+          "cause_and_effect_missing": 0
+        },
+        "AM": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 0,
+          "DescriptionText_present": 1,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 1
+        },
+        "CC": {
+          "ActivePeriod_present": 0,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "CT": {
+          "ActivePeriod_present": 3,
+          "Cause_present": 3,
+          "DescriptionText_present": 3,
+          "Effect_present": 2,
+          "SeverityLevel_present": 3,
+          "alerts": 3,
+          "cause_and_effect_missing": 0
+        },
+        "FS": {
+          "ActivePeriod_present": 1,
+          "Cause_present": 1,
+          "DescriptionText_present": 1,
+          "Effect_present": 1,
+          "SeverityLevel_present": 0,
+          "alerts": 1,
+          "cause_and_effect_missing": 0
+        },
+        "MA": {
+          "ActivePeriod_present": 3,
+          "Cause_present": 3,
+          "DescriptionText_present": 3,
+          "Effect_present": 3,
+          "SeverityLevel_present": 2,
+          "alerts": 3,
+          "cause_and_effect_missing": 0
+        },
+        "MC": {
+          "ActivePeriod_present": 2,
+          "Cause_present": 0,
+          "DescriptionText_present": 2,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 2,
+          "cause_and_effect_missing": 2
+        },
+        "SC": {
+          "ActivePeriod_present": 38,
+          "Cause_present": 38,
+          "DescriptionText_present": 38,
+          "Effect_present": 34,
+          "SeverityLevel_present": 38,
+          "alerts": 38,
+          "cause_and_effect_missing": 0
+        },
+        "SF": {
+          "ActivePeriod_present": 41,
+          "Cause_present": 0,
+          "DescriptionText_present": 41,
+          "Effect_present": 0,
+          "SeverityLevel_present": 0,
+          "alerts": 41,
+          "cause_and_effect_missing": 41
+        },
+        "WH": {
+          "ActivePeriod_present": 4,
+          "Cause_present": 0,
+          "DescriptionText_present": 4,
+          "Effect_present": 4,
+          "SeverityLevel_present": 0,
+          "alerts": 4,
+          "cause_and_effect_missing": 0
+        }
+      },
+      "phase9_structure": {
+        "agency_alerts": {
+          "AC": 26,
+          "AM": 1,
+          "CC": 1,
+          "CT": 3,
+          "FS": 1,
+          "MA": 3,
+          "MC": 2,
+          "SC": 38,
+          "SF": 41,
+          "WH": 4
+        },
+        "agency_selectors": {
+          "AC": 48,
+          "AM": 1,
+          "CC": 1,
+          "CT": 4,
+          "FS": 2,
+          "MA": 3,
+          "MC": 2,
+          "SC": 94,
+          "SF": 516,
+          "WH": 10
+        },
+        "alerts": 120,
+        "duplicate_text_entries_within_field": {
+          "DescriptionText": 27,
+          "HeaderText": 27,
+          "TtsDescriptionText": 0,
+          "TtsHeaderText": 0,
+          "Url": 26
+        },
+        "empty_identifiers": {
+          "RouteId": 1
+        },
+        "empty_text_entries": {
+          "DescriptionText": 2
+        },
+        "entirely_blank_description_alert_ids": [
+          "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+          "CT_850e9a71-1096-461f-9b0f-20d71eda224d"
+        ],
+        "enum_Cause": {
+          "10": 49,
+          "2": 13,
+          "3": 6,
+          "6": 1,
+          "8": 2,
+          "9": 1
+        },
+        "enum_Effect": {
+          "1": 14,
+          "2": 7,
+          "4": 14,
+          "6": 6,
+          "7": 1,
+          "9": 29
+        },
+        "enum_SeverityLevel": {
+          "2": 3,
+          "3": 40
+        },
+        "enum_Trip.ScheduleRelationship": {
+          "0": 2
+        },
+        "field_presence": {
+          "ActivePeriod": 93,
+          "Cause": 72,
+          "DescriptionText": 120,
+          "Effect": 71,
+          "HeaderText": 120,
+          "InformedEntity": 120,
+          "SeverityLevel": 43,
+          "TtsDescriptionText": 4,
+          "TtsHeaderText": 4,
+          "Url": 27
+        },
+        "field_types": {
+          "ActivePeriod:list": 93,
+          "Cause:int": 72,
+          "DescriptionText:dict": 120,
+          "Effect:int": 71,
+          "HeaderText:dict": 120,
+          "InformedEntity:list": 120,
+          "SeverityLevel:int": 43,
+          "TtsDescriptionText:dict": 4,
+          "TtsHeaderText:dict": 4,
+          "Url:dict": 27
+        },
+        "fields_with_nonblank_translation_text": {
+          "DescriptionText": 118,
+          "HeaderText": 120,
+          "TtsDescriptionText": 4,
+          "TtsHeaderText": 4,
+          "Url": 27
+        },
+        "identifier_types": {
+          "AgencyId:str": 681,
+          "RouteId:str": 613,
+          "StopId:str": 614,
+          "Trip.TripId:str": 2
+        },
+        "languages": {
+          "\"en\"": 275,
+          "\"es\"": 84,
+          "\"vi\"": 4,
+          "\"zh-CN\"": 4
+        },
+        "max_selectors": 303,
+        "missing_cause_and_effect_by_agency": {
+          "AM": 1,
+          "MC": 2,
+          "SF": 41
+        },
+        "missing_identifiers": {
+          "RouteId": 68,
+          "StopId": 67,
+          "Trip.RouteId": 2
+        },
+        "missing_metadata": {
+          "ActivePeriod": 27,
+          "Cause": 48,
+          "Cause and Effect": 44,
+          "Effect": 49,
+          "SeverityLevel": 77
+        },
+        "nested_trip_selectors": [
+          {
+            "alert_id": "CT_2a0d0820-150b-451e-a2f0-25f4341205da",
+            "selector": {
+              "AgencyId": "CT",
+              "StopId": "70262",
+              "Trip": {
+                "ScheduleRelationship": 0,
+                "TripId": "CT:124"
+              }
+            }
+          },
+          {
+            "alert_id": "CT_850e9a71-1096-461f-9b0f-20d71eda224d",
+            "selector": {
+              "AgencyId": "CT",
+              "StopId": "70261",
+              "Trip": {
+                "ScheduleRelationship": 0,
+                "TripId": "CT:143"
+              }
+            }
+          }
+        ],
+        "period_structures": {
+          "End+Start": 80,
+          "Start": 26
+        },
+        "periods_per_alert": {
+          "0": 27,
+          "1": 92,
+          "14": 1
+        },
+        "redundant_selectors": {
+          "SF_16943": 1,
+          "SF_16976": 2
+        },
+        "selector_occurrences": 681,
+        "selector_structures": {
+          "AgencyId": 3,
+          "AgencyId+RouteId": 64,
+          "AgencyId+RouteId+StopId": 549,
+          "AgencyId+StopId": 63,
+          "AgencyId+StopId+Trip": 2
+        },
+        "selectors_per_alert": {
+          "1": 58,
+          "152": 1,
+          "2": 35,
+          "3": 9,
+          "303": 1,
+          "4": 12,
+          "5": 1,
+          "6": 3
+        },
+        "translation_count_DescriptionText": {
+          "1": 92,
+          "2": 27,
+          "4": 1
+        },
+        "translation_count_HeaderText": {
+          "1": 90,
+          "2": 27,
+          "4": 3
+        },
+        "translation_count_TtsDescriptionText": {
+          "1": 4
+        },
+        "translation_count_TtsHeaderText": {
+          "1": 4
+        },
+        "translation_count_Url": {
+          "1": 1,
+          "2": 26
+        },
+        "unknown_or_invalid_enumerations": {},
+        "unprofiled_alert_fields": {},
+        "unprofiled_selector_fields": {},
+        "unprofiled_translated_string_fields": {},
+        "unprofiled_translation_fields": {},
+        "unprofiled_trip_fields": {}
+      },
+      "quality_findings": {
+        "BLANK_TRANSLATION_TEXT": 2,
+        "DUPLICATE_SELECTOR": 2,
+        "DUPLICATE_TRANSLATION_TEXT": 80,
+        "EMPTY_DESCRIPTION": 2,
+        "EMPTY_IDENTIFIER": 1,
+        "ENUM_ABSENT": 174,
+        "MISSING_ACTIVEPERIOD": 27,
+        "MULTIPLE_PERIODS": 1,
+        "POTENTIALLY_EMBEDDED_MULTILINGUAL": 56,
+        "UNSUPPORTED_SELECTOR": 1
+      },
+      "statuses": {
+        "PREPROCESSED": 35,
+        "PREPROCESSED_WITH_WARNINGS": 84,
+        "UNSUPPORTED_STRUCTURE": 1
+      },
+      "text_counts": {
+        "blank_translations": 2,
+        "duplicate_translation_texts": 80,
+        "translations": 367
+      }
+    }
+  },
+  "source_payload_bytes": 882546,
+  "streams": {
+    "combined": {
+      "body": 166,
+      "identity": 152,
+      "nonblank_text": 154,
+      "normalized_content": 159,
+      "normalized_version": 160,
+      "occurrences": 580,
+      "structural_version": 167,
+      "text": 154
+    },
+    "historical": {
+      "body": 154,
+      "identity": 147,
+      "nonblank_text": 149,
+      "normalized_content": 154,
+      "normalized_version": 155,
+      "occurrences": 220,
+      "structural_version": 155,
+      "text": 149
+    },
+    "live": {
+      "body": 127,
+      "identity": 120,
+      "nonblank_text": 120,
+      "normalized_content": 120,
+      "normalized_version": 120,
+      "occurrences": 360,
+      "structural_version": 127,
+      "text": 120
+    }
+  },
+  "subsequent_change_counts": {
+    "historical": {
+      "MISSING_FROM_LATER_SNAPSHOT": 28,
+      "MULTIPLE_RELEVANT_FIELDS": 3,
+      "NEWLY_OBSERVED": 46,
+      "SELECTOR_MEMBERSHIP": 1,
+      "STRUCTURALLY_UNCHANGED": 65,
+      "STRUCTURED_TIME": 2,
+      "TEXT": 2
+    },
+    "live": {
+      "ORDERING_ONLY": 13,
+      "STRUCTURALLY_UNCHANGED": 227
+    }
+  },
+  "workload": {
+    "historical": {
+      "every_occurrence": 220,
+      "initial_new_reappeared_or_normalized_modified": 155,
+      "initial_new_reappeared_or_structurally_modified": 155
+    },
+    "live": {
+      "every_occurrence": 360,
+      "initial_new_reappeared_or_normalized_modified": 120,
+      "initial_new_reappeared_or_structurally_modified": 133
+    }
+  }
+}

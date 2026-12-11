@@ -1,0 +1,80 @@
+{
+  "status": "verified",
+  "checked_at_utc": "2026-12-11T10:41:30.545738+00:00",
+  "baseline_observations": [
+    {
+      "id": "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e",
+      "kind": "historical",
+      "payload_sha": "669f14c1814221c4d9ae02adeaf9743f471b20738bedaa010bf5b15ce54d51a4",
+      "bytes": 172807,
+      "observation_row_hash": "bfd4e2317870ba4b64bdd71f643cff0e6128ca44f9f711f2345f6e3f7b4fe9e5",
+      "request_row_hash": null,
+      "structural_hashes": "bcff5ee4aa91f41d808219604af95d5755c40ea5397abb1e9a7f4593f093d249",
+      "receipt_unchanged": true,
+      "structural_hashes_unchanged": true,
+      "payload_verified": true
+    },
+    {
+      "id": "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3",
+      "kind": "historical",
+      "payload_sha": "ff9c604957858e58630ac4ea7abbb08ced525d56d483791bd824232d580bd744",
+      "bytes": 306575,
+      "observation_row_hash": "678ebbb27bbbd7870e807efd6e9f36e06f802ada440d2ec61ccf7f42420de5d0",
+      "request_row_hash": null,
+      "structural_hashes": "c04f1904b4881daf92de9011a6c7f568244aad6888cb3ff0eccebb075aabbb9f",
+      "receipt_unchanged": true,
+      "structural_hashes_unchanged": true,
+      "payload_verified": true
+    },
+    {
+      "id": "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e",
+      "kind": "live",
+      "payload_sha": "d20ba500c6defdcbc976f38710ed1e879f6b91bc7462a65fbbf3f8ab7934e939",
+      "bytes": 134388,
+      "observation_row_hash": "3cd62e940dcdd8a4d54f7a754998a47859ad3aa2a5e11199e2eb657c2e01fd90",
+      "request_row_hash": "2f2683a34a14e7644e6b292343662398440ccc42a4bf18b1b97bf0c21e379786",
+      "structural_hashes": "18fa137b8652b1be5fd17a0d55248af314278c15459c8aaa70e977eeaa76c1ed",
+      "receipt_unchanged": true,
+      "structural_hashes_unchanged": true,
+      "payload_verified": true
+    },
+    {
+      "id": "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec",
+      "kind": "live",
+      "payload_sha": "d4978eb3d4082256a97b6768afc4abdeb2b58fba3b0f236bdd2c5178d62c8a5c",
+      "bytes": 134388,
+      "observation_row_hash": "f03b1f9a51911936dd63862fb1201f5a2d30a8881811228c9fb40c964474fe69",
+      "request_row_hash": "474f58a4ec128da255ba4075c65e60532b92a833b0b759d8410f66caef5b8c1e",
+      "structural_hashes": "75489a3a85cda6f6330c1351e0cfd27280a8460da61848da2069a9e7da68a3c8",
+      "receipt_unchanged": true,
+      "structural_hashes_unchanged": true,
+      "payload_verified": true
+    },
+    {
+      "id": "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db",
+      "kind": "live",
+      "payload_sha": "59e39a9ee38121eef29b98d3c98c03cd4234834a89b81a970d411cc8ecb3f440",
+      "bytes": 134388,
+      "observation_row_hash": "1ee47bbf80ec4ffb4c3ab5d9afd443a50fa416c0b9941065dcf51112354f8afe",
+      "request_row_hash": "ed8dc175625d5f182b1847bd33bce5a0e8182a5e93ead438056c6b76c1cdd6f8",
+      "structural_hashes": "edb8484d41fbcb3d56dcdd1006e6a5e65703026e66729bdace0388e47fe7b4b4",
+      "receipt_unchanged": true,
+      "structural_hashes_unchanged": true,
+      "payload_verified": true
+    }
+  ],
+  "historical_source_files_byte_identical": true,
+  "phase9_field_ledgers_and_reissue_candidates_reproduced": true,
+  "archive_verification": {
+    "status": "verified",
+    "contract": "transitkg-realtime-v1",
+    "payloads": 5,
+    "payload_bytes": 882546,
+    "observations": 5,
+    "archive_file_bytes": 937984
+  },
+  "additional_observations": [],
+  "sqlite_file_sha256_before": "93d71feeb3198b3f06114360bda2e1557d758aa1ff521b3b8189a6102ee4ae35",
+  "sqlite_file_sha256_after": "93d71feeb3198b3f06114360bda2e1557d758aa1ff521b3b8189a6102ee4ae35",
+  "sqlite_bytes_identical": true
+}

@@ -1,0 +1,34 @@
+{
+  "checked_at_utc": "2026-12-07T19:46:05.336043+00:00",
+  "phases_2_to_8_offline": {
+    "total": 68,
+    "passed": 68,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0,
+    "successful": true,
+    "modules": [
+      "tests.test_graph_ready",
+      "tests.test_normalize_gtfs",
+      "tests.test_profile_gtfs",
+      "tests.test_static_graph",
+      "tests.test_static_graph_benchmark",
+      "tests.test_static_graph_import",
+      "tests.test_static_release"
+    ]
+  },
+  "phase_9_offline": {
+    "total": 24,
+    "passed": 24,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0,
+    "successful": true,
+    "modules": [
+      "tests.test_realtime_collection"
+    ]
+  },
+  "network_access_in_offline_tests": false,
+  "live_integration_evidence": "live_pilot_report.json",
+  "live_static_integration_evidence": "static_invariance_report.json"
+}

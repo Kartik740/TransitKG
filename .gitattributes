@@ -28,3 +28,6 @@
 /reports/phase7/*.md text eol=crlf
 GTFSTransitData_RG/stop_times.txt filter=lfs diff=lfs merge=lfs -text
 GTFSTransitData_RG/shapes.txt filter=lfs diff=lfs merge=lfs -text
+# Preserve the CRLF representation hashed by the Phase 8 and 9 alert fixtures.
+"service alerts/alert_27_11.json" text eol=crlf
+"service alerts/alert_07_12.json" text eol=crlf

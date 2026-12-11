@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:transitkg:canonical-grounding:v1",
+  "title": "Canonical grounding resolution",
+  "description": "Stored in mapping.result for the structured and mention layers. A verified structured conjunction returns all of its typed identities.",
+  "type": "object",
+  "required": [
+    "status",
+    "method",
+    "selected",
+    "candidates"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "status": {
+      "enum": [
+        "EXACT_MATCH",
+        "RESOLVED_WITH_CONTEXT",
+        "AMBIGUOUS_MATCH",
+        "NO_MATCH",
+        "CONFLICTING_EVIDENCE",
+        "UNSUPPORTED_ENTITY_TYPE",
+        "INSUFFICIENT_CONTEXT",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "selected": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "candidates": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "identities": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "agency": {
+          "type": "string"
+        },
+        "route": {
+          "type": "string"
+        },
+        "stop": {
+          "type": "string"
+        },
+        "trip": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "AMBIGUOUS_MATCH",
+              "NO_MATCH",
+              "CONFLICTING_EVIDENCE",
+              "UNSUPPORTED_ENTITY_TYPE",
+              "INSUFFICIENT_CONTEXT",
+              "NOT_APPLICABLE"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "selected": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

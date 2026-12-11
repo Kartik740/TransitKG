@@ -1,0 +1,525 @@
+{
+  "original_report": "reports/phase9/static_invariance_report.json",
+  "original_sha256": "7f8d7f0239952790d912791ee59b72156163ae8dc0e2902fc47e4d6ac70f48d6",
+  "phase9_explicit_lookup_indexes_reported": 13,
+  "cause": "Phase 9 counted all release-managed indexes, including constraint-owned indexes, then labeled that total as explicitly created indexes.",
+  "catalog_type_aliases": {
+    "NODE_PROPERTY_UNIQUENESS": "UNIQUENESS in Cypher 5"
+  },
+  "phase8_expected_managed_catalog": {
+    "constraints": [
+      {
+        "name": "uq_Agency",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Agency"
+        ],
+        "properties": [
+          "canonical_id"
+        ]
+      },
+      {
+        "name": "uq_FeedSnapshot",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "FeedSnapshot"
+        ],
+        "properties": [
+          "normalized_build_id"
+        ]
+      },
+      {
+        "name": "uq_Route",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "canonical_id"
+        ]
+      },
+      {
+        "name": "uq_Service",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Service"
+        ],
+        "properties": [
+          "canonical_id"
+        ]
+      },
+      {
+        "name": "uq_Stop",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "canonical_id"
+        ]
+      },
+      {
+        "name": "uq_Trip",
+        "type": "UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Trip"
+        ],
+        "properties": [
+          "canonical_id"
+        ]
+      }
+    ],
+    "indexes": [
+      {
+        "name": "ix_Agency_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Agency"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Route_route_short_name",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "route_short_name"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Route_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Service_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Service"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Stop_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Stop_stop_name",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "stop_name"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Trip_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Trip"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Agency",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Agency"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Agency",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_FeedSnapshot",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "FeedSnapshot"
+        ],
+        "properties": [
+          "normalized_build_id"
+        ],
+        "owningConstraint": "uq_FeedSnapshot",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Route",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Route",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Service",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Service"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Service",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Stop",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Stop",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Trip",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Trip"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Trip",
+        "state": "ONLINE"
+      }
+    ]
+  },
+  "actual_read_only_catalog": {
+    "constraints": [
+      {
+        "name": "uq_Agency",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Agency"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "ownedIndex": "uq_Agency"
+      },
+      {
+        "name": "uq_FeedSnapshot",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "FeedSnapshot"
+        ],
+        "properties": [
+          "normalized_build_id"
+        ],
+        "ownedIndex": "uq_FeedSnapshot"
+      },
+      {
+        "name": "uq_Route",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "ownedIndex": "uq_Route"
+      },
+      {
+        "name": "uq_Service",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Service"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "ownedIndex": "uq_Service"
+      },
+      {
+        "name": "uq_Stop",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "ownedIndex": "uq_Stop"
+      },
+      {
+        "name": "uq_Trip",
+        "type": "NODE_PROPERTY_UNIQUENESS",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Trip"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "ownedIndex": "uq_Trip"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "index_1b9dcc97",
+        "type": "LOOKUP",
+        "entityType": "RELATIONSHIP",
+        "labelsOrTypes": null,
+        "properties": null,
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "index_460996c0",
+        "type": "LOOKUP",
+        "entityType": "NODE",
+        "labelsOrTypes": null,
+        "properties": null,
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Agency_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Agency"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Route_route_short_name",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "route_short_name"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Route_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Service_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Service"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Stop_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Stop_stop_name",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "stop_name"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "ix_Trip_source_id",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Trip"
+        ],
+        "properties": [
+          "source_id"
+        ],
+        "owningConstraint": null,
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Agency",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Agency"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Agency",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_FeedSnapshot",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "FeedSnapshot"
+        ],
+        "properties": [
+          "normalized_build_id"
+        ],
+        "owningConstraint": "uq_FeedSnapshot",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Route",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Route"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Route",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Service",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Service"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Service",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Stop",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Stop"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Stop",
+        "state": "ONLINE"
+      },
+      {
+        "name": "uq_Trip",
+        "type": "RANGE",
+        "entityType": "NODE",
+        "labelsOrTypes": [
+          "Trip"
+        ],
+        "properties": [
+          "canonical_id"
+        ],
+        "owningConstraint": "uq_Trip",
+        "state": "ONLINE"
+      }
+    ]
+  },
+  "corrected_counts": {
+    "constraints": 6,
+    "total": 15,
+    "constraint_backed": 6,
+    "explicit_lookup": 7,
+    "token_lookup": 2,
+    "other": 0
+  },
+  "managed_definitions_match": true,
+  "schema_writes": 0
+}

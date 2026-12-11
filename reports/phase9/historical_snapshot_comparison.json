@@ -1,0 +1,828 @@
+{
+  "data_attribution": "Data provided by 511.org",
+  "data_provider": "https://511.org/",
+  "contract": "transitkg-realtime-v1",
+  "source": "511-sf-bay:servicealerts:RG:json",
+  "kind": "historical",
+  "previous_observation": "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e",
+  "current_observation": "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3",
+  "feed_gap_seconds": 864370,
+  "counts": {
+    "NEWLY_OBSERVED": 46,
+    "REAPPEARED": 0,
+    "UNCHANGED": 65,
+    "MODIFIED": 8,
+    "MISSING_FROM_LATER_SNAPSHOT": 28
+  },
+  "possible_reissues": {
+    "candidates": [
+      {
+        "previous_id": "AC_13th St. at Lincoln Ave. Stop Closed Nov 20-30",
+        "later_id": "AC_13th St. at Lincoln Ave. Stop Closed",
+        "body_equal": false,
+        "header_equal": true,
+        "header_description_equal": false,
+        "shared_agencies": [
+          "AC"
+        ],
+        "selector_overlap_occurrences": 1,
+        "selector_union_occurrences": 1,
+        "selectors_equal_in_order": true,
+        "url_equal_when_present": true,
+        "cause_effect_equal": true,
+        "changed_fields": [
+          "DescriptionText"
+        ],
+        "active_period_changes": {
+          "removed": [],
+          "added": []
+        }
+      },
+      {
+        "previous_id": "CT_2f1d3f16-a849-458b-b925-7ec93ca9806e",
+        "later_id": "CT_6becf10f-a183-49e4-9534-8f0344528938",
+        "body_equal": false,
+        "header_equal": true,
+        "header_description_equal": true,
+        "shared_agencies": [
+          "CT"
+        ],
+        "selector_overlap_occurrences": 2,
+        "selector_union_occurrences": 2,
+        "selectors_equal_in_order": true,
+        "url_equal_when_present": false,
+        "cause_effect_equal": true,
+        "changed_fields": [
+          "ActivePeriod"
+        ],
+        "active_period_changes": {
+          "removed": [
+            {
+              "Start": 1793902531
+            }
+          ],
+          "added": [
+            {
+              "Start": 1796651689,
+              "End": 1798725291
+            }
+          ]
+        }
+      },
+      {
+        "previous_id": "SC_RTA:15929907",
+        "later_id": "SC_RTA:15931405",
+        "body_equal": true,
+        "header_equal": true,
+        "header_description_equal": true,
+        "shared_agencies": [
+          "SC"
+        ],
+        "selector_overlap_occurrences": 4,
+        "selector_union_occurrences": 4,
+        "selectors_equal_in_order": true,
+        "url_equal_when_present": false,
+        "cause_effect_equal": true,
+        "changed_fields": [],
+        "active_period_changes": {
+          "removed": [],
+          "added": []
+        }
+      },
+      {
+        "previous_id": "SF_16842",
+        "later_id": "SF_16957",
+        "body_equal": false,
+        "header_equal": true,
+        "header_description_equal": true,
+        "shared_agencies": [
+          "SF"
+        ],
+        "selector_overlap_occurrences": 1,
+        "selector_union_occurrences": 1,
+        "selectors_equal_in_order": true,
+        "url_equal_when_present": false,
+        "cause_effect_equal": true,
+        "changed_fields": [
+          "ActivePeriod"
+        ],
+        "active_period_changes": {
+          "removed": [
+            {
+              "Start": 1795161600,
+              "End": 1795852799
+            }
+          ],
+          "added": [
+            {
+              "Start": 1796025600,
+              "End": 1798790399
+            }
+          ]
+        }
+      }
+    ],
+    "suppressed_matches": 0,
+    "fanout_cap": 32
+  },
+  "reference_comparison": {
+    "november_ids": {
+      "expected": 101,
+      "actual": 101,
+      "matches": true
+    },
+    "december_ids": {
+      "expected": 119,
+      "actual": 119,
+      "matches": true
+    },
+    "shared": {
+      "expected": 73,
+      "actual": 73,
+      "matches": true
+    },
+    "unchanged": {
+      "expected": 65,
+      "actual": 65,
+      "matches": true
+    },
+    "modified": {
+      "expected": 8,
+      "actual": 8,
+      "matches": true
+    },
+    "november_only": {
+      "expected": 28,
+      "actual": 28,
+      "matches": true
+    },
+    "december_only": {
+      "expected": 46,
+      "actual": 46,
+      "matches": true
+    },
+    "distinct_ids": {
+      "expected": 147,
+      "actual": 147,
+      "matches": true
+    },
+    "occurrences": {
+      "expected": 220,
+      "actual": 220,
+      "matches": true
+    },
+    "versions": {
+      "expected": 155,
+      "actual": 155,
+      "matches": true
+    },
+    "bodies": {
+      "expected": 154,
+      "actual": 154,
+      "matches": true
+    },
+    "header_description": {
+      "expected": 149,
+      "actual": 149,
+      "matches": true
+    },
+    "december_new_text": {
+      "expected": 48,
+      "actual": 48,
+      "matches": true
+    }
+  },
+  "historical_inventory": [
+    {
+      "id": "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e",
+      "source": "511-sf-bay:servicealerts:RG:json",
+      "kind": "historical",
+      "payload_sha": "669f14c1814221c4d9ae02adeaf9743f471b20738bedaa010bf5b15ce54d51a4",
+      "request_id": null,
+      "stamp": 1795803115,
+      "semantics": [
+        "1.0",
+        null,
+        "FULL_DATASET"
+      ],
+      "feed_digest": "8ff1de197ebe72b986a5faa00a26f0c9ff21f8ff1ec4f1635ea891c69c276faf",
+      "raw_header": {
+        "GtfsRealtimeVersion": "1.0",
+        "Incrementality": 0,
+        "Timestamp": 1795803115
+      },
+      "alerts": 101,
+      "status": "ACCEPTED",
+      "archived_at": "2026-12-07T19:34:25.782242+00:00",
+      "acquisition": {
+        "filename": "alert_27_11.json",
+        "declared_download_date": "2026-11-27",
+        "download_date_provenance": "operator supplied",
+        "captured_at": null,
+        "imported_at": "2026-12-07T19:34:25.752453+00:00",
+        "static_release_context": {
+          "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+          "manifest_sha256": "723882ac71524769fc1e18f4c035637a30dee8bf9120d03a8e2c07272869dc61",
+          "relationship": "local compatibility context"
+        },
+        "arrived_out_of_feed_order": false
+      },
+      "feed_timestamp_raw": 1795803115,
+      "feed_generated_at": "2026-11-27T18:11:55+00:00",
+      "bytes": 172807
+    },
+    {
+      "id": "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3",
+      "source": "511-sf-bay:servicealerts:RG:json",
+      "kind": "historical",
+      "payload_sha": "ff9c604957858e58630ac4ea7abbb08ced525d56d483791bd824232d580bd744",
+      "request_id": null,
+      "stamp": 1796667485,
+      "semantics": [
+        "1.0",
+        null,
+        "FULL_DATASET"
+      ],
+      "feed_digest": "1896989f1da6a18e3263f5455eb359ff7a8e67756bf95ca80b2617136d6f9ddf",
+      "raw_header": {
+        "GtfsRealtimeVersion": "1.0",
+        "Incrementality": 0,
+        "Timestamp": 1796667485
+      },
+      "alerts": 119,
+      "status": "ACCEPTED",
+      "archived_at": "2026-12-07T19:34:25.802454+00:00",
+      "acquisition": {
+        "filename": "alert_07_12.json",
+        "declared_download_date": "2026-12-07",
+        "download_date_provenance": "operator supplied",
+        "captured_at": null,
+        "imported_at": "2026-12-07T19:34:25.790730+00:00",
+        "static_release_context": {
+          "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+          "manifest_sha256": "723882ac71524769fc1e18f4c035637a30dee8bf9120d03a8e2c07272869dc61",
+          "relationship": "local compatibility context"
+        },
+        "arrived_out_of_feed_order": false
+      },
+      "feed_timestamp_raw": 1796667485,
+      "feed_generated_at": "2026-12-07T18:18:05+00:00",
+      "bytes": 306575
+    }
+  ],
+  "workload": {
+    "later_alert_records": 119,
+    "new_reappeared_or_modified_records": 54,
+    "records_after_excluding_same_id_unchanged_text": 51,
+    "distinct_later_header_description_combinations_unseen_earlier": 48
+  },
+  "modified_alerts": [
+    {
+      "alert_id": "1193503435",
+      "identity": "38658f6be98208a2ffb7785b3fd501ef3abcc31301afd27054964a4379ef94c0",
+      "classification": "MODIFIED",
+      "previous_hashes": {
+        "identity": "38658f6be98208a2ffb7785b3fd501ef3abcc31301afd27054964a4379ef94c0",
+        "version": "b8478f52cd72097616fdab6a2e30547903bd63adcb47d284439ad5eca63ba4bd",
+        "body": "31c4de7c5ab35371e867d0d2ec5f6d9e3ae31be92df6305c4be05c49ec41167f",
+        "text": "e7024ea7e586bf81b31c3cf1106c14b50995cc3f39f4feed107d0fd4c39cb4da",
+        "selectors": "41d78a2e551eeee2d634f733118b6a357a654440b0214af5969b7af1ac6760db",
+        "active_period": "545329a1c46a30ebbe7df8ba2d0d77806637cb772224f3fff951d4763c4ead69"
+      },
+      "current_hashes": {
+        "identity": "38658f6be98208a2ffb7785b3fd501ef3abcc31301afd27054964a4379ef94c0",
+        "version": "64d6cded49835184afc8f9b9405882c5463f2080e7d7f39377795a17eceac426",
+        "body": "42e54b4e952d2a0c4312b0879f404314862c4737cbf79296e693ab0a70f3c42c",
+        "text": "e7024ea7e586bf81b31c3cf1106c14b50995cc3f39f4feed107d0fd4c39cb4da",
+        "selectors": "41d78a2e551eeee2d634f733118b6a357a654440b0214af5969b7af1ac6760db",
+        "active_period": "7a431c619509e7a752b05e306026cde43a532628a922c1b8e51bd7baf9abe4ef"
+      },
+      "changed_fields": [
+        "ActivePeriod"
+      ],
+      "changes": [
+        {
+          "path": [
+            "ActivePeriod",
+            0,
+            "Start"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": 1795784400,
+          "new": 1796648400
+        }
+      ],
+      "text_changed": false,
+      "structured_or_other_changed": true,
+      "hints": [
+        "structured_time"
+      ],
+      "array_membership": {
+        "ActivePeriod": {
+          "removed": [
+            {
+              "Start": 1795784400,
+              "End": 1798876500
+            }
+          ],
+          "added": [
+            {
+              "Start": 1796648400,
+              "End": 1798876500
+            }
+          ]
+        }
+      }
+    },
+    {
+      "alert_id": "AC_Osgood Rd. at Auto Mall Pkwy. Stop Closed",
+      "identity": "cb94051725768e29a80296fce29a7d1749994a0006a4068ef671473e8dbdf150",
+      "classification": "MODIFIED",
+      "previous_hashes": {
+        "identity": "cb94051725768e29a80296fce29a7d1749994a0006a4068ef671473e8dbdf150",
+        "version": "0b23e9558083885ae4ea769cf700cde8f95373b415c09258a0f0c1e913a73bb1",
+        "body": "5af7428a3ddd3e37eb8e71fad96f81977dc6f36df1673a18ee3be440bde53320",
+        "text": "09a6a94050aa222cef0699eedb4333048b97747d2bc3ce6e09587cab7c22bb84",
+        "selectors": "81e9692d8c49b0e6f23de1d6c3869dd24e21b1c9be99454a5242758d6034561f",
+        "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+      },
+      "current_hashes": {
+        "identity": "cb94051725768e29a80296fce29a7d1749994a0006a4068ef671473e8dbdf150",
+        "version": "e6b1794acb4602289830c240cbda5aa65226e076ef88b1c18a49bcd34ebdcbcf",
+        "body": "9301d9c4c874bb2fc097258266217a5f33c5fb649c574a343cf0feeaa8dc0046",
+        "text": "ec944bd041008b1022db1faec728334597703f534c3ddab566d48e7316e3f901",
+        "selectors": "81e9692d8c49b0e6f23de1d6c3869dd24e21b1c9be99454a5242758d6034561f",
+        "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+      },
+      "changed_fields": [
+        "DescriptionText"
+      ],
+      "changes": [
+        {
+          "path": [
+            "DescriptionText",
+            "Translation",
+            0,
+            "Text"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": "Update: Osgood Rd. at Auto Mall Pkwy. Stop Closed\r\n\r\nDue to: Operational issues\r\n\r\nEffective: As of October 16\r\n\r\n\r\nPlease see the AC Transit website for more information: https://www.actransit.org/node/29183  \r\n--- \r\nactualizar: Cierre de la parada en Osgood Rd. con Auto Mall Pkwy.\r\n\r\nDebido a: Problemas de funcionamiento \r\n\r\nEfectivo: A partir del 16 de octubre\r\n\r\n\r\nPor favor visite la p\u00e1gina web de AC Transit para m\u00e1s informaci\u00f3n: https://www.actransit.org/node/29183  \r\n--- \r\n\u66f4\u65b0: Osgood Rd. \u548c Auto Mall Pkwy. Stop \u4ea4\u53c9\u53e3\u7ad9\u6682\u505c\u670d\u52a1\r\n\r\n\u7531\u4e8e: \u8fd0\u884c\u95ee\u9898\r\n\r\n\u751f\u6548\u65e5\u671f: 10 \u6708 16 \u65e5\u8d77\r\n\r\n\u66f4\u591a\u8be6\u60c5\uff0c\u8bf7\u53c2\u8003 AC Transit \u7684\u7f51\u7ad9: https://www.actransit.org/node/29183  ",
+          "new": "Update: Osgood Rd. at Auto Mall Pkwy. Stop Closed\r\n\r\nDue to: Service change\r\n\r\nEffective: As of January 10\r\n\r\n\r\nPlease see the AC Transit website for more information: https://www.actransit.org/node/29183  \r\n--- \r\nactualizar: Cierre de la parada en Osgood Rd. con Auto Mall Pkwy.\r\n\r\nDebido a: Cambio en el servicio \r\n\r\nEfectivo: A partir del 10 de enero\r\n\r\n\r\nPor favor visite la p\u00e1gina web de AC Transit para m\u00e1s informaci\u00f3n: https://www.actransit.org/node/29183  \r\n--- \r\n\u66f4\u65b0: Osgood Rd. \u548c Auto Mall Pkwy. Stop \u4ea4\u53c9\u53e3\u7ad9\u6682\u505c\u670d\u52a1\r\n\r\n\u7531\u4e8e: \u670d\u52a1\u8c03\u6574\r\n\r\n\u751f\u6548\u65e5\u671f: 1 \u6708 10 \u65e5\u8d77\r\n\r\n\u66f4\u591a\u8be6\u60c5\uff0c\u8bf7\u53c2\u8003 AC Transit \u7684\u7f51\u7ad9: https://www.actransit.org/node/29183  "
+        },
+        {
+          "path": [
+            "DescriptionText",
+            "Translation",
+            1,
+            "Text"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": "Update: Osgood Rd. at Auto Mall Pkwy. Stop Closed\r\n\r\nDue to: Operational issues\r\n\r\nEffective: As of October 16\r\n\r\n\r\nPlease see the AC Transit website for more information: https://www.actransit.org/node/29183  \r\n--- \r\nactualizar: Cierre de la parada en Osgood Rd. con Auto Mall Pkwy.\r\n\r\nDebido a: Problemas de funcionamiento \r\n\r\nEfectivo: A partir del 16 de octubre\r\n\r\n\r\nPor favor visite la p\u00e1gina web de AC Transit para m\u00e1s informaci\u00f3n: https://www.actransit.org/node/29183  \r\n--- \r\n\u66f4\u65b0: Osgood Rd. \u548c Auto Mall Pkwy. Stop \u4ea4\u53c9\u53e3\u7ad9\u6682\u505c\u670d\u52a1\r\n\r\n\u7531\u4e8e: \u8fd0\u884c\u95ee\u9898\r\n\r\n\u751f\u6548\u65e5\u671f: 10 \u6708 16 \u65e5\u8d77\r\n\r\n\u66f4\u591a\u8be6\u60c5\uff0c\u8bf7\u53c2\u8003 AC Transit \u7684\u7f51\u7ad9: https://www.actransit.org/node/29183  ",
+          "new": "Update: Osgood Rd. at Auto Mall Pkwy. Stop Closed\r\n\r\nDue to: Service change\r\n\r\nEffective: As of January 10\r\n\r\n\r\nPlease see the AC Transit website for more information: https://www.actransit.org/node/29183  \r\n--- \r\nactualizar: Cierre de la parada en Osgood Rd. con Auto Mall Pkwy.\r\n\r\nDebido a: Cambio en el servicio \r\n\r\nEfectivo: A partir del 10 de enero\r\n\r\n\r\nPor favor visite la p\u00e1gina web de AC Transit para m\u00e1s informaci\u00f3n: https://www.actransit.org/node/29183  \r\n--- \r\n\u66f4\u65b0: Osgood Rd. \u548c Auto Mall Pkwy. Stop \u4ea4\u53c9\u53e3\u7ad9\u6682\u505c\u670d\u52a1\r\n\r\n\u7531\u4e8e: \u670d\u52a1\u8c03\u6574\r\n\r\n\u751f\u6548\u65e5\u671f: 1 \u6708 10 \u65e5\u8d77\r\n\r\n\u66f4\u591a\u8be6\u60c5\uff0c\u8bf7\u53c2\u8003 AC Transit \u7684\u7f51\u7ad9: https://www.actransit.org/node/29183  "
+        }
+      ],
+      "text_changed": true,
+      "structured_or_other_changed": false,
+      "hints": [
+        "text_extraction"
+      ],
+      "array_membership": {}
+    },
+    {
+      "alert_id": "AC_Paseo Grande at Paseo Largavista Stop Closed ",
+      "identity": "7469a007af83c4df92067ed70e81a82e6a4ede30dfbb8eadd868a57e3f00555d",
+      "classification": "MODIFIED",
+      "previous_hashes": {
+        "identity": "7469a007af83c4df92067ed70e81a82e6a4ede30dfbb8eadd868a57e3f00555d",
+        "version": "3b647d8c16c8d606828ffe8767f8aa4d8f1280e1490de281e54ceb6143bd2609",
+        "body": "71d98c53afe1144c71bc19537ae74c37d693650ef04605dad9026e5c76706142",
+        "text": "00e7d5ca8ca408ed4e1bc9b98b8caf1deac51493bf5fd379d6639105937dafbd",
+        "selectors": "29d125beec087b32594a1dd7435f7e791331c1a01675bd76c978da7ef3cac4d5",
+        "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+      },
+      "current_hashes": {
+        "identity": "7469a007af83c4df92067ed70e81a82e6a4ede30dfbb8eadd868a57e3f00555d",
+        "version": "52c1d31d0642b840fd3a6db8842fb8fbf65acbdf3600b131be666e2a2ebdda0f",
+        "body": "f7b233e81d5fcbbdb416123a9ac6cafc19c7911bc8ddcaeee4ab66c282f69909",
+        "text": "a4ff5b4bf6382aefffb566c829bd6302dfdbd982956fdb1fc0eaf74bb44e6b0e",
+        "selectors": "29d125beec087b32594a1dd7435f7e791331c1a01675bd76c978da7ef3cac4d5",
+        "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+      },
+      "changed_fields": [
+        "Cause",
+        "DescriptionText"
+      ],
+      "changes": [
+        {
+          "path": [
+            "Cause"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": 10,
+          "new": 2
+        },
+        {
+          "path": [
+            "DescriptionText",
+            "Translation",
+            0,
+            "Text"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": "Paseo Grande at Paseo Largavista Stop Closed Permanently \r\n\r\nDue to: Construction \r\n\r\nEffective: As of October 19 \r\n\r\nPlease see the AC Transit website for more information: https://www.actransit.org/node/19072  \r\n---\r\nCierre permanente de la parada en Paseo Grande con Paseo Largavista\r\n\r\nDebido a: Construcci\u00f3n \r\n\r\nEfectivo: A partir del 19 de octubre \r\n\r\nPor favor visite la p\u00e1gina web de AC Transit para m\u00e1s informaci\u00f3n: https://www.actransit.org/node/19072  \r\n---\r\nPaseo Grande \u548c Paseo Largavista \u4ea4\u6c47\u5904\u7684\u670d\u52a1\u5df2\u6c38\u4e45\u505c\u6b62\r\n\r\n\u7531\u4e8e: \u65bd\u5de5\r\n\r\n\u751f\u6548\u65e5\u671f: 10 \u6708 19 \u65e5\u8d77\r\n\r\n\u66f4\u591a\u8be6\u60c5\uff0c\u8bf7\u53c2\u8003 AC Transit \u7684\u7f51\u7ad9: https://www.actransit.org/node/19072  ",
+          "new": "Paseo Grande at Paseo Largavista Permanent Stop Closure \r\n\r\nDue to: Service change \r\n\r\nEffective: As of January 10 \r\n\r\nPlease see the AC Transit website for more information: https://www.actransit.org/node/19072  \r\n---\r\nCierre permanente de parada en Paseo Grande con Paseo Largavista\r\n\r\nDebido a: Cambio en el servicio \r\n\r\nEfectivo: A partir del 10 de enero \r\n\r\nPor favor visite la p\u00e1gina web de AC Transit para m\u00e1s informaci\u00f3n: https://www.actransit.org/node/19072  \r\n---\r\nPaseo Grande \u548c Paseo Largavista \u4ea4\u6c47\u5904\u7684\u670d\u52a1\u5df2\u6c38\u4e45\u505c\u6b62\r\n\r\n\u7531\u4e8e: \u670d\u52a1\u8c03\u6574\r\n\r\n\u751f\u6548\u65e5\u671f: 1 \u6708 10 \u65e5\u8d77\r\n\r\n\u66f4\u591a\u8be6\u60c5\uff0c\u8bf7\u53c2\u8003 AC Transit \u7684\u7f51\u7ad9: https://www.actransit.org/node/19072  "
+        },
+        {
+          "path": [
+            "DescriptionText",
+            "Translation",
+            1,
+            "Text"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": "Paseo Grande at Paseo Largavista Stop Closed Permanently \r\n\r\nDue to: Construction \r\n\r\nEffective: As of October 19 \r\n\r\nPlease see the AC Transit website for more information: https://www.actransit.org/node/19072  \r\n---\r\nCierre permanente de la parada en Paseo Grande con Paseo Largavista\r\n\r\nDebido a: Construcci\u00f3n \r\n\r\nEfectivo: A partir del 19 de octubre \r\n\r\nPor favor visite la p\u00e1gina web de AC Transit para m\u00e1s informaci\u00f3n: https://www.actransit.org/node/19072  \r\n---\r\nPaseo Grande \u548c Paseo Largavista \u4ea4\u6c47\u5904\u7684\u670d\u52a1\u5df2\u6c38\u4e45\u505c\u6b62\r\n\r\n\u7531\u4e8e: \u65bd\u5de5\r\n\r\n\u751f\u6548\u65e5\u671f: 10 \u6708 19 \u65e5\u8d77\r\n\r\n\u66f4\u591a\u8be6\u60c5\uff0c\u8bf7\u53c2\u8003 AC Transit \u7684\u7f51\u7ad9: https://www.actransit.org/node/19072  ",
+          "new": "Paseo Grande at Paseo Largavista Permanent Stop Closure \r\n\r\nDue to: Service change \r\n\r\nEffective: As of January 10 \r\n\r\nPlease see the AC Transit website for more information: https://www.actransit.org/node/19072  \r\n---\r\nCierre permanente de parada en Paseo Grande con Paseo Largavista\r\n\r\nDebido a: Cambio en el servicio \r\n\r\nEfectivo: A partir del 10 de enero \r\n\r\nPor favor visite la p\u00e1gina web de AC Transit para m\u00e1s informaci\u00f3n: https://www.actransit.org/node/19072  \r\n---\r\nPaseo Grande \u548c Paseo Largavista \u4ea4\u6c47\u5904\u7684\u670d\u52a1\u5df2\u6c38\u4e45\u505c\u6b62\r\n\r\n\u7531\u4e8e: \u670d\u52a1\u8c03\u6574\r\n\r\n\u751f\u6548\u65e5\u671f: 1 \u6708 10 \u65e5\u8d77\r\n\r\n\u66f4\u591a\u8be6\u60c5\uff0c\u8bf7\u53c2\u8003 AC Transit \u7684\u7f51\u7ad9: https://www.actransit.org/node/19072  "
+        }
+      ],
+      "text_changed": true,
+      "structured_or_other_changed": true,
+      "hints": [
+        "structured_semantics",
+        "text_extraction"
+      ],
+      "array_membership": {}
+    },
+    {
+      "alert_id": "MC_A:04971a37-2099-419f-8d03-627cdf525f26:1",
+      "identity": "5f8416004952e0a813787b344241a829904c23eea95c09b65ae862ae4a8463c3",
+      "classification": "MODIFIED",
+      "previous_hashes": {
+        "identity": "5f8416004952e0a813787b344241a829904c23eea95c09b65ae862ae4a8463c3",
+        "version": "31e80dd1dd27c39037a339875b0df554ee24c8272f386398992aaf3706674151",
+        "body": "097c8df0433185b444e20b5523f618593e9b5f7887827e62de35a91ca0256171",
+        "text": "a45724969d25f6ca9c457c98dd1850a069d2c754ab5ede69c1d917fcc7e5101d",
+        "selectors": "9b44d7bc2ccc3e138bf92bbed9d68f6e1499de7c371b2bcef03befad48ff51fb",
+        "active_period": "5b57ae456ad6cb7d459d2a01c7477587a4836529dce84ea0e675daf5c2e8707a"
+      },
+      "current_hashes": {
+        "identity": "5f8416004952e0a813787b344241a829904c23eea95c09b65ae862ae4a8463c3",
+        "version": "8beee662bdfe8feafc2bf0c8c2e6caa5fe06e0ca6681cb9868178eb82e07489f",
+        "body": "26faa3d1d36976a10aebf4ae6d01e49daed45e436a6e918bfa4b285031171812",
+        "text": "a45724969d25f6ca9c457c98dd1850a069d2c754ab5ede69c1d917fcc7e5101d",
+        "selectors": "9b44d7bc2ccc3e138bf92bbed9d68f6e1499de7c371b2bcef03befad48ff51fb",
+        "active_period": "076106afcb130b9f2e25a945a778c76b05b171773a141aab9410ecd8418c2564"
+      },
+      "changed_fields": [
+        "ActivePeriod"
+      ],
+      "changes": [
+        {
+          "path": [
+            "ActivePeriod",
+            0,
+            "End"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": 1795852800,
+          "new": 1796716800
+        },
+        {
+          "path": [
+            "ActivePeriod",
+            0,
+            "Start"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": 1795766400,
+          "new": 1796630400
+        }
+      ],
+      "text_changed": false,
+      "structured_or_other_changed": true,
+      "hints": [
+        "structured_time"
+      ],
+      "array_membership": {
+        "ActivePeriod": {
+          "removed": [
+            {
+              "Start": 1795766400,
+              "End": 1795852800
+            }
+          ],
+          "added": [
+            {
+              "Start": 1796630400,
+              "End": 1796716800
+            }
+          ]
+        }
+      }
+    },
+    {
+      "alert_id": "SC_RTA:15489961",
+      "identity": "a7df897bf9bec7d84f35dfce489c20fa6848b06cdf542a4adcfb7fabc40df733",
+      "classification": "MODIFIED",
+      "previous_hashes": {
+        "identity": "a7df897bf9bec7d84f35dfce489c20fa6848b06cdf542a4adcfb7fabc40df733",
+        "version": "b57fd3eeb104dd4b84d841c9a9cfe26c31e81097ce511c029d2a5438fe4904c0",
+        "body": "e10b40df93745b9309cfa6a92cde7a5b783c5bd3ba71446c2404d738a1adc334",
+        "text": "3fa5c01923053b70261a713e44ac0267afbc48414a3a5dc090cc16754a4a0a0f",
+        "selectors": "8943efe6104238a8d7e92c4a0bab66aeca7e880d6d0a50a4a3d27101206ffe43",
+        "active_period": "85f9978c7a8b243d73688e684aad13519a467e1ef4caecf78de5b7976e313215"
+      },
+      "current_hashes": {
+        "identity": "a7df897bf9bec7d84f35dfce489c20fa6848b06cdf542a4adcfb7fabc40df733",
+        "version": "59a5ba6c3c9cc1b3bbfaedd182ac415346ae6346fcbbbdd385e1c1fcc38181a2",
+        "body": "f2658fbec283cdd35a2b1f24b9edb32474bd4a548f1f8240b6df1ed1b190c814",
+        "text": "3fa5c01923053b70261a713e44ac0267afbc48414a3a5dc090cc16754a4a0a0f",
+        "selectors": "d9d3ae756a14dd0dad5f040fe7273a6a238cd1af0db672feb63e44962e9ed552",
+        "active_period": "85f9978c7a8b243d73688e684aad13519a467e1ef4caecf78de5b7976e313215"
+      },
+      "changed_fields": [
+        "InformedEntity"
+      ],
+      "changes": [
+        {
+          "path": [
+            "InformedEntity",
+            1,
+            "StopId"
+          ],
+          "old_present": true,
+          "new_present": false,
+          "old": "60601"
+        }
+      ],
+      "text_changed": false,
+      "structured_or_other_changed": true,
+      "hints": [
+        "grounding_and_scope"
+      ],
+      "array_membership": {
+        "InformedEntity": {
+          "removed": [
+            {
+              "AgencyId": "SC",
+              "StopId": "60601"
+            }
+          ],
+          "added": [
+            {
+              "AgencyId": "SC"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "alert_id": "SC_RTA:15658030",
+      "identity": "1e4837bd20d5c9ab58bba16505f8b302459662b91757a3aa9e68239d99549a8a",
+      "classification": "MODIFIED",
+      "previous_hashes": {
+        "identity": "1e4837bd20d5c9ab58bba16505f8b302459662b91757a3aa9e68239d99549a8a",
+        "version": "c61c23e5eec1850aeb92927a4f0ce238cad5d2cab89359c7b4cbe590962ba310",
+        "body": "068793de5f2a3abc0563cb0c8f95c4e973318477304d098d60e08eb4b28aa63b",
+        "text": "853920875e0ba931b6cc9fafd330d75ae853e8d3d85eea1913e8c0a5a332222c",
+        "selectors": "a2e89f7177813344790a55560ae267eda6577257d9e663cad6d7b7d88ffb7f23",
+        "active_period": "a1fb804538de08471c009924bd44aaeaa4494db163a186cfcc281f4b18b5c65a"
+      },
+      "current_hashes": {
+        "identity": "1e4837bd20d5c9ab58bba16505f8b302459662b91757a3aa9e68239d99549a8a",
+        "version": "23270fb6f031235ef412ee9e2eab2266d723b070972af4c1488cfc15db9ce143",
+        "body": "4560c4604439f9111335b5fe02efc87c644b058116919acd1bcae746d44d49ac",
+        "text": "6fc79590d691aacf17292f8dd5dede1577cfa9b77e741a84afaeb2317a11c0e7",
+        "selectors": "a2e89f7177813344790a55560ae267eda6577257d9e663cad6d7b7d88ffb7f23",
+        "active_period": "682d0e11a82584b66562ae39b6db15508ba4e5e01d1408c081eb7315ce471ffc"
+      },
+      "changed_fields": [
+        "ActivePeriod",
+        "DescriptionText"
+      ],
+      "changes": [
+        {
+          "path": [
+            "ActivePeriod",
+            0,
+            "End"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": 1798012740,
+          "new": 1803023940
+        },
+        {
+          "path": [
+            "ActivePeriod",
+            0,
+            "Start"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": 1794297600,
+          "new": 1799049600
+        },
+        {
+          "path": [
+            "DescriptionText",
+            "Translation",
+            0,
+            "Text"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": "Due to construction, the stop at Julian & 26th (RTI: 64016) will be closed11/10/26 - 12/22/26.\r\n\r\nClosest Bus Stop Location: Julian & 24th (RTI: 64015)",
+          "new": "Due to construction, the stop at Julian & 26th (RTI: 64016) will be closed 1/4/27 - 2/18/27.\r\n\r\nClosest Bus Stop Location: Julian & 24th (RTI: 64015)"
+        }
+      ],
+      "text_changed": true,
+      "structured_or_other_changed": true,
+      "hints": [
+        "structured_time",
+        "text_extraction"
+      ],
+      "array_membership": {
+        "ActivePeriod": {
+          "removed": [
+            {
+              "Start": 1794297600,
+              "End": 1798012740
+            }
+          ],
+          "added": [
+            {
+              "Start": 1799049600,
+              "End": 1803023940
+            }
+          ]
+        }
+      }
+    },
+    {
+      "alert_id": "SC_RTA:15894026",
+      "identity": "9cf252134cf6543be88fd460e4d24708fb7f0b14633fe8cac7058c83b60345b5",
+      "classification": "MODIFIED",
+      "previous_hashes": {
+        "identity": "9cf252134cf6543be88fd460e4d24708fb7f0b14633fe8cac7058c83b60345b5",
+        "version": "b6865667536c55dd5f9be9caf39108cd2787c10a863b9c85e2b67c1ad022fb5a",
+        "body": "7f4aaa69544eff84d6e78fb527fb1e91965018d6bdab65eeb07e5933c3d3248e",
+        "text": "6955796c838d0db3f9aa56ea6b8c521cb37bc08ba9d5da87745e1c4eee5cb64b",
+        "selectors": "f88d9fbf6f2a60a1f7db15542d98ffe98176ab346f084e79bea9c2e578f9d246",
+        "active_period": "a7da2681c94084b71fe2361ed2655e0ec6a930133d4b25f28e0e73b583313835"
+      },
+      "current_hashes": {
+        "identity": "9cf252134cf6543be88fd460e4d24708fb7f0b14633fe8cac7058c83b60345b5",
+        "version": "05b70bfb61f92883ff312da6a59fa5a0d74aa5570d41e81a28ab0da643ab9629",
+        "body": "87e606e1995fa7ea98ca1eaab0f307fa8dc55aaf7aef709aeb00146f9e553552",
+        "text": "6a6e19075afef5c3009fe2f9f8779885f88e42a9157507c008b601f0b7d0ffef",
+        "selectors": "f88d9fbf6f2a60a1f7db15542d98ffe98176ab346f084e79bea9c2e578f9d246",
+        "active_period": "a7da2681c94084b71fe2361ed2655e0ec6a930133d4b25f28e0e73b583313835"
+      },
+      "changed_fields": [
+        "DescriptionText"
+      ],
+      "changes": [
+        {
+          "path": [
+            "DescriptionText",
+            "Translation",
+            0,
+            "Text"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": "LINE 25 EASTBOUND: From Willow, buses will turn right on Bird, left on Minnesota onto Alma, left on Lelong, right on Tamien Station Entrance Driveway to regular route.\r\nLINE 25 WESTBOUND: From Tamien Station exit driveway, buses will turn left on Lelong, right on Alma onto Minnesota, right on Bird, left on Willow to regular route.\r\nLINE 201 SOUTHBOUND: From Virginia Station, buses will continue on Virginia, turn left on Bird, right on Willow, left on Lincoln, left on Minnesota, left on Lelong, right into Tamien Light Rail Station to regular route.\r\n\r\nNOTE: Reroutes are subject to change without notice.",
+          "new": "LINE 25 EASTBOUND: From Willow, buses will turn right on Minnesota, left on Alma, left on Lelong, right on Tamien Station to regular route.\r\nLINE 25 WESTBOUND: From Tamien Station exit driveway, buses will turn left on Lelong, right on Alma onto Minnesota, right on Bird, left on Willow to regular route.\r\nLINE 201 SOUTHBOUND: From Virginia Station, buses will continue on Virginia, turn left on Bird, right on Willow, left on Lincoln, left on Minnesota, left on Lelong, right into Tamien Light Rail Station to regular route.\r\n\r\nNOTE: Reroutes are subject to change without notice."
+        }
+      ],
+      "text_changed": true,
+      "structured_or_other_changed": false,
+      "hints": [
+        "text_extraction"
+      ],
+      "array_membership": {}
+    },
+    {
+      "alert_id": "SC_RTA:15930392",
+      "identity": "654d973abeb87ab843e22ec954313c06be1ac96eae97a3c7785770dfaa86c0f3",
+      "classification": "MODIFIED",
+      "previous_hashes": {
+        "identity": "654d973abeb87ab843e22ec954313c06be1ac96eae97a3c7785770dfaa86c0f3",
+        "version": "16129967c85c3d1167e52e124e7600e44abdc67207a371ebb154d9ec31da42df",
+        "body": "7d9fa9975efb96f65ff927ef7166f4317bbc1a56f603ec4aa44f9972c09d5690",
+        "text": "2315ee0bb09dc801013a9f20ae1275b823aae02db216ab7956cf7154ef92ba61",
+        "selectors": "6eac3d3dff0972e631665a6076f6d9a387dbb910146fe0434811d4ba42febea3",
+        "active_period": "0dbd15ee87b37bafebfabb9a1637a302f666f59ff341bdce7e35311710b82ec3"
+      },
+      "current_hashes": {
+        "identity": "654d973abeb87ab843e22ec954313c06be1ac96eae97a3c7785770dfaa86c0f3",
+        "version": "7d7c5dea1082080a3f87af575e0a5157e1e4ed4fc039230e4307b9e313e3a6a0",
+        "body": "0553f0ca8a158c743f8a96a8f749227a501617bd3e0b41ef8a0a911de885e92a",
+        "text": "51fc9cb429243b04fc8ca061e0b3eb1c3c9b3214d89aad25c70cc7214a56aaee",
+        "selectors": "6eac3d3dff0972e631665a6076f6d9a387dbb910146fe0434811d4ba42febea3",
+        "active_period": "90751f982529f18024f1dd23aada2b09626eb6bf4a3b4163650c0da8ecb21ab6"
+      },
+      "changed_fields": [
+        "ActivePeriod",
+        "DescriptionText"
+      ],
+      "changes": [
+        {
+          "path": [
+            "ActivePeriod",
+            0,
+            "End"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": 1796198340,
+          "new": 1796716740
+        },
+        {
+          "path": [
+            "ActivePeriod",
+            0,
+            "Start"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": 1796112000,
+          "new": 1796630400
+        },
+        {
+          "path": [
+            "DescriptionText",
+            "Translation",
+            0,
+            "Text"
+          ],
+          "old_present": true,
+          "new_present": true,
+          "old": "Due to construction, the stop at Bascom & Jewell (RTI: 62805) will be closed on 12/1/26.\r\n\r\nClosest Bus Stop Location: Bascom & Camden (RTI: 61688)",
+          "new": "Due to construction, the stop at Bascom & Jewell (RTI: 62805) will be closed on 12/7/26.\r\n\r\nClosest Bus Stop Location: Bascom & Camden (RTI: 61688)"
+        }
+      ],
+      "text_changed": true,
+      "structured_or_other_changed": true,
+      "hints": [
+        "structured_time",
+        "text_extraction"
+      ],
+      "array_membership": {
+        "ActivePeriod": {
+          "removed": [
+            {
+              "Start": 1796112000,
+              "End": 1796198340
+            }
+          ],
+          "added": [
+            {
+              "Start": 1796630400,
+              "End": 1796716740
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "replay_evidence": {
+    "initial_imports": [
+      {
+        "id": "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e",
+        "created": true,
+        "status": "ACCEPTED"
+      },
+      {
+        "id": "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3",
+        "created": true,
+        "status": "ACCEPTED"
+      }
+    ],
+    "repeated_imports": [
+      {
+        "id": "ebc710ab483ac9148b1d6d25b2428547d44dc419adbc5a4a8b7ee3c0ddfff65e",
+        "created": false,
+        "status": "ACCEPTED"
+      },
+      {
+        "id": "c4d9fe05fefb0a1f04fb4cae15bdd9be83c8616886e28fc763742076492227a3",
+        "created": false,
+        "status": "ACCEPTED"
+      }
+    ],
+    "identical_comparison_receipts": true,
+    "comparison_sha256": "28890706c6a507a3864d1e47e2dd0d10d0fa17f8bb825bae51e4adca5265317c",
+    "original_and_archive_bytes_identical": true,
+    "git_checkout_filters_preserve_source_bytes": true,
+    "archive_reopened": true
+  }
+}

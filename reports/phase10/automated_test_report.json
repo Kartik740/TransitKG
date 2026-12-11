@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-12-11T10:41:56.804426+00:00",
+  "phases_2_to_9_offline": {
+    "total": 92,
+    "passed": 92,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0,
+    "successful": true,
+    "modules": [
+      "tests.test_graph_ready",
+      "tests.test_normalize_gtfs",
+      "tests.test_profile_gtfs",
+      "tests.test_realtime_collection",
+      "tests.test_static_graph",
+      "tests.test_static_graph_benchmark",
+      "tests.test_static_graph_import",
+      "tests.test_static_release"
+    ]
+  },
+  "phase_10_offline": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0,
+    "successful": true,
+    "modules": [
+      "tests.test_alert_preprocessing"
+    ]
+  }
+}

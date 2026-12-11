@@ -1,0 +1,1617 @@
+{
+  "data_attribution": "Data provided by 511.org",
+  "data_provider": "https://511.org/",
+  "status": "verified",
+  "bound": {
+    "network_attempts": 3,
+    "elapsed_seconds": 900,
+    "interval_seconds": 300
+  },
+  "actual_attempts": 3,
+  "elapsed_seconds": 602.094752,
+  "request_start_gaps_seconds": [
+    300.003318,
+    300.014643
+  ],
+  "runs": [
+    {
+      "run_id": "41e276bd1469423ba7d8c4c9f21ba1ed",
+      "status": "ATTEMPT_LIMIT",
+      "scheduled_requests": 1,
+      "network_attempts": 1,
+      "accepted_observations": 1,
+      "outcomes": [
+        {
+          "request_id": "a6f44d46cec449b0882fade3f24b1a97",
+          "outcome": "ACCEPTED",
+          "http_status": 200,
+          "observation_id": "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e"
+        }
+      ]
+    },
+    {
+      "run_id": "f72de46fe598471899785fe51cdb02b1",
+      "status": "ATTEMPT_LIMIT",
+      "scheduled_requests": 2,
+      "network_attempts": 2,
+      "accepted_observations": 2,
+      "outcomes": [
+        {
+          "request_id": "d41a1c45f98b417498c53b4f6cf908ba",
+          "outcome": "ACCEPTED",
+          "http_status": 200,
+          "observation_id": "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec"
+        },
+        {
+          "request_id": "f483b2677d0144a9a8350f11490a7791",
+          "outcome": "ACCEPTED",
+          "http_status": 200,
+          "observation_id": "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db"
+        }
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "request": {
+        "id": "a6f44d46cec449b0882fade3f24b1a97",
+        "run_id": "41e276bd1469423ba7d8c4c9f21ba1ed",
+        "slot": 1,
+        "retry": 0,
+        "started_at": "2026-12-07T19:37:21.744289+00:00",
+        "received_at": "2026-12-07T19:37:25.524870+00:00",
+        "latency": 3.77559520000068,
+        "http_status": 200,
+        "outcome": "ACCEPTED",
+        "received_bytes": 134388,
+        "media": "application/json",
+        "encoding": "identity",
+        "retry_after": null,
+        "url": "https://api.511.org/transit/servicealerts?agency=RG&format=json"
+      },
+      "observation": {
+        "id": "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e",
+        "source": "511-sf-bay:servicealerts:RG:json",
+        "kind": "live",
+        "payload_sha": "d20ba500c6defdcbc976f38710ed1e879f6b91bc7462a65fbbf3f8ab7934e939",
+        "request_id": "a6f44d46cec449b0882fade3f24b1a97",
+        "stamp": 1796672235,
+        "semantics": [
+          "1.0",
+          null,
+          "FULL_DATASET"
+        ],
+        "feed_digest": "3017b1d70a4c797784ff7148ab8a63535ead7ef090b14ac592ca53ffaf2e17a6",
+        "raw_header": {
+          "GtfsRealtimeVersion": "1.0",
+          "Incrementality": 0,
+          "Timestamp": 1796672235
+        },
+        "alerts": 120,
+        "status": "ACCEPTED",
+        "archived_at": "2026-12-07T19:37:25.535600+00:00",
+        "acquisition": {
+          "response_received_at": "2026-12-07T19:37:25.524870+00:00",
+          "static_release_context": {
+            "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+            "manifest_sha256": "723882ac71524769fc1e18f4c035637a30dee8bf9120d03a8e2c07272869dc61",
+            "relationship": "local compatibility context"
+          }
+        },
+        "feed_timestamp_raw": 1796672235,
+        "feed_generated_at": "2026-12-07T19:37:15+00:00",
+        "bytes": 134388
+      },
+      "independent_sha256_verified": true
+    },
+    {
+      "request": {
+        "id": "d41a1c45f98b417498c53b4f6cf908ba",
+        "run_id": "f72de46fe598471899785fe51cdb02b1",
+        "slot": 1,
+        "retry": 0,
+        "started_at": "2026-12-07T19:42:21.747607+00:00",
+        "received_at": "2026-12-07T19:42:24.643655+00:00",
+        "latency": 2.877051700001175,
+        "http_status": 200,
+        "outcome": "ACCEPTED",
+        "received_bytes": 134388,
+        "media": "application/json",
+        "encoding": "identity",
+        "retry_after": null,
+        "url": "https://api.511.org/transit/servicealerts?agency=RG&format=json"
+      },
+      "observation": {
+        "id": "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec",
+        "source": "511-sf-bay:servicealerts:RG:json",
+        "kind": "live",
+        "payload_sha": "d4978eb3d4082256a97b6768afc4abdeb2b58fba3b0f236bdd2c5178d62c8a5c",
+        "request_id": "d41a1c45f98b417498c53b4f6cf908ba",
+        "stamp": 1796672535,
+        "semantics": [
+          "1.0",
+          null,
+          "FULL_DATASET"
+        ],
+        "feed_digest": "25c8c3a3488d38d365597f208645ae4474562286375c36dd7d4c9704a6c3a4a2",
+        "raw_header": {
+          "GtfsRealtimeVersion": "1.0",
+          "Incrementality": 0,
+          "Timestamp": 1796672535
+        },
+        "alerts": 120,
+        "status": "ACCEPTED",
+        "archived_at": "2026-12-07T19:42:24.687222+00:00",
+        "acquisition": {
+          "response_received_at": "2026-12-07T19:42:24.643655+00:00",
+          "static_release_context": {
+            "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+            "manifest_sha256": "723882ac71524769fc1e18f4c035637a30dee8bf9120d03a8e2c07272869dc61",
+            "relationship": "local compatibility context"
+          }
+        },
+        "feed_timestamp_raw": 1796672535,
+        "feed_generated_at": "2026-12-07T19:42:15+00:00",
+        "bytes": 134388
+      },
+      "independent_sha256_verified": true
+    },
+    {
+      "request": {
+        "id": "f483b2677d0144a9a8350f11490a7791",
+        "run_id": "f72de46fe598471899785fe51cdb02b1",
+        "slot": 2,
+        "retry": 0,
+        "started_at": "2026-12-07T19:47:21.762250+00:00",
+        "received_at": "2026-12-07T19:47:23.839041+00:00",
+        "latency": 2.047598100005416,
+        "http_status": 200,
+        "outcome": "ACCEPTED",
+        "received_bytes": 134388,
+        "media": "application/json",
+        "encoding": "identity",
+        "retry_after": null,
+        "url": "https://api.511.org/transit/servicealerts?agency=RG&format=json"
+      },
+      "observation": {
+        "id": "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db",
+        "source": "511-sf-bay:servicealerts:RG:json",
+        "kind": "live",
+        "payload_sha": "59e39a9ee38121eef29b98d3c98c03cd4234834a89b81a970d411cc8ecb3f440",
+        "request_id": "f483b2677d0144a9a8350f11490a7791",
+        "stamp": 1796672836,
+        "semantics": [
+          "1.0",
+          null,
+          "FULL_DATASET"
+        ],
+        "feed_digest": "63bb8aaeef41d87f615b7b863ffa89518f6a814c387f4ba731cd362a11c3473a",
+        "raw_header": {
+          "GtfsRealtimeVersion": "1.0",
+          "Incrementality": 0,
+          "Timestamp": 1796672836
+        },
+        "alerts": 120,
+        "status": "ACCEPTED",
+        "archived_at": "2026-12-07T19:47:23.891887+00:00",
+        "acquisition": {
+          "response_received_at": "2026-12-07T19:47:23.839041+00:00",
+          "static_release_context": {
+            "release_id": "static-release-sha256-2a06587682b2cab7450d58da960c19b31976bcd162cb4049d2db999f0fae0a0e",
+            "manifest_sha256": "723882ac71524769fc1e18f4c035637a30dee8bf9120d03a8e2c07272869dc61",
+            "relationship": "local compatibility context"
+          }
+        },
+        "feed_timestamp_raw": 1796672836,
+        "feed_generated_at": "2026-12-07T19:47:16+00:00",
+        "bytes": 134388
+      },
+      "independent_sha256_verified": true
+    }
+  ],
+  "successive_comparisons": [
+    {
+      "contract": "transitkg-realtime-v1",
+      "source": "511-sf-bay:servicealerts:RG:json",
+      "kind": "live",
+      "previous_observation": "ebf1c812e82617bc95d9d9da64e70e901386cec4c0e567a71985fe7619a0d19e",
+      "current_observation": "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec",
+      "feed_gap_seconds": 300,
+      "counts": {
+        "NEWLY_OBSERVED": 0,
+        "REAPPEARED": 0,
+        "UNCHANGED": 113,
+        "MODIFIED": 7,
+        "MISSING_FROM_LATER_SNAPSHOT": 0
+      },
+      "possible_reissues": {
+        "candidates": [],
+        "suppressed_matches": 0,
+        "fanout_cap": 32
+      },
+      "non_unchanged_rows": [
+        {
+          "alert_id": "AC_ Tilden Way & Blanding Ave. Detour",
+          "identity": "42eba65188bd5a1e08ddeb87cf9b2fc6c2419fbb12c4a6bc3da4b15bbb997c44",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "42eba65188bd5a1e08ddeb87cf9b2fc6c2419fbb12c4a6bc3da4b15bbb997c44",
+            "version": "895696d90d70df79736c1c788a1053f5fc543f2ef68133f7a83445562fe84597",
+            "body": "3c7339d903e64c340436841752dec68ff54be866349d70451ec3ef369651f257",
+            "text": "c1d865a490fe336cb4fd9daa9de98631866220617a71b03cf0c547ee288ab9da",
+            "selectors": "fcfd251fa411b7c1971547c02f2931b09e271ad62cbbfca7546c9fb07310ab7d",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "42eba65188bd5a1e08ddeb87cf9b2fc6c2419fbb12c4a6bc3da4b15bbb997c44",
+            "version": "5cd8019dbd13f9501d0c689a20d992e7837141256e99624564871409995c3d2b",
+            "body": "d81c83db448b0d8fd72d9b2fefa05fd49b9c711237c0ec77aa8ebe578d31556a",
+            "text": "c1d865a490fe336cb4fd9daa9de98631866220617a71b03cf0c547ee288ab9da",
+            "selectors": "d26dfbdbc6ed893b5b43b63b58d7915e7bbaa839e57a71e1565301285aa8172f",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                0,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:O",
+              "new": "AC:19"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                2,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:19",
+              "new": "AC:663"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                3,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:663",
+              "new": "AC:O"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "AC_14th St. & Broadway Detou",
+          "identity": "b68933c663e97162cbfaa88db61447a04f363d52a82593064650b3c0484e8cec",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "b68933c663e97162cbfaa88db61447a04f363d52a82593064650b3c0484e8cec",
+            "version": "4f67cc39efdd5a6d8da73c32cf783f42f3f274d7619aac52bed7804b395cc8d6",
+            "body": "9900f4709f7f91f07e51faf2dfaceb8186638bbaaba179e5729b2382c4b4933e",
+            "text": "9b6fa481a81bd71d42ce160a43bc6639b9732a68cc684ff82b2a68b560a43ffe",
+            "selectors": "21d6029a6e8a8eab9bfa1eb247a18e45a47964a3681118271ee26e079bbca373",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "b68933c663e97162cbfaa88db61447a04f363d52a82593064650b3c0484e8cec",
+            "version": "2595ee163627bcd7c466acce7d61b77a3e80da134bbb11d5351b9b4cab033bdb",
+            "body": "ab545199a9c8a7d46e9720ba41e3caae35ba21a71993d52dc5e5c15ff9f361c2",
+            "text": "9b6fa481a81bd71d42ce160a43bc6639b9732a68cc684ff82b2a68b560a43ffe",
+            "selectors": "74e4251ac052c7c50a2e314aa2a3ffb855c222d78af5e53b2502b6ea17d21eba",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "53638",
+              "new": "55503"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                2,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "55503",
+              "new": "53638"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "AC_Blanding Ave. & Broadway Stops Closed (Ext)",
+          "identity": "f3c9d25c7c0aeb2bce3a85c6acbffda8afaa381637516254c3d183a126aa44c9",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "f3c9d25c7c0aeb2bce3a85c6acbffda8afaa381637516254c3d183a126aa44c9",
+            "version": "ff00c3f4c05b981fb21678dfa42e369d9fcbb32a46bf0e73d48b895062d00f4f",
+            "body": "5e4473f62204af5e1abb2648cacf78cb036e7fe6ee1749c30890a3c6f200a98b",
+            "text": "0768237505b6abaea6d1c19dbc00681d3db674ce5369344bbbae48fc8700b3bb",
+            "selectors": "e256eaca937616927c77cbee42ba81c29d81cae06d0279755f3d910f6c1537c5",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "f3c9d25c7c0aeb2bce3a85c6acbffda8afaa381637516254c3d183a126aa44c9",
+            "version": "94f96cd7bf41e8ab968cf1371b5a12891b5040beb87611e76ffee8a2e8b21705",
+            "body": "3deca297adbfb04a790254689a903fc5acec13d4bc26a176ddf2300a89dbcb50",
+            "text": "0768237505b6abaea6d1c19dbc00681d3db674ce5369344bbbae48fc8700b3bb",
+            "selectors": "0d84615308e225536407e3795a601d9a1cee10198188d8cdd796b654b4f87157",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                0,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "56668",
+              "new": "55987"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                2,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "55987",
+              "new": "56668"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "AC_Fremont Blvd. Stops Closed Aug 31 - Jan 10",
+          "identity": "5be5cd04e72a347a8dfae9cb7ad96c13e8ef2feb6be003dc9f26ff4077f0e663",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "5be5cd04e72a347a8dfae9cb7ad96c13e8ef2feb6be003dc9f26ff4077f0e663",
+            "version": "42534353f1e0f9423362586695d5e63bbafa721d040f392bd731d0a27909be2d",
+            "body": "47a1e936c52fadac6bcc356bffc02202b58db292cc112879929e26e4c8f8c5b3",
+            "text": "dcca12270116decd216e9f3058f3f1e553014e50e37a76208c78c9c7bdaeda8e",
+            "selectors": "55c89fea3622b20cb845d134b1ea1ef9393a0605abf56328749b020ea37947f5",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "5be5cd04e72a347a8dfae9cb7ad96c13e8ef2feb6be003dc9f26ff4077f0e663",
+            "version": "a8fa0d3d3740cab663de5548b709046bc7ef61fcb3a09a066be8f39b65c9d83a",
+            "body": "e116e896fad217c73a2badf82d4298d95b0dde65893afcc8fc6274681721c7e9",
+            "text": "dcca12270116decd216e9f3058f3f1e553014e50e37a76208c78c9c7bdaeda8e",
+            "selectors": "42d982ec2da7085a74eb40663c4969044eb1d70bbc6b8eaf4a0a25a3b82e872e",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "53744",
+              "new": "52730"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                2,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "51992",
+              "new": "53744"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                3,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "52730",
+              "new": "51992"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                4,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "55037",
+              "new": "57144"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                5,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "57144",
+              "new": "55037"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "AC_Meekland Ave. Detours",
+          "identity": "b189ebbdfa81a26a2328cf3e98a727737f24cfe0c89896e674877c1b9f2fa704",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "b189ebbdfa81a26a2328cf3e98a727737f24cfe0c89896e674877c1b9f2fa704",
+            "version": "9e9eec560dd310cdbb72097578c0b6b5ee49fb4717406abf8bfe77b6a6e2c7b5",
+            "body": "98ba390c65967f1c139df9f26f3a3682153cd2f1b7df679eb04e6f37a85c0255",
+            "text": "a3a1ae04ab7bc55fe877787d9679496d5dadad595f04f14c30db5402abf5218b",
+            "selectors": "641f357a5d2882dcd6510518fabc1e2c808f4e1a7294a9cc0dbb96fa34bd461c",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "b189ebbdfa81a26a2328cf3e98a727737f24cfe0c89896e674877c1b9f2fa704",
+            "version": "ae70e332f5bfdb06bc7f19a7465248853e69a97c17af8af4301f898693582771",
+            "body": "04d816836b1357ef08517427b93c35a586b52889daae673eca0281d25acf953f",
+            "text": "a3a1ae04ab7bc55fe877787d9679496d5dadad595f04f14c30db5402abf5218b",
+            "selectors": "99cfeffc41c4e4e2b89cd159b771e29df4fcee6e321d1eedaf4dccc83816b36d",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:93",
+              "new": "AC:34"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "54235",
+              "new": "51925"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                3,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "54160",
+              "new": "54235"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                4,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:34",
+              "new": "AC:93"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                4,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "51925",
+              "new": "58651"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                5,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "58651",
+              "new": "54160"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "AC_Otis Dr. Stops Closed",
+          "identity": "f5012482e68fdcb5cdea4bb60fbdb03436bfadc1243cd905881f62bb9643f90b",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "f5012482e68fdcb5cdea4bb60fbdb03436bfadc1243cd905881f62bb9643f90b",
+            "version": "c9312c44c7a1e7580a7484e43c040e33144aa4d85ddd5b5bbeffe830f2f546b9",
+            "body": "951d6ef2e9c7e7559a13adc5d373a76b50ab84273678e106297d39dee225adaa",
+            "text": "f4c3ecdf2631379db10fdcd01bc8cad32d677fcf3b7a15855a87eabc20799722",
+            "selectors": "c12f52fb7bce039e1cd9d2d3d01bc1385991f9a7844a9d342522b70ddce3f731",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "f5012482e68fdcb5cdea4bb60fbdb03436bfadc1243cd905881f62bb9643f90b",
+            "version": "40a8439c82db6ad00db076c5d743e0a9d9ca77a30530cb987bd5eab6d12be9ac",
+            "body": "9d2a54e01adf300467bf5e50c57461e255e32b23be439dbecb740b316402b221",
+            "text": "f4c3ecdf2631379db10fdcd01bc8cad32d677fcf3b7a15855a87eabc20799722",
+            "selectors": "8b4e10d9a80651a6d431b60c5d45e0ae7dff378592b87d3cc951a3330990098b",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                0,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:31",
+              "new": "AC:W"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                0,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "51405",
+              "new": "55393"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:31",
+              "new": "AC:W"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "55393",
+              "new": "51405"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                2,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:W",
+              "new": "AC:31"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                3,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:W",
+              "new": "AC:31"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "SC_RTA:15934210",
+          "identity": "d58f52775ca4c29e6804b36d0946998cff8059d816c7cd6645cb9fde302efaea",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "d58f52775ca4c29e6804b36d0946998cff8059d816c7cd6645cb9fde302efaea",
+            "version": "9a01402c95b654483555e68efdb70c209ef03c236712c85847b7e29989a301cf",
+            "body": "1a35e0b9b9f8f7a71edb371954236f1eda5aef9da614a14d274c7572031d869f",
+            "text": "46926dbea1f415041b7ea20af539da82f0d15796a2619dbe2b5b1a478201dad7",
+            "selectors": "3566cc5653f85a60f4e6d36efcecdd8ed9e36eabf8fb0f7e53a968f12dcac954",
+            "active_period": "261cc3ab2a62a6bf016bd28cf893d9b323a6d5de4793771e55dc67d97b82aa1e"
+          },
+          "current_hashes": {
+            "identity": "d58f52775ca4c29e6804b36d0946998cff8059d816c7cd6645cb9fde302efaea",
+            "version": "44e6bf2686ec143d199b5893317259d5dcc91885b9cb88cbbbb499a8c01a38f1",
+            "body": "b43b710a57c030d7e573acb74d773cd33fbbbeb9adcb444579b503ec7b29b3e3",
+            "text": "46926dbea1f415041b7ea20af539da82f0d15796a2619dbe2b5b1a478201dad7",
+            "selectors": "3566cc5653f85a60f4e6d36efcecdd8ed9e36eabf8fb0f7e53a968f12dcac954",
+            "active_period": "3fae73f9417bb7669f9de47cecb32a7344f00cf2508bdcd4c3ba98424624ec5e"
+          },
+          "changed_fields": [
+            "ActivePeriod"
+          ],
+          "changes": [
+            {
+              "path": [
+                "ActivePeriod",
+                0,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797037200,
+              "new": 1796432400
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                0,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797004800,
+              "new": 1796400000
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                1,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797123600,
+              "new": 1796518800
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                1,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797091200,
+              "new": 1796486400
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                2,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797210000,
+              "new": 1796605200
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                2,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797177600,
+              "new": 1796572800
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                3,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797296400,
+              "new": 1796691600
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                3,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797264000,
+              "new": 1796659200
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                4,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797382800,
+              "new": 1796778000
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                4,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797350400,
+              "new": 1796745600
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                5,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797469200,
+              "new": 1796864400
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                5,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797436800,
+              "new": 1796832000
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                6,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797555600,
+              "new": 1796950800
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                6,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1797523200,
+              "new": 1796918400
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                7,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796432400,
+              "new": 1797037200
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                7,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796400000,
+              "new": 1797004800
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                8,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796518800,
+              "new": 1797123600
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                8,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796486400,
+              "new": 1797091200
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                9,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796605200,
+              "new": 1797210000
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                9,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796572800,
+              "new": 1797177600
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                10,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796691600,
+              "new": 1797296400
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                10,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796659200,
+              "new": 1797264000
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                11,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796778000,
+              "new": 1797382800
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                11,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796745600,
+              "new": 1797350400
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                12,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796864400,
+              "new": 1797469200
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                12,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796832000,
+              "new": 1797436800
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                13,
+                "End"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796950800,
+              "new": 1797555600
+            },
+            {
+              "path": [
+                "ActivePeriod",
+                13,
+                "Start"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": 1796918400,
+              "new": 1797523200
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "structured_time"
+          ],
+          "array_membership": {
+            "ActivePeriod": {
+              "removed": [],
+              "added": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "contract": "transitkg-realtime-v1",
+      "source": "511-sf-bay:servicealerts:RG:json",
+      "kind": "live",
+      "previous_observation": "31dc42691c21a64a2a62491593506ac161cf419fb3cbe5ed1128a20dd358c6ec",
+      "current_observation": "725147b9806dd8925c1a3e68955cd70822a464769b2c76b4694bd0255ff6f9db",
+      "feed_gap_seconds": 301,
+      "counts": {
+        "NEWLY_OBSERVED": 0,
+        "REAPPEARED": 0,
+        "UNCHANGED": 114,
+        "MODIFIED": 6,
+        "MISSING_FROM_LATER_SNAPSHOT": 0
+      },
+      "possible_reissues": {
+        "candidates": [],
+        "suppressed_matches": 0,
+        "fanout_cap": 32
+      },
+      "non_unchanged_rows": [
+        {
+          "alert_id": "AC_ Tilden Way & Blanding Ave. Detour",
+          "identity": "42eba65188bd5a1e08ddeb87cf9b2fc6c2419fbb12c4a6bc3da4b15bbb997c44",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "42eba65188bd5a1e08ddeb87cf9b2fc6c2419fbb12c4a6bc3da4b15bbb997c44",
+            "version": "5cd8019dbd13f9501d0c689a20d992e7837141256e99624564871409995c3d2b",
+            "body": "d81c83db448b0d8fd72d9b2fefa05fd49b9c711237c0ec77aa8ebe578d31556a",
+            "text": "c1d865a490fe336cb4fd9daa9de98631866220617a71b03cf0c547ee288ab9da",
+            "selectors": "d26dfbdbc6ed893b5b43b63b58d7915e7bbaa839e57a71e1565301285aa8172f",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "42eba65188bd5a1e08ddeb87cf9b2fc6c2419fbb12c4a6bc3da4b15bbb997c44",
+            "version": "895696d90d70df79736c1c788a1053f5fc543f2ef68133f7a83445562fe84597",
+            "body": "3c7339d903e64c340436841752dec68ff54be866349d70451ec3ef369651f257",
+            "text": "c1d865a490fe336cb4fd9daa9de98631866220617a71b03cf0c547ee288ab9da",
+            "selectors": "fcfd251fa411b7c1971547c02f2931b09e271ad62cbbfca7546c9fb07310ab7d",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                0,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:19",
+              "new": "AC:O"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                2,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:663",
+              "new": "AC:19"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                3,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:O",
+              "new": "AC:663"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "AC_14th St. & Broadway Detou",
+          "identity": "b68933c663e97162cbfaa88db61447a04f363d52a82593064650b3c0484e8cec",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "b68933c663e97162cbfaa88db61447a04f363d52a82593064650b3c0484e8cec",
+            "version": "2595ee163627bcd7c466acce7d61b77a3e80da134bbb11d5351b9b4cab033bdb",
+            "body": "ab545199a9c8a7d46e9720ba41e3caae35ba21a71993d52dc5e5c15ff9f361c2",
+            "text": "9b6fa481a81bd71d42ce160a43bc6639b9732a68cc684ff82b2a68b560a43ffe",
+            "selectors": "74e4251ac052c7c50a2e314aa2a3ffb855c222d78af5e53b2502b6ea17d21eba",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "b68933c663e97162cbfaa88db61447a04f363d52a82593064650b3c0484e8cec",
+            "version": "4f67cc39efdd5a6d8da73c32cf783f42f3f274d7619aac52bed7804b395cc8d6",
+            "body": "9900f4709f7f91f07e51faf2dfaceb8186638bbaaba179e5729b2382c4b4933e",
+            "text": "9b6fa481a81bd71d42ce160a43bc6639b9732a68cc684ff82b2a68b560a43ffe",
+            "selectors": "21d6029a6e8a8eab9bfa1eb247a18e45a47964a3681118271ee26e079bbca373",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "55503",
+              "new": "53638"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                2,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "53638",
+              "new": "55503"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "AC_Blanding Ave. & Broadway Stops Closed (Ext)",
+          "identity": "f3c9d25c7c0aeb2bce3a85c6acbffda8afaa381637516254c3d183a126aa44c9",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "f3c9d25c7c0aeb2bce3a85c6acbffda8afaa381637516254c3d183a126aa44c9",
+            "version": "94f96cd7bf41e8ab968cf1371b5a12891b5040beb87611e76ffee8a2e8b21705",
+            "body": "3deca297adbfb04a790254689a903fc5acec13d4bc26a176ddf2300a89dbcb50",
+            "text": "0768237505b6abaea6d1c19dbc00681d3db674ce5369344bbbae48fc8700b3bb",
+            "selectors": "0d84615308e225536407e3795a601d9a1cee10198188d8cdd796b654b4f87157",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "f3c9d25c7c0aeb2bce3a85c6acbffda8afaa381637516254c3d183a126aa44c9",
+            "version": "ff00c3f4c05b981fb21678dfa42e369d9fcbb32a46bf0e73d48b895062d00f4f",
+            "body": "5e4473f62204af5e1abb2648cacf78cb036e7fe6ee1749c30890a3c6f200a98b",
+            "text": "0768237505b6abaea6d1c19dbc00681d3db674ce5369344bbbae48fc8700b3bb",
+            "selectors": "e256eaca937616927c77cbee42ba81c29d81cae06d0279755f3d910f6c1537c5",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                0,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "55987",
+              "new": "56668"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                2,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "56668",
+              "new": "55987"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "AC_Fremont Blvd. Stops Closed Aug 31 - Jan 10",
+          "identity": "5be5cd04e72a347a8dfae9cb7ad96c13e8ef2feb6be003dc9f26ff4077f0e663",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "5be5cd04e72a347a8dfae9cb7ad96c13e8ef2feb6be003dc9f26ff4077f0e663",
+            "version": "a8fa0d3d3740cab663de5548b709046bc7ef61fcb3a09a066be8f39b65c9d83a",
+            "body": "e116e896fad217c73a2badf82d4298d95b0dde65893afcc8fc6274681721c7e9",
+            "text": "dcca12270116decd216e9f3058f3f1e553014e50e37a76208c78c9c7bdaeda8e",
+            "selectors": "42d982ec2da7085a74eb40663c4969044eb1d70bbc6b8eaf4a0a25a3b82e872e",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "5be5cd04e72a347a8dfae9cb7ad96c13e8ef2feb6be003dc9f26ff4077f0e663",
+            "version": "42534353f1e0f9423362586695d5e63bbafa721d040f392bd731d0a27909be2d",
+            "body": "47a1e936c52fadac6bcc356bffc02202b58db292cc112879929e26e4c8f8c5b3",
+            "text": "dcca12270116decd216e9f3058f3f1e553014e50e37a76208c78c9c7bdaeda8e",
+            "selectors": "55c89fea3622b20cb845d134b1ea1ef9393a0605abf56328749b020ea37947f5",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "52730",
+              "new": "53744"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                2,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "53744",
+              "new": "51992"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                3,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "51992",
+              "new": "52730"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                4,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "57144",
+              "new": "55037"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                5,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "55037",
+              "new": "57144"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "AC_Meekland Ave. Detours",
+          "identity": "b189ebbdfa81a26a2328cf3e98a727737f24cfe0c89896e674877c1b9f2fa704",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "b189ebbdfa81a26a2328cf3e98a727737f24cfe0c89896e674877c1b9f2fa704",
+            "version": "ae70e332f5bfdb06bc7f19a7465248853e69a97c17af8af4301f898693582771",
+            "body": "04d816836b1357ef08517427b93c35a586b52889daae673eca0281d25acf953f",
+            "text": "a3a1ae04ab7bc55fe877787d9679496d5dadad595f04f14c30db5402abf5218b",
+            "selectors": "99cfeffc41c4e4e2b89cd159b771e29df4fcee6e321d1eedaf4dccc83816b36d",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "b189ebbdfa81a26a2328cf3e98a727737f24cfe0c89896e674877c1b9f2fa704",
+            "version": "9e9eec560dd310cdbb72097578c0b6b5ee49fb4717406abf8bfe77b6a6e2c7b5",
+            "body": "98ba390c65967f1c139df9f26f3a3682153cd2f1b7df679eb04e6f37a85c0255",
+            "text": "a3a1ae04ab7bc55fe877787d9679496d5dadad595f04f14c30db5402abf5218b",
+            "selectors": "641f357a5d2882dcd6510518fabc1e2c808f4e1a7294a9cc0dbb96fa34bd461c",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:34",
+              "new": "AC:93"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "51925",
+              "new": "54235"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                3,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "54235",
+              "new": "54160"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                4,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:93",
+              "new": "AC:34"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                4,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "58651",
+              "new": "51925"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                5,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "54160",
+              "new": "58651"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        },
+        {
+          "alert_id": "AC_Otis Dr. Stops Closed",
+          "identity": "f5012482e68fdcb5cdea4bb60fbdb03436bfadc1243cd905881f62bb9643f90b",
+          "classification": "MODIFIED",
+          "previous_hashes": {
+            "identity": "f5012482e68fdcb5cdea4bb60fbdb03436bfadc1243cd905881f62bb9643f90b",
+            "version": "40a8439c82db6ad00db076c5d743e0a9d9ca77a30530cb987bd5eab6d12be9ac",
+            "body": "9d2a54e01adf300467bf5e50c57461e255e32b23be439dbecb740b316402b221",
+            "text": "f4c3ecdf2631379db10fdcd01bc8cad32d677fcf3b7a15855a87eabc20799722",
+            "selectors": "8b4e10d9a80651a6d431b60c5d45e0ae7dff378592b87d3cc951a3330990098b",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "current_hashes": {
+            "identity": "f5012482e68fdcb5cdea4bb60fbdb03436bfadc1243cd905881f62bb9643f90b",
+            "version": "c9312c44c7a1e7580a7484e43c040e33144aa4d85ddd5b5bbeffe830f2f546b9",
+            "body": "951d6ef2e9c7e7559a13adc5d373a76b50ab84273678e106297d39dee225adaa",
+            "text": "f4c3ecdf2631379db10fdcd01bc8cad32d677fcf3b7a15855a87eabc20799722",
+            "selectors": "c12f52fb7bce039e1cd9d2d3d01bc1385991f9a7844a9d342522b70ddce3f731",
+            "active_period": "d67b5b677dde42f3238fbb30770a76edf4566dc9dccb3d3fd1dacb0ebe360b73"
+          },
+          "changed_fields": [
+            "InformedEntity"
+          ],
+          "changes": [
+            {
+              "path": [
+                "InformedEntity",
+                0,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:W",
+              "new": "AC:31"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                0,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "55393",
+              "new": "51405"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:W",
+              "new": "AC:31"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                1,
+                "StopId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "51405",
+              "new": "55393"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                2,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:31",
+              "new": "AC:W"
+            },
+            {
+              "path": [
+                "InformedEntity",
+                3,
+                "RouteId"
+              ],
+              "old_present": true,
+              "new_present": true,
+              "old": "AC:31",
+              "new": "AC:W"
+            }
+          ],
+          "text_changed": false,
+          "structured_or_other_changed": true,
+          "hints": [
+            "grounding_and_scope"
+          ],
+          "array_membership": {
+            "InformedEntity": {
+              "removed": [],
+              "added": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "archive_verification": {
+    "status": "verified",
+    "contract": "transitkg-realtime-v1",
+    "payloads": 5,
+    "payload_bytes": 882546,
+    "observations": 5,
+    "archive_file_bytes": 937984
+  },
+  "corpus_summary": {
+    "scheduled_requests": 3,
+    "successful_http_responses": 3,
+    "failed_requests": 0,
+    "accepted_observations": 3,
+    "distinct_raw_payloads": 3,
+    "raw_storage_bytes": 403164,
+    "alert_occurrences": 360,
+    "distinct_alert_counts": {
+      "identity": 120,
+      "version": 127,
+      "body": 127,
+      "text": 120,
+      "selectors": 125,
+      "active_period": 81
+    },
+    "successive_change_counts": {
+      "NEWLY_OBSERVED": 0,
+      "REAPPEARED": 0,
+      "UNCHANGED": 227,
+      "MODIFIED": 13,
+      "MISSING_FROM_LATER_SNAPSHOT": 0
+    },
+    "possible_reissues": 0,
+    "feed_gaps_seconds": [
+      300,
+      301
+    ],
+    "http_receipt_gaps_seconds": [
+      299.118785,
+      299.195386
+    ]
+  }
+}
